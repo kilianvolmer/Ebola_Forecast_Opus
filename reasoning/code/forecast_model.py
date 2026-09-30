@@ -338,6 +338,12 @@ def main(fdate):
             v = np.maximum.accumulate(sp[c][e])
             if e == "local_transmission":
                 v = np.minimum(v, np.maximum.accumulate(sp[c]["imported_case"]))
+            if c == "ANY_NEIGHBOUR":
+                # keep the simulated union inside the Frechet bounds of the ROUNDED
+                # per-country values (rounding can break them for tiny probabilities)
+                per = np.array([np.round(sp[x][e], 3) for x in P.SPILL])
+                v = np.clip(v, per.max(axis=0), np.minimum(1, per.sum(axis=0)))
+                v = np.maximum.accumulate(v)
             sp[c][e] = v
             for k in range(1, 5):
                 rows.append([F, A, dfa[k - 1], P.COUNTRY, c, e, f"+{k}", hd[k - 1],
