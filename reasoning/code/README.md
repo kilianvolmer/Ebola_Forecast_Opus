@@ -1,0 +1,8 @@
+# Forecast code (runs from 2026-09-30 onward)
+
+- `forecast_model.py <forecast_date>` — reads `params_<YYYY_MM_DD>.py`, simulates, writes the five CSVs to `forecasts/all/*/<forecast_date>_full.csv` and prints diagnostics.
+- `params_<YYYY_MM_DD>.py` — every judgment call for that run as a named, commented constant.
+- `validate.py <forecast_date>` — spec self-check; exits non-zero on violations.
+- `run_output_*.txt`, `validate_output_*.txt` — captured output of the run.
+
+Requires `numpy`, `scipy`. Seeded, so deterministic.
