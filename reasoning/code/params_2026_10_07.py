@@ -53,10 +53,11 @@ LEVEL_SD = 0.08
 # vaccination halted in Ituri (ERVEBO stock-out 30 Sep), checkpoint attacks,
 # contact follow-up 73-82%, NK suspect testing coverage < 25% (SE38 profile).
 R0_MEAN = 0.04
-# R0_SD widened 0.16 -> 0.20: the 2026-09-30 +1 forecast (median 344, 90% 267-444)
+# R0_SD widened 0.16 -> 0.18 (first pass 0.20 gave a +4 90% band of x0.36-2.8,
+# judged too wide given ten weeks inside 383-640): the 2026-09-30 +1 forecast (median 344, 90% 267-444)
 # missed the observed 487 above its 90% band; the realised/forecast log ratio was
 # +0.35.  Ten resolved runs now give an empirical +1 log-error sd of ~0.22.
-R0_SD = 0.20
+R0_SD = 0.18
 R_REVERSION = 0.80
 R_WEEK_SD = 0.11
 # Day-of-week: Sunday ~0.88 of weekly mean (wk37-40: 58, 61, 49, 59 vs means).
@@ -97,17 +98,36 @@ TP_STEEP_EXTRA = 0.25
 # Rutshuru/Goma -> Uganda 0.020 -> 0.024, Rwanda 0.009 -> 0.011, Burundi +0.001.
 # Haut-Uele flat (24/wk), Dungu unchanged, Sud-Ubangi silent since 22 Sep ->
 # South Sudan, CAR, RoC slightly down.
+# Kenya's first imported case (confirmed 6 Oct; WHO AFRO / CIDRAP / Al Jazeera,
+# 6 Oct) crossed from DRC into Uganda by road "through Beni" on 2 Oct and flew
+# Entebbe-Nairobi on 3 Oct while ill, evading Uganda's border controls.  This
+# shows the Beni-Uganda corridor is live -> Uganda base hazard 0.024 -> 0.028,
+# and Tanzania (East-African onward corridor via Kenya) 0.003 -> 0.004.  Kenya
+# itself is not in the neighbour set.  An unverified tanzaniainsight.com claim
+# of a Mwanza case (6 Oct) is not corroborated by WHO/ECDC/wires and is ignored.
 SPILL_COMMON_SD = 0.6
 SPILL = {
-    "Uganda":                   dict(weekly_hazard=0.024, sd=0.7, elasticity=1.0, p_local_given_import=0.45, local_lag_weight=0.7),
+    "Uganda":                   dict(weekly_hazard=0.028, sd=0.7, elasticity=1.0, p_local_given_import=0.45, local_lag_weight=0.7),
     "South Sudan":              dict(weekly_hazard=0.010, sd=0.7, elasticity=0.6, p_local_given_import=0.45, local_lag_weight=0.7),
     "Central African Republic": dict(weekly_hazard=0.007, sd=0.7, elasticity=0.6, p_local_given_import=0.45, local_lag_weight=0.7),
     "Rwanda":                   dict(weekly_hazard=0.011, sd=0.7, elasticity=1.0, p_local_given_import=0.30, local_lag_weight=0.7),
     "Republic of the Congo":    dict(weekly_hazard=0.005, sd=0.8, elasticity=0.5, p_local_given_import=0.40, local_lag_weight=0.7),
     "Burundi":                  dict(weekly_hazard=0.007, sd=0.7, elasticity=0.8, p_local_given_import=0.35, local_lag_weight=0.7),
-    "Tanzania":                 dict(weekly_hazard=0.003, sd=0.8, elasticity=0.8, p_local_given_import=0.30, local_lag_weight=0.7),
+    "Tanzania":                 dict(weekly_hazard=0.004, sd=0.8, elasticity=0.8, p_local_given_import=0.30, local_lag_weight=0.7),
     "Zambia":                   dict(weekly_hazard=0.002, sd=0.8, elasticity=0.5, p_local_given_import=0.30, local_lag_weight=0.7),
     "Angola":                   dict(weekly_hazard=0.002, sd=0.8, elasticity=0.5, p_local_given_import=0.30, local_lag_weight=0.7),
+}
+
+# One-off exposure: the Kenyan traveller's transit through Uganda (2-3 Oct, road
+# Beni -> Kampala -> Entebbe, symptomatic).  P(>=1 confirmed secondary infection
+# acquired in Uganda) = 0.07: most travelling Ebola cases seed no confirmed
+# secondary case (Mali 2014 index child 0, Dallas 2014 2 HCWs, Lagos 2014 19);
+# exposure here was short and mostly road/airport contacts, but the patient was
+# late in illness (ill ~1 month, died 5 Oct) and Ugandan contacts are not yet
+# traced (Daily Monitor 6 Oct).  Timing: exposure 2-3 Oct, incubation 2-21 d,
+# + ~3 d to confirmation -> confirmed by 11/18/25 Oct/1 Nov with cdf below.
+SPILL_EXTRA_EVENTS = {
+    "Uganda": dict(p=0.07, cdf=[0.30, 0.70, 0.92, 1.00]),
 }
 
 # ------------------------------------------------------------ underreporting
@@ -119,9 +139,12 @@ REPORTING_SIGNALS = {
         # Surveillance process: contact follow-up 73-82% (target 95%), ring opening 42-62%,
         # suspect testing coverage < 75% over 21 d and < 25% in Nord-Kivu (SE38 profile),
         # 15-20% of cases from known contacts (MMWR) -> slightly lower than last run (0.40)
-        dict(name="surveillance_process", rate=0.38, logit_sd=0.55),
-        # epiforecasts ascertainment ~0.55; over-predicts cases; down-weighted
-        dict(name="model_posterior", rate=0.55, logit_sd=0.60),
+        # Africa CDC (1 Oct): only ~23% of expected contacts listed, ~80% of new cases
+        # arise outside contact lists; ~50% of validated suspects transferred to a CTE
+        dict(name="surveillance_process", rate=0.37, logit_sd=0.55),
+        # epiforecasts BVDOutbreakSize v3 (1 Oct, data to 27 Sep): reporting fraction
+        # 60% CI 0.42-0.65 (90% 0.35-0.80); infections 1.5-3.1x confirmed
+        dict(name="model_posterior", rate=0.53, logit_sd=0.55),
         # post-mortem share of new cases: 34% in wk40 (32% wk39)
         dict(name="post_mortem_share", rate=0.39, logit_sd=0.60),
     ],
@@ -142,9 +165,11 @@ REPORTING_STRUCT_SD = {"cases": 0.30, "deaths": 0.35}
 # more of the cohort in the last days -> larger unreported_this_week.
 # Cases: body mean 6.8 -> 7.2 d: NK suspect testing coverage < 25%, ring teams on
 # strike in Bunia, checkpoint attacks slow sample transport; lab turnaround still
-# same-day.  Deaths unchanged (ETU deaths same day; community swabs 1-2 d + lab).
+# same-day.  Fataki/Djugu samples blocked from Bunia since 27 Sep and no lab near
+# Biakato (>100 km transport) -> heavier dragged-backlog tail, Beta(2,26)->(2,22).
+# Deaths unchanged (ETU deaths same day; community swabs 1-2 d + lab).
 COHORT_WEEKLY_GROWTH = 0.24
 LATE = {
-    "cases":  dict(mean_days=7.2, mean_logsd=0.20, cv=0.65, tail_beta=(2, 26), tail_mean_days=24.0),
+    "cases":  dict(mean_days=7.2, mean_logsd=0.20, cv=0.65, tail_beta=(2, 22), tail_mean_days=24.0),
     "deaths": dict(mean_days=2.6, mean_logsd=0.25, cv=0.90, tail_beta=(2, 22), tail_mean_days=18.0),
 }
