@@ -115,3 +115,187 @@ Health zones with the most new cases, wk 38 → wk 39:
   - Sud-Ubangi: PEP and vaccination experts deployed to Bulu.
   - Treatments: Tshopo reports MBP134 and remdesivir.
 - **Recoveries:** cumulative 1,726 (13 Sep) → 1,902 (20 Sep) → 2,088 (27 Sep).
+
+---
+
+# INSP daily SitReps "MVE BDBV": N-0137 to N-0143 (28 Sep to 4 Oct 2026)
+
+Collected 2026-10-07, using only information published on or before 2026-10-07. Same source and method as above: the WP media and posts listings, then `pdftotext -layout`. October PDFs are under `/2026/10/`.
+This time the WP JSON listing and the PDFs downloaded directly, with no bot-check page.
+
+## Citations
+
+| Report date | N° | URL | Uploaded (date_gmt) |
+|---|---|---|---|
+| 28 Sep | 137 | https://insp.cd/wp-content/uploads/2026/10/SitRep_MVEBDB_137_28_09_2026.pdf | 2026-10-01 04:42 |
+| 29 Sep | 138 | …/2026/10/SitRep_MVEBDB_138_29_09_2026.pdf | 2026-10-01 04:43 |
+| 30 Sep | 139 | …/2026/10/SitRep_MVEBDB_139_30_09_2026.pdf | 2026-10-02 22:30 |
+| 1 Oct | 140 | …/2026/10/SitRep_MVEBDB_140_01_10_2026.pdf | 2026-10-02 22:32 |
+| 2 Oct | 141 | …/2026/10/SitRep_MVEBDB_141_02_10_2026.pdf (the PDF title and post title wrongly say "01/10/2026") | 2026-10-04 09:20 |
+| 3 Oct | 142 | **Not published.** It is absent from the media and posts listings, and the guessed URL returns 404 (checked 2026-10-07). | — |
+| 4 Oct | 143 | …/2026/10/SitRep_MVEBDB_143_04_10_2026.pdf | 2026-10-06 09:23 |
+
+N-0144 (5 Oct) and later were not yet uploaded on 2026-10-07 (404). **The latest available report date is 4 Oct (N-0143).** Uploads still lag the report date by 1.5–2.5 days.
+
+Other uploads in the period:
+- The weekly CNC profiles SE37 (uploaded 2026-10-04 09:12) and SE38 (uploaded 2026-10-05 15:10, three byte-identical copies `-1/-2/-3`; meeting of 30 Sep).
+- The SE38 Ebola slides add two points:
+  - Testing coverage of suspects stayed **below 75 % over the last 21 days**, and **Nord-Kivu tested less than a quarter of its suspects**.
+  - DHIS2-Tracker positivity among suspects is about 30 %, with a falling trend. Two new health-worker (PPL) infections were reported in Ituri (17–23 Sep).
+  - National vaccinated count: 6,726 (127 % of a 5,272 pre-registered target).
+
+## Consistency / silent revisions
+- **The national and provincial series is internally consistent from 27 Sep to 2 Oct.**
+  - Each day, the change in cumulative cases equals the stated new cases, and the change in cumulative deaths equals community plus CTE deaths.
+  - Each province's change equals its stated new cases and deaths, and the provinces sum to the national total.
+  - The national isolation census equals the sum of the provincial counts given in the text, and the samples total equals the sum of the provincial lab lines.
+- **3 Oct (N-0142) is missing.** Values are derived from N-0143's cumulative minus N-0143's 24-hour new counts:
+  - **8,544 cases / 4,114 deaths. That implies +102 cases and +34 deaths on 3 Oct**: Ituri +57/+19, NK +39/+13, HU +5/+2, Tshopo +1/0.
+  - The implied health-zone changes add up consistently: Mandima +20, Katwa +15, Bunia +10, Beni +9, Rwampara +8, Mambasa +4, Mabalako +4.
+  - The community/CTE split, samples and alerts for 3 Oct are unknown. 102 is the highest daily count since mid-Sep.
+  - It may partly be catch-up. Nothing in N-0143 says so, and it explicitly reports only 59 new cases for its own day.
+- **Silent health-zone re-attribution of Ituri deaths between Bunia and Rwampara. Province totals are unaffected.**
+  - 29 Sep: Bunia +4 deaths against 7 stated; Rwampara +4 against 1.
+  - 30 Sep: Rwampara's cumulative deaths *fell* from 369 to 366; Bunia +10 against 7 stated.
+  - 1 Oct: Bunia +1 against 6; Rwampara +6 against 1.
+  - This likely reflects CTE location versus residence. Health-zone death series for Bunia and Rwampara are unreliable day to day.
+- "A ventiler" is still frozen at 493.
+- Other data-quality flags:
+  - N-0138: the Haut-Uélé alert table is all zeros. The key message says contacts were "supérieur" (78.7 vs 73.5) when they actually fell from 82.0.
+  - N-0139: only 57.9 % of alerts were verified.
+  - N-0140: the alerts table gives 2,441 versus 2,402 in the text.
+  - N-0141: the title has the wrong date and the security section is empty.
+  - N-0143: the header repeats the stale "nouvelle ZS Alimbongo" text. Bas-Uélé isolation jumps to 52, from 16 on 2 Oct (about 6 admissions), which is implausible and probably a typo.
+  - Haut-Uélé census missing on 28 Sep; its psychosocial-support (SMSPS) data from Pawa are not transmitted.
+
+## Daily series (21 Sep–4 Oct)
+
+| Date | Cum cases | Cum deaths | New cases | New deaths (community/CTE) | Samples | Positivity | Contacts % | Isolated |
+|---|---|---|---|---|---|---|---|---|
+| 21 Sep | 7,773 | 3,759 | 40 | 27 (14/13) | 384 | 10.4 % | 84.5 | 839 |
+| 22 Sep | 7,820 | 3,779 | 47 | 20 (13/7) | 328 | 14.3 % | 78.3 | 885 |
+| 23 Sep | 7,890 | 3,799 | 70 | 20 (11/9) | 453 | 15.5 % | 83.4 | 893 |
+| 24 Sep | 7,946 | 3,833 | 56 | 34 (23/11) | 446 | 12.6 % | 79.2 | 848 |
+| 25 Sep | 7,989 | 3,852 | 43 | 19 (10/9) | 474 | 9.1 % | 77.8 | 828 |
+| 26 Sep | 8,067 | 3,901 | 78 | 49 (34/15) | 422 | 18.5 % | 74.7 | 773 |
+| 27 Sep | 8,116 | 3,924 | 49 | 23 (18/5) | 270 | 18.1 % | 75.9 | 817 |
+| 28 Sep | 8,171 | 3,954 | 55 | 30 (17/13) | 380 | 14.5 % | 82.0 | 759 |
+| 29 Sep | 8,224 | 3,982 | 53 | 28 (22/6) | 328 | 16.2 % | 78.7 | 851 |
+| 30 Sep | 8,300 | 4,018 | 76 | 36 (28/8) | 474 | 16.0 % | 80.6 | 842 |
+| 1 Oct | 8,376 | 4,042 | 76 | 24 (19/5) | 452 | 16.8 % | 81.3 | 869 |
+| 2 Oct | 8,442 | 4,080 | 66 | 38 (22/16) | 323 | 20.4 % | 73.1 | 846 |
+| 3 Oct* | 8,544 | 4,114 | 102 | 34 (?) | ? | ? | 73.8 | ? |
+| 4 Oct | 8,603 | 4,148 | 59 | 34 (23/11) | 331 | 17.8 % | 79.7 | 896 |
+
+*Derived; N-0142 not published.
+
+## Weekly aggregates
+| | Wk 39 (Mon 21–Sun 27 Sep) | Wk 40 (Mon 28 Sep–Sun 4 Oct) | Change |
+|---|---|---|---|
+| New confirmed cases | 383 | **487** (incl. 102 derived for 3 Oct) | **+27 %** |
+| New confirmed deaths | 192 (community 123, CTE 69) | **224**: 6 known days give community 131, CTE 59; 3 Oct's 34 unsplit | +17 % |
+| Community deaths / new cases | 32.1 % | 34.0 % (6 known days) | ↑ |
+| Samples / positives | 2,777 / 383 (13.8 %) | 2,288 / 385 over 6 days (16.8 %) | positivity ↑ |
+| Alerts | 14,830 | 14,205 (6 days) | ~flat per day |
+| Contacts seen (mean daily %) | ~79 % | 78.5 % (range 73.1–82.0) | ~flat |
+| Recoveries added | +186 | +147 | |
+
+Week 41 has no data yet. N-0144 (5 Oct) was not published by 7 Oct.
+
+Provincial new confirmed cases (deaths):
+
+| Province | Wk 39 | Wk 40 | Cum 4 Oct (deaths) |
+|---|---|---|---|
+| Ituri | 235 (126) | 268 (120), +14 % | 6,450 (2,968) |
+| Nord-Kivu | 116 (52) | **188 (91), +62 %** | 1,729 (1,005) |
+| Haut-Uélé | 24 (12) | 24 (12) | 359 (152) |
+| Tshopo | 4 (2) | 7 (1) | 50 (17) |
+| Bas-Uélé | 3 (0) | 0 | 10 (4) |
+| Sud-Ubangi | 1 (0) | 0 | 2 (1) |
+| Sud-Kivu | 0 | 0 | 3 (1) |
+| **Total** | **383 (192)** | **487 (224)** | **8,603 (4,148)**; CFR 48.2 % |
+
+Nord-Kivu reported more new cases than Ituri on 2 Oct (33 vs 28) and 4 Oct (33 vs 23). Ituri's share of new cases fell from 65 % (28 Sep) to 39 % (4 Oct).
+Over the six known days, positivity was 17.7 % in Ituri (211/1,192) and 16.3 % in NK (149/913).
+
+Health zones affected:
+- 64/167 since 2 Oct: **new HZ Alimbongo (Nord-Kivu, southern Lubero territory), 4 cases and 2 deaths at first report.** NK is now at 17/34 HZ.
+- Kayna (also southern Lubero) rose from 1 to 3 cases on 2 Oct, with 2 deaths. Seven provinces; 246 health areas, unchanged.
+- 39 HZ reported at least one case in wk 40: Ituri 17, NK 15, HU 5, Tshopo 2.
+
+Health-zone new cases, wk 39 → wk 40 (wk 40 = cum 4 Oct − cum 27 Sep):
+- Ituri:
+  - **Bunia 43 → 74.**
+  - Mandima 61 → 56, including +20 on 3 Oct.
+  - Rwampara 25 → 35.
+  - Mangala 9 → 19.
+  - Nia-Nia 24 → 18.
+  - Nizi 16 → 14.
+  - Lita 11.
+  - Mongbwalu 9 → 9.
+  - Komanda 20 → 8.
+  - Mambasa 8.
+  - Bambu 6.
+  - Kilo 3.
+  - Gethy 2.
+  - Nyankunde 2.
+  - Fataki, Lolwa and Rimba 1 each.
+- Nord-Kivu:
+  - Beni 56 → 56.
+  - **Katwa 15 → 41.**
+  - Butembo 23.
+  - Musienene 16, including 10 on 4 Oct.
+  - Mabalako 15.
+  - Kalunguta 7.
+  - Oicha 12 → 5.
+  - Vuhovi 5.
+  - Masereka, Mutwanga and Alimbongo 4 each.
+  - Kyondo 3.
+  - Kayna and Biena 2 each.
+  - Lubero 1.
+- Haut-Uélé:
+  - Pawa 12 → 10.
+  - Wamba 7.
+  - Boma Mangbetu 3 → 4.
+  - Rungu 2.
+  - Isiro 1.
+- Tshopo: Makiso-Kisangani 4, Mangobo 3.
+
+## Qualitative signals
+- **Trend.** Week 40 is up 27 % on week 39, driven by Nord-Kivu (Katwa, Butembo, Beni, Musienene, Mabalako) and by Bunia and Mandima in Ituri.
+  - INSP's wording every day: "Une transmission communautaire active et soutenue demeure observée" in Ituri, NK and HU. It notes an "accalmie" only in Tshopo (from 30 Sep).
+  - Positivity rose from 13.8 % to 16.8 %, while samples per day were roughly stable.
+- **Under-ascertainment.**
+  - Community (post-mortem swab+) deaths are about 34 % of new cases.
+  - Unswabbed bodies in Ituri: 19 (28 Sep), 15 (29 Sep), "others" (30 Sep), 27 (1 Oct), 10 (2 Oct). The reasons given are missing supplies and teams in Mandima and family refusals.
+  - Tshopo had 5 unswabbed bodies (4 Oct). There were swab failures in Boma Mangbetu (2, community resistance), and Bas-Uélé reports community death alerts as "faible et tardive".
+  - The safe-burial (EDS) completion rate in Ituri is 62–88 %. Ring opening is 42–62 % in Ituri and 48 % in NK on 4 Oct.
+  - SE38: suspect testing coverage was below 75 %, and below 25 % in NK.
+- **Contact follow-up** stayed at 73–82 % (mean 78.5 %), with about 30–32.7 k contacts under follow-up. NK is worst: 60.2 % on 2 Oct and 76.8 % on 4 Oct.
+  - Validated suspects fell to 256 on 4 Oct, the lowest, against 334–514 earlier in the week. Alerts on 4 Oct were the lowest at 1,991. This may be a weekend or reporting effect.
+- **Isolation census:** 759 → 896 (4 Oct), including the doubtful Bas-Uélé figure of 52.
+  - Ituri: 372–398 patients, 37–39 % bed occupancy, 27–39 critical.
+  - NK: 360–383 patients, 223–271 of them in standard (normé) facilities, so about 30 % are still outside CTEs. Occupancy 63–72 %, 15–21 critical at CTE Beni.
+  - HU: 69–74 patients, about 50 % occupancy. Tshopo: 4–20 patients, 13–65 %.
+  - Ituri lacks capacity at the Mambasa, Kilo, Mangala, Mandima and Lolwa CTEs, and 40 patients there have no food provision (4 Oct).
+- **Security.**
+  - 4 Oct report: health screening at the Zunguluka PoC (Mambasa, Ituri) has been halted since 3 Oct 15:00 after an attack attributed to ADF/NALU.
+  - Unidentified armed men tried to burn the PoC Maboya under construction, on the Butembo axis. The threat against all Butembo-axis PoCs persists.
+  - The PoC Butuhe has been non-functional since the 26 Sep attack.
+  - 1 Oct: a family tried to forcibly take a confirmed body from the HGR Beni morgue.
+  - 28 Sep: PCI activities suspended in Nizi because of insecurity.
+  - 2 Oct: ring teams on strike in Bunia. Community hostility persists in Gbonzunzu (Pawa) and resistance in Mangala, Fataki, Bambu and Rwampara.
+- **Cross-border and geography.**
+  - The standing key message is "Poursuivre la surveillance transfrontalière avec le Soudan du Sud". Dungu (HU, on the South Sudan border) is unchanged at 1 case.
+  - The Ituri HZs on the Uganda border (Aru, Ariwara, Mahagi, Tchomia, Kambala) had no new cases in wk 40.
+  - Mutwanga (Rwenzori, NK, near the Uganda border) had +4 in wk 40.
+  - Southward NK spread: the new HZ Alimbongo plus Kayna (+2) push the front from Butembo/Lubero towards Rutshuru/Goma.
+  - Sud-Ubangi (borders CAR and Rep. Congo) has had no new case since 22 Sep. Its contacts under follow-up dropped from 98 to 44, and it keeps the "corridor fluvial" message.
+  - Bas-Uélé (borders CAR) had no new cases. It holds 16 suspects in transit centres (CTs) in Poko, Bondo, Limba and Koteli (2 Oct), and 7 alerts at the Sukisa and Koteli PoCs were invalidated.
+  - Ituri PoCs intercepted travellers coming from Musienene and Beni (NK) at Mabakese (Mambasa), and a corpse from HGR Mandima.
+- **Health workers.** Two confirmed health workers in Tshopo (28 Sep) were neither vaccinated nor on PEP. A health worker was infected in Ganga (Bas-Uélé). Tshopo facilities show low staff vaccination, from 15.8 % to 33 %.
+- **Vaccination (ERVEBO).**
+  - Ituri: cumulative 602 (28 Sep) → 731 → 817 (30 Sep), then halted by a stock-out. On 4 Oct it was still suspended pending national EPI supply.
+  - Tshopo: stock-out, then 600 doses arrived (4 Oct) with 9,400 more announced.
+  - Bas-Uélé: 1,019 → 1,280 vaccinated (9.7 % of 13,202). Compassionate vaccination started in Aketi and Viadana.
+- **Recoveries:** 2,088 (27 Sep) → 2,235 (4 Oct).
