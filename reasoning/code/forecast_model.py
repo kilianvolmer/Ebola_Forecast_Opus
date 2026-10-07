@@ -244,6 +244,17 @@ def spillover(P, rng, sims):
         eff = cfg["local_lag_weight"] * lam_prev + (1 - cfg["local_lag_weight"]) * cumlam
         p_seed = 1 - np.exp(-eff)
         local = (u[:, None] < p_seed) & onward[:, None]
+        # one-off exposure events (e.g. a symptomatic traveller transiting the
+        # country): >=1 confirmed infection acquired in-country with probability p,
+        # confirmed by horizon k with probability cdf[k]; such a case is both an
+        # officially confirmed case and local transmission.
+        ev = getattr(P, "SPILL_EXTRA_EVENTS", {}).get(c)
+        if ev is not None:
+            happens = rng.random(n) < ev["p"]
+            t = rng.random(n)
+            by_k = np.array([t < ev["cdf"][k] for k in range(4)]).T & happens[:, None]
+            imported |= by_k
+            local |= by_k
         res[c] = {"imported_case": imported.mean(axis=0),
                   "local_transmission": local.mean(axis=0)}
         imp_any |= imported
