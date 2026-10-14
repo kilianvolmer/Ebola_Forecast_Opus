@@ -299,3 +299,57 @@ Health-zone new cases, wk 39 → wk 40 (wk 40 = cum 4 Oct − cum 27 Sep):
   - Tshopo: stock-out, then 600 doses arrived (4 Oct) with 9,400 more announced.
   - Bas-Uélé: 1,019 → 1,280 vaccinated (9.7 % of 13,202). Compassionate vaccination started in Aketi and Viadana.
 - **Recoveries:** 2,088 (27 Sep) → 2,235 (4 Oct).
+
+# N-0144 to N-0149 (5–10 Oct 2026), collected 2026-10-14
+
+Listing: `https://insp.cd/wp-json/wp/v2/media?per_page=30&orderby=date&order=desc&media_type=application`, read 2026-10-14 00:07 UTC. PDFs downloaded directly with curl (no bot check). Parsed with `pdftotext -layout`.
+
+| Report date | N° | URL | Uploaded (UTC) |
+|---|---|---|---|
+| 5 Oct | 144 | https://insp.cd/wp-content/uploads/2026/10/SitRep_MVEBDB_144_05_10_2026-2.pdf (only the `-2` file is listed) | 2026-10-07 11:19 |
+| 6 Oct | 145 | https://insp.cd/wp-content/uploads/2026/10/SitRep_MVEBDB_145_06_10_2026.pdf | 2026-10-08 02:31 |
+| 7 Oct | 146 | https://insp.cd/wp-content/uploads/2026/10/SitRep_MVEBDB_146_07_10_2026.pdf (re-uploaded as `…-1.pdf` 2026-10-11 14:27, byte-identical md5 fe929f94…) | 2026-10-09 16:33 |
+| 8 Oct | 147 | https://insp.cd/wp-content/uploads/2026/10/SitRep_MVEBDB_147_08_10_2026.pdf | 2026-10-11 14:29 |
+| 9 Oct | 148 | https://insp.cd/wp-content/uploads/2026/10/SitRep_MVEBDB_148_09_10_2026.pdf | 2026-10-11 14:31 |
+| 10 Oct | 149 | https://insp.cd/wp-content/uploads/2026/10/SitRep_MVEBDB_149_10_10_2026.pdf | 2026-10-11 22:55 |
+
+N-0150 (11 Oct) was not uploaded by the cutoff. Also new: the weekly CNC profile SE39 (`Repartition_hebdomadaire_des_cas_deces_letalite_SE39_2026.pdf`, uploaded 2026-10-12 08:14).
+
+## Consistency
+- Every day 5–10 Oct: Δcumulative cases = stated 24 h new cases; Δcumulative deaths = community (swab+) + intra-CTE deaths; provinces sum to the national totals and each province's Δcumulative equals its 24 h count (checked by script).
+- No silent revisions of the 4 Oct anchor (N-0144 builds on 8,603 / 4,148).
+- Health-zone cumulative changes 4→10 Oct sum to +375 (= national).
+- Completeness flags: on 8 and 10 Oct alerts came from only four provinces; on 10 Oct contact follow-up covers only the provinces that transmitted (15,672/19,346). Case and death counts are complete on their face (all affected provinces appear in Tableau 1 every day).
+
+## Daily series
+| Date | Cum cases | Cum deaths | New cases | New deaths (comm/CTE) | Samples | Positivity | Contacts % |
+|---|---|---|---|---|---|---|---|
+| 5 Oct | 8,665 | 4,178 | 62 | 30 (20/10) | 311 | 19.9% | 80.4 |
+| 6 Oct | 8,728 | 4,205 | 63 | 27 (17/10) | 523 | 12.0% | 82.0 |
+| 7 Oct | 8,787 | 4,242 | 59 | 37 (26/11) | 393 | 15.0% | 80.0 |
+| 8 Oct | 8,845 | 4,275 | 58 | 33 (14/19) | 390 | 14.9% | 83.5 |
+| 9 Oct | 8,914 | 4,315 | 69 | 40 (30/10) | 431 | 16.0% | 83.1 |
+| 10 Oct | 8,978 | 4,336 | 64 | 21 (13/8) | 445 | 14.3% | 81.0 (partial) |
+
+5–10 Oct (Mon–Sat): 375 cases (62.5/day), 188 deaths (31.3/day); 2,493 samples, positivity 15.0%; community deaths 120 = 32% of new cases.
+7 days 4–10 Oct: 434 cases, 222 deaths. Previous 7 days (27 Sep–3 Oct): 477, 213.
+
+## Provinces, 4→10 Oct (6 days) vs epi week 40 (7 days)
+- Ituri +189 (31.5/day; wk40 268 = 38.3/day) — down 18% per day.
+- Nord-Kivu +154 (25.7/day; wk40 188 = 26.9/day) — flat.
+- Haut-Uélé +20 (3.3/day; wk40 24 = 3.4/day) — flat; Wamba +11.
+- Tshopo +9 (wk40 7). Bas-Uélé +3 (wk40 0), incl. new HZ **Dakwa** (8 Oct) → 65/167 HZ, Bas-Uélé 4/11 HZ.
+- Sud-Kivu, Sud-Ubangi 0.
+
+## Health zones, 4→10 Oct
+Mandima +64 (wk40 56 in 7 days), Beni +49, Bunia +33 (wk40 74), Nizi +23, Katwa +23 (wk40 41), Rwampara +17, Butembo +17, Mabalako +16, Nia-Nia +13, Wamba +11, Kalunguta +8, Oicha +8, Pawa +8, Mutwanga +7, Bambu +6, Lubero +6, … Fataki +1, Alimbongo +1, Dakwa +1 (new).
+
+## Response notes (from the narrative sections)
+- Ituri PPL vaccination and the cross-immunity study remain suspended awaiting Ervebo (every report 6–10 Oct). Bas-Uélé provincial Ervebo stock exhausted (0 doses, 8–9 Oct). Haut-Uélé PPL vaccination launched 8 Oct (399 of 500 doses used by 10 Oct). Tshopo received 600 doses.
+- Safe and dignified burials (EDS): Ituri 57.6–78% of alerts realised; 32 failures on 8 Oct from refusals at Bambu, Mambasa, Mangala, Fataki, Mandima. Nord-Kivu 9 Oct: of 87 expected deaths 50 EDS, 36 bodies swabbed, 37 carried to next day; 10 Oct: of 101 expected, 53 EDS, 64 swabbed, 48 carried over. Tshopo 7 Oct: 3 of 8 bodies swabbed.
+- Mambasa suspect not referred for lack of CTE beds (9 Oct); in Ituri on 10 Oct only 1 of 5 validated PoC alerts was referred (patients refused transfer).
+- 5 Oct: a corpse arriving from Uganda intercepted at a Tchomia PoC (Lake Albert), swab result pending (not reported positive in later SitReps through 10 Oct).
+- Isolation census 945–950 (8–10 Oct); cumulative recovered 2,320 → 2,356.
+
+## 11 Oct (N-0150) — headline only, via the press
+N-0150 is not on insp.cd at the cutoff. Its headline (9,066 cases / 4,381 deaths, "dernier rapport de situation" of INSP) was published on 13 Oct by Reuters FR (Boursorama), AP (Al Jazeera; AP FR via Noovo gives "88 nouveaux cas") and CIDRAP (verified directly 14 Oct). 9,066 − 8,978 = 88 = AP's daily count, so these are the 11 Oct figures. Derived 11 Oct: +88 cases, +45 deaths. Epi week 41 (5–11 Oct): **463 cases, 233 deaths** (wk40: 487, 224).
