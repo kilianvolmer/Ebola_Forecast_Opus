@@ -723,3 +723,349 @@ One-week-ahead forecast for the week to 4 Oct, scored against the observed week-
 - **Kenya now has a confirmed importation, via Uganda by land and air.** Uganda carries an exposure risk until about 24 Oct, and its border controls were evaded.
 - South Sudan, CAR, RoC, Rwanda, Burundi, Zambia and Angola: no events.
 - The Tanzania "case" is unverified.
+
+## Update collected 2026-10-14 (published 7–14 Oct)
+
+Information cutoff: 2026-10-14. Everything here was published on or before that date. Each item gives its URL, publication date and data date. "NOT FOUND" means I searched and found nothing published by the cutoff. Anything marked [UNVERIFIED] has only one non-official source.
+
+### V0. INSP daily SitReps 144–149, read directly from insp.cd PDFs, plus SitRep 150 headline from secondary sources
+
+Upload times come from the WP media API (`https://insp.cd/wp-json/wp/v2/media?search=SitRep_MVEBDB`). Files are at `https://insp.cd/wp-content/uploads/2026/10/SitRep_MVEBDB_<N>_<DD>_10_2026.pdf`; SitRep 144 is `..._144_05_10_2026-2.pdf` and SitRep 146 is `..._146_07_10_2026-1.pdf`.
+
+| SitRep | Data date | Uploaded (UTC) | Cumulative confirmed | Cumulative deaths | New cases (by province) | New deaths (community + CTE) | Samples / positivity | Contact follow-up | Isolated | Recovered |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 144 | 5 Oct | 07 Oct 11:19 | 8,665 | 4,178 | 62 (I 30, NK 26, HU 5, T 1) | 30 (20+10) | 311 / 19.9% | 80.4% (23,741/29,535) | 890 | 2,259 |
+| 145 | 6 Oct | 08 Oct 02:31 | 8,728 | 4,205 | 63 (I 33, NK 30) | 27 (17+10) | 523 / 12.0% | 82.0% (26,105/31,832) | 1,066 | 2,269 |
+| 146 | 7 Oct | 09 Oct (re-uploaded 11 Oct) | 8,787 | 4,242 | 59 (I 29, NK 26, HU 4) | 37 (26+11) | 393 / 15.0% | 80.0% | 980 | 2,292 |
+| 147 | 8 Oct | 11 Oct 14:29 | 8,845 | 4,275 | 58 (I 20, NK 30, T 4, HU 3, **BU 1**) | 33 (14+19) | 390 / 14.9% | 83.5% | 950 | 2,320 |
+| 148 | 9 Oct | 11 Oct 14:31 | 8,914 | 4,315 | 69 (I 47, NK 17, **BU 2**, T 2, HU 1) | 40 (30+10) | 431 / 16.0% | 83.1% | 946 | 2,338 |
+| 149 | 10 Oct (pub. 11 Oct) | 11 Oct 22:55 | **8,978** | **4,336** | 64 (I 30, NK 25, HU 7, T 2) | 21 (13+8) | 445 / 14.3% | 81.0%* | 945 | 2,356 |
+| 150 | 11 Oct | **NOT on insp.cd at cutoff** (URL guesses for 150 and 151 return 404) | **9,066** | **4,381** | **88** (implied) | 45 (implied) | – | – | – | – |
+
+*In SitRep 149, follow-up covers only "les provinces ayant transmis leurs données": 19,346 contacts. The contact denominator is therefore incomplete.
+
+**Sources for the 11 Oct figures (9,066 cases / 4,381 deaths)**
+- Reuters FR via Boursorama, published 13 Oct 16:00: https://www.boursorama.com/actualite-economique/actualites/le-nombre-de-cas-d-ebola-en-rdc-depasse-les-9-000-donnees-5181cdc5c4415a5a73a6d2be9d947204
+  - "L'institut a recensé à ce jour 9.066 cas, selon son dernier rapport de situation … 4.381 morts."
+- AP FR via Noovo, published 13 Oct 19:03: https://www.noovo.info/nouvelles/international/article/plus-de-9000-de-cas-confirmes-debola-en-republique-democratique-du-congo/
+  - The latest report shows **88 new cases**, with "la transmission communautaire reste préoccupante."
+  - **"Officials say confirmed cases represent only about a third of all cases."** This is a paraphrase: AP's own wording, not an exact official quote.
+- AP via Al Jazeera, published 13 Oct: https://aljazeera.com/news/2026/10/13/dr-congo-ebola-cases-pass-9000-as-efforts-to-curb-transmission-falter
+  - 9,066 / 4,381, "efforts to curb transmission falter".
+  - WHO's Chikwe Ihekweazu: a BDBV vaccine efficacy trial is being prepared "in coming weeks".
+- Bénin Web TV, about 13 Oct: https://beninwebtv.bj/rdc-lepidemie-debola-depasse-9-000-cas-et-4-300-morts
+  - "338 nouvelles infections confirmées et 176 décès" between 6 Oct (8,728) and 13 Oct (9,066). "La progression s'est accélérée au cours de la dernière semaine."
+- CIDRAP, about 13 Oct: https://www.cidrap.umn.edu/ebola/ebola-cases-top-9000-dr-congo-outbreak
+  - 9,066 / 4,381 (CFR 48.2%).
+- **The data date of 11 Oct is my inference.** 9,066 − 8,978 = 88, which matches AP's "88 nouveaux cas", so these figures are the next SitRep after 149.
+- The 88 is the largest single day since 3 Oct (102). Whether it includes backlog is not known.
+
+**Week 41 (5–11 Oct), from INSP**
+- **463 new confirmed cases and 233 deaths.** Week 40 had 487 and 224, so **cases fell 4.9%** and **deaths rose 4%**.
+- Daily cases: 62, 63, 59, 58, 69, 64, 88. Daily deaths: 30, 27, 37, 33, 40, 21, 45.
+- Revision check: cumulative changes equal the stated 24-hour counts on every day from 5 to 10 Oct, so there were no revisions.
+
+**Provinces, 5–10 Oct (6 days)**
+
+| Province | New cases |
+|---|---|
+| Ituri | 189 |
+| Nord-Kivu | 154 |
+| Haut-Uélé | 20 |
+| Tshopo | 9 |
+| Bas-Uélé | 3 |
+| Total | 375 |
+
+The first 6 days of week 40 (28 Sep–3 Oct) had 428 cases (487 − 59), so the first 6 days of week 41 were 12% lower. Week 40's total included the 102-case day on 3 Oct. Nord-Kivu is running at about 26 a day against about 27 a day in week 40 (188 ÷ 7), which is flat.
+
+**Health zones, 4 Oct (SitRep 143) to 10 Oct (SitRep 149)**
+- **Mandima (Ituri) +64**, from 176 to 240, the largest increase of any zone.
+  - Daily: +19 (5 Oct, 13 of them community deaths), +3, +11, +8, **+18 (9 Oct, 14 community deaths)**, +5.
+  - Deaths went from 97 to 124.
+- **Beni +49** (393 to 442). Deaths went from 264 to 298.
+- Bunia +33 (1,779 to 1,812).
+- Katwa +23 (600 to 623).
+- Rwampara: 1,115 (5 Oct) to 1,131.
+- Butembo: 283 to 297.
+- Nia-Nia: 311 to 324.
+- Mambasa: 37 to 41.
+- Mabalako: 51 to 62. It had +6 on 10 Oct.
+- Wamba (Haut-Uélé): 119 to 127. It had +7 on 10 Oct.
+- Pawa: 90 to 98.
+- Alimbongo: 4 to 5, with 3 deaths.
+- Kayna stays at 3 and Lubero at 23.
+
+**BAS-UÉLÉ REACTIVATED**
+- The province went from 10 to 13 cases.
+- **Dakwa is a NEW health zone (1 case, 8 Oct)**, making 65 affected health zones, with 4 of 11 in Bas-Uélé. Ganga +2 on 9 Oct (now 5 cases).
+- SitRep 148: "les 2 nouveaux cas confirmés de la ZS de Ganga ne sont pas encore isolés ni pris en charge."
+- 16 new suspects were admitted to transit centres on 9 Oct (Bondo 7, Viadana 4, Ganga 3, Buta 1, Dakwa 1), and 26 people are in isolation.
+- **The provincial Ervebo stock is exhausted (0 doses)** (SitRep 147/148). There is no CTE in the province; only non-standard transit centres exist.
+- A security escort has been organised for the Buta–Dakwa axis.
+- WHO SitRep 21 had listed Buta and Ganga among the zones with no case in 21 days. This should be read together with the Kenyan case's Buta origin (V1).
+
+**Community deaths, 5–10 Oct:** 20, 17, 26, 14, 30, 13. That is 120 of 188 deaths, or **64%**.
+
+**Positivity and samples:** positivity 12.0–19.9%; 311–523 samples analysed a day.
+
+**Operational problems in the SitReps**
+- Nord-Kivu ring IPC: 65.8% (7 Oct), 56.5% (9 Oct) and 72.2% (10 Oct), with gaps in Katwa, Beni and Mabalako.
+- **Nord-Kivu suspect beds are 95.8% full (158/165), and 148 patients (31.2%) are managed outside CTE/CT** (SitRep 148). Ambulance data completeness is 57%.
+- Mambasa: suspects were not referred "faute de places" (9 and 10 Oct).
+- Ituri: 42 critical patients. The CT Mandima has no food for some patients.
+- Ituri ring vaccination and the cross-immunity study are "suspendues dans l'attente de l'approvisionnement en vaccin Ervebo par le PEV national" (SitReps 145–149).
+- Body-swab failures from refusals: 32.3% (8 Oct) and 28.6% (9 Oct), in Bambu, Mambasa, Mangala, Fataki, Mandima, Komanda, Nyakunde, Mongbwalu and Nia-Nia.
+- PoC Butuhe is still non-functional (since 26 Sep).
+- An EDS team was assaulted in Bundji quarter, Nord-Kivu (SitRep 148). Another attack on a team is reported in SitRep 145.
+- SitRep 144: a 33-year-old Ugandan driver travelling from Beni to Uganda was validated as a suspect at PoC PK5 but **"n'a pas pu être évacuée faute d'ambulance"**. His result is not reported.
+- SitRep 144: a female body coming from Uganda, en route to Tchomia for burial, was intercepted and swabbed; the result was pending.
+
+### V1. WHO AFRO Weekly External SitRep 21 (data to 4 Oct), posted 8 Oct 2026
+
+- Page: https://www.afro.who.int/countries/democratic-republic-of-congo/publication/ebola-bundibugyo-virus-disease-outbreak-5 (the slug was re-used; page updated "Thu, 08/10/2026 - 10:51")
+- PDF: https://iris.who.int/bitstreams/1f28125a-3712-4b7c-a31d-434adf5a6152/download
+- **SitRep 20 (data to 27 Sep) was NOT found** in the AFRO list, which jumps from 19 to 21.
+
+**Headline figures**
+- 487 cases and 224 deaths in the last 7 days. Cumulative 8,603 / 4,148 (48.2%). These match INSP.
+- 46 of 64 HZ had active transmission (a case in the last 21 days).
+- **245 health-worker cases and 47 health-worker deaths.**
+- 30,973 contacts under follow-up. Bed capacity is 1,539 at 58.2% occupancy. There are 26 laboratories with capacity of more than 4,700 tests a day.
+
+**WHO's trend assessment**
+- "the seven-day moving average rising again in early October following a decline through the second half of September."
+- "Ituri has declined substantially from its late-July/early-August peak but shows a recent upturn, while Nord-Kivu has rebounded sharply after a temporary decline from its mid-September peak."
+- 21-day comparison: 1,345 cases in 14 Sep–4 Oct against 1,674 in 24 Aug–13 Sep (−19.7%). By province: Ituri 1,004 to 791, Nord-Kivu 553 to 448, Haut-Uélé 100 to 78.
+- "the overall 21-day decline masks a recent reversal in trajectory … does not yet indicate sustained epidemic contraction."
+
+**Health zones over the same 21-day comparison**
+- **Mandima 15 to 129 (+760%)**, Mambasa 3 to 20, Nia-Nia 46 to 72.
+- Bunia 285 to 196, Nizi 120 to 54, Mangala 116 to 52, Lita 65 to 32, Komanda 76 to 40, Rwampara 106 to 95.
+- **Beni 111 to 165 (+48.6%)**, Butembo 101 to 41, Musienene 46 to 22, Katwa 175 to 77.
+- Isiro −82.8%. **Dungu has its first case.**
+
+**Deaths**
+- Weekly deaths: a peak of 364 in mid-August, 192 in 21–27 Sep, then **224 in 28 Sep–4 Oct**.
+- **The community share of deaths rose from 61.3% to 64.1% to 67.0%** over weeks 38–40. Community deaths went from 123 to 150.
+
+**Surveillance**
+- 17,005 alerts in week 40 (+14.7%), with 92.5% verified.
+- **Only 52.4% of investigated suspects were isolated and transferred.**
+- Average contact follow-up was 78.5%: "approximately one in five contacts not reached each day."
+- PoE/PoC: 234,857 travellers on 4 Oct, with 96.8% screened.
+
+**Kenya case: WHO's itinerary (important)**
+- "travelled from **Buta in Bas-Uélé** Province to Kisangani, Tshopo Province, arriving on 20 September 2026, where symptom onset was reportedly noted. He subsequently travelled to Beni … on 1 October … by road to Kampala, Uganda, on 2 October … by air from Entebbe … to Nairobi on 3 October."
+- **This confirms ABC's Buta claim** (U8 in the previous update). It implies undetected exposure in Buta or along the route, and he was symptomatic in Kisangani for about 10 days.
+- He had 28 contacts listed, and 23 flight passengers and crew were being traced.
+
+**Risk and response**
+- Risk is very high in DRC, high for countries with land borders, and low elsewhere.
+- Countries were re-prioritised:
+  - **DRC and Kenya are Priority 1A (response)**.
+  - Uganda, CAR, South Sudan, RoC, Burundi and Rwanda are Priority 1B.
+  - Angola, Ethiopia, Tanzania and Zambia are Priority 2.
+  - **WHO lists Tanzania as a preparedness country, not an affected one.**
+- DRC has a revised 180-day response plan costed at **US$1.3 billion**.
+
+**Vaccines and trials**
+- 8,497 people have been vaccinated with Ervebo across 15 HZ in 5 provinces. **"In Ituri, vaccination and the study of cross-immunity … temporarily suspended pending replenishment of vaccine stocks."**
+- PARTNERS has enrolled 520. EBO-PEP has enrolled 307 (230 randomised to obeldesivir or placebo, plus 77 in a remdesivir cohort).
+
+**Infection control and burials**
+- Nord-Kivu's mean IPC score is 33%. Only 12 of 25 Nord-Kivu IPC rings were operational.
+- Nord-Kivu: 45 safe burials against 88 alerts (44 new and 44 carried forward).
+
+**WHO's overall interpretation:** "The outbreak of BVD remains uncontrolled despite expanded response capacity."
+
+### V2. WHO Disease Outbreak News DON619 (published 8 Oct 2026, data to 6 Oct)
+
+- URL: https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON619
+- 8,728 confirmed cases, 4,205 deaths, CFR 48.2%, 2,269 recovered.
+- "transmission remains intense, although the burden is unevenly distributed."
+- Weekly cases went from 475 to 487 (+2.5%). Deaths went from 222 to 224.
+  - Note that WHO's week-39 figure of 475 differs from INSP's 383. WHO is probably using a different week alignment.
+- The 7-day average is 72 a day.
+- **Since DON618 (25 Sep), 264 of 372 deaths (71%) were in the community.**
+- 64 HZ affected, of which 48 had a case in the past 21 days.
+- Contact follow-up: 80.4% (23,741 of 29,535) on 4 Oct.
+- Kenya: WHO was notified 5 Oct. "presumes infection in a health facility or community while seeking care." Contact tracing is under way in Kenya and Uganda, but **no Ugandan contact count is given**.
+- Risk assessment is unchanged (DRC very high, neighbours high). A rapid risk assessment for Kenya is in progress.
+
+### V3. ECDC
+
+**Live page, updated 12 Oct 13:35:** https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda
+- Data to 10 Oct (reported 11 Oct): 8,978 / 4,336, 945 hospitalised, 2,356 recovered, 81% of contacts followed. These are identical to INSP SitRep 149.
+- By province: Ituri 6,639 / 3,074; Nord-Kivu 1,883 / 1,075; Haut-Uélé 379 / 159; Tshopo 59 / 22; Bas-Uélé 13 / 4 (4/11 HZ); Sud-Kivu 3 / 1; Sud-Ubangi 2 / 1. 65 of 167 HZ.
+- **Kenya, 11 Oct: "108 of 122 listed contacts … in quarantine and had not developed symptoms."**
+- No mention of Tanzania.
+
+**CDTR week 41 (3–9 Oct), published about 9 Oct:**
+- PDF: https://www.ecdc.europa.eu/sites/default/files/documents/communicable-disease-threats-report-week-41-2026.pdf (page: https://www.ecdc.europa.eu/en/node/42241)
+- Data to 6 Oct: 8,728 / 4,205, 1,066 hospitalised, 82% of contacts followed. This matches INSP SitRep 145.
+- Kenya: 28 contacts quarantined.
+- EU risk: low for travellers and very low for EU residents. No trend language.
+- Since 22 Sep, ECDC experts have been deployed in Bunia through GOARN.
+
+### V4. US CDC situation summary (updated 13 Oct)
+
+- URL: https://www.cdc.gov/ebola/situation-summary/index.html
+- Data to 10 Oct: DRC 8,978 / 4,336. Uganda 20 confirmed and 1 probable, 2 confirmed deaths and 1 probable death. Kenya 1 / 1. France 1. Total 9,000.
+- An earlier version (data to 7 Oct, via search snippets) had 8,787 / 4,242.
+- "spreading substantially faster than previous Ebola outbreaks … second-largest on record."
+- US entry restrictions: anyone in DRC within 21 days is barred from flights to the US. Arrivals from Uganda or South Sudan are funnelled through designated airports.
+- Travel notices: Level 4 for Ituri and Nord-Kivu; Level 3 for Haut-Uélé and Tshopo.
+
+### V5. Africa CDC
+
+**Kaseya virtual briefing on 8–9 Oct**
+- Source: Tribune (Nigeria), published 9 Oct: https://tribuneonlineng.com/ebola-kenya-case-travelled-through-drc-uganda-before-death-africa-cdc/amp/
+- On Kenya: the patient "crossed into Uganda on October 1 at the **Kasindi border**". This conflicts with WHO's "Beni 1 Oct, Kampala 2 Oct", but the difference is minor. "It becomes an outbreak when we start seeing local transmission."
+- **266 health workers infected, 50 deaths.** WHO says 245 and 47 as of 4 Oct.
+- Kaseya said recent declines should be read cautiously because insecurity and community resistance affected the response and data collection.
+- **About 70% of deaths in the latest week were in the community.**
+- Contact follow-up is about 82% "may not reflect the true situation". Contacts per case rose from under 10 to about 24. **"Effective contact tracing is around 40%" against a 95% target.**
+- 654 people recruited to the monoclonal antibody trial and 437 to obeldesivir PEP. 70,000 Ervebo doses allocated, and more than 7,700 health and frontline workers vaccinated. About US$2.9bn pledged after the G20.
+
+**CIDRAP, about 7–8 Oct:** https://www.cidrap.umn.edu/ebola/kenya-10-people-quarantine-officials-try-reach-57-more-contacts-deceased-ebola-patient
+- Kaseya: 60% of deaths are in the community and **70% of new cases have no known contacts**. "There are so many other people who are becoming sick, who are not tested, treated, or listed."
+- Roche is sending 2 molecular instruments to Bunia.
+
+**Africa CDC solidarity statement on Kenya, 6 Oct:** https://africacdc.org/news-item/africa-cdc-expresses-solidarity-with-kenya-and-calls-for-stronger-regional-ebola-preparedness/
+
+**[UNVERIFIED]** Search snippets attribute to Kaseya, at the World Health Summit in Berlin (reported about 12 Oct), the claim that the Kenyan patient "was not on the contact list, was not followed, and was not even tested while he was sick for one month". Devex covered this (https://www.devex.com/news/kenya-ebola-case-exposes-contact-tracing-failures-says-africa-cdc-chief-113592) but the page returned 403, so I could not read it.
+
+### V6. DRC government and local media
+
+**Radio Okapi, 11 Oct (new Goma–Gisenyi restrictions):** https://www.radiookapi.net/2026/10/11/actualite/societe/goma-gisenyi-de-nouvelles-restrictions-aux-frontieres-ravivent-les
+- Since 10 Oct, restrictions apply at the Petite and Grande Barrière crossings, with no official communication.
+- Congolese without resident status can no longer stay overnight in Rwanda, and some travellers were turned back.
+- Sources link the measures to Ebola, "following recently confirmed Ebola cases in the **Kayna** health zone (south Lubero)".
+- INSP still shows Kayna at 3 cumulative cases with no change over 5–10 Oct, so the trigger is unclear. It may be Alimbongo, which is also in Lubero territory.
+
+**Radio Okapi, 8 Oct:** https://www.radiookapi.net/2026/10/08/actualite/sante/aucun-centre-de-traitement-debola-na-ferme-ses-portes-beni
+- The Beni coordinator denies rumours that ETCs have closed.
+
+**Other Radio Okapi items**
+- 10 Oct: more than 300 Nord-Kivu schools received prevention kits. https://www.radiookapi.net/2026/10/10/actualite/sante/ebola-plus-de-300-ecoles-du-nord-kivu-dotees-de-materiels-de-prevention
+- 12 Oct: the Butembo children's parliament warns of a lack of water in schools. https://www.radiookapi.net/2026/10/12/actualite/societe/ebola-butembo-le-parlement-denfants-alerte-sur-le-manque-deau-dans
+
+**Ministry of Health:** no new press conference or trend statement found after Kamba's 2 Oct statement ("pic derrière nous").
+
+**actualite.cd and 7sur7.cd:** no relevant 7–14 Oct articles came up in search; actualite.cd was not fetched directly.
+
+**Security**
+- AP (Al Jazeera, 13 Oct) and Africanews (7 Oct) report that a local politician in Butembo was beaten to death in late September or early October after promoting the Ebola response on radio.
+- Al Jazeera (11 Oct, https://www.aljazeera.com/news/2026/10/11/ebola-spreads-in-eastern-drc-as-kenya-confirms-imported-case) reports attacks on responders in Beni and Butembo.
+- I found no new reports of response-worker killings or strikes in the window beyond what the INSP SitReps contain.
+
+### V7. MSF and other NGOs
+
+**Africanews, 7 Oct:** https://www.africanews.com/2026/10/07/msf-warns-ebola-spread-in-dr-congos-north-kivu-province-is-out-of-control/
+- MSF calls Nord-Kivu spread "out of control". It says **75% of all deaths are community deaths**, and most new cases come from unknown chains.
+- "All neighbouring health zones" of Butembo now have confirmed cases, and the virus is moving into rural areas.
+
+**Al Jazeera, 11 Oct (MSF's Hoffmann):** "For weeks, treatment capacity has stretched to its limit."
+
+**No MSF release after 5 Oct was found.**
+
+### V8. Kenya
+
+**Suspected second case: negative**
+- Reuters via Al Jazeera, published 8 Oct: https://www.aljazeera.com/news/2026/10/8/kenyan-patient-suspected-of-ebola-infection-tests-negative
+- A 20-year-old man in **Wajir County** who had also travelled DRC → Uganda → Kenya tested negative on preliminary results. The governor said: "the sample is NEGATIVE for Ebola Virus Disease."
+
+**How the contact counts grew**
+- 28 contacts (6 Oct).
+- 10 quarantined and 57 more sought (CIDRAP, about 7 Oct).
+- 66 quarantined at the National Police Service Hospital (The Star, 9 Oct: https://www.the-star.co.ke/health/2026-10-09-ebola-cases-rise-in-drc-border-with-uganda-as-kenya-tracks-contacts).
+- **122 contacts listed and verified, 108 (88.5%) quarantined, none symptomatic** (CS Duale, 11 Oct).
+
+**CS Duale's 11 Oct update**
+- Sources:
+  - Kenyans.co.ke, 11 Oct 17:56: https://www.kenyans.co.ke/news/127777-ministry-health-confirms-all-122-ebola-contacts-traced
+  - Reuters via CNBC Africa, 12 Oct: https://www.cnbcafrica.com/2026/kenya-finds-no-new-ebola-cases-after-293-tests
+  - The Standard: https://www.standardmedia.co.ke/health/health-science/article/2001559920/kenya-quarantines-108-ebola-contacts-as-no-new-cases-are-recorded
+  - KBC: https://www.kbc.co.ke/duale-108-ebola-contacts-under-quarantine-none-showing-symptoms/
+  - Nation: https://nation.africa/kenya/health/no-new-ebola-case-among-108-quarantined-contacts-in-kenya-5628300
+- **293 samples from 289 alerts have been tested, and only the index case was positive.**
+- 667,675 travellers screened at 26 PoEs. 241 isolation beds.
+
+**CIDRAP's summary:** "Kenyan officials: No new Ebola cases in past week" (https://www.cidrap.umn.edu/ebola/kenyan-officials-no-new-ebola-cases-past-week). The index patient was exposed in DRC, and his last exposure of Kenyan contacts was 5 Oct, so the 21-day window ends about **26 Oct**.
+
+**No second confirmed case in Kenya** was reported by 14 Oct.
+
+### V9. Uganda and the other neighbours
+
+**Uganda**
+- No new case reported.
+- The US Embassy Kampala health alert of 7 Oct (https://ug.usembassy.gov/health-alert-u-s-embassy-kampala-uganda-october-7-2026/; it returned 403, so this is from the search snippet) says the Uganda MoH "is conducting contact tracing", and "no known cases of Ebola in Uganda".
+- **No Ugandan contact numbers or outcome have been published** (searched the Daily Monitor, WHO DON619 and SitRep 21).
+- The exposure window in Uganda (2–3 Oct; Kasindi/Beni → Kampala → Entebbe) runs to about 24 Oct.
+- INSP SitRep 144 records a suspected Ugandan driver travelling Beni → Uganda on 5 Oct who was not evacuated; his outcome is unknown.
+
+**Tanzania (Mwanza claim)**
+- Still **UNVERIFIED and most likely false**. The only source is tanzaniainsight.com (6 Oct).
+- No Tanzanian case appears in any official or major outlet: WHO SitRep 21 (8 Oct) classes Tanzania as Priority 2 preparedness, and ECDC (12 Oct), CDC (13 Oct) and the Wikipedia country table list none.
+- There was no explicit government denial in the window.
+
+**Rwanda:** no case. New Goma–Gisenyi movement restrictions apply from 10 Oct (see V6).
+
+**South Sudan, CAR, Republic of the Congo, Burundi, Zambia, Angola:** no suspected or confirmed cases reported 7–14 Oct (searched). WHO SitRep 21 puts CAR, South Sudan, RoC, Burundi and Rwanda at Priority 1B.
+
+**Netherlands:** one medevac on 1 Oct (already known). No new medevacs.
+
+### V10. Models
+
+**epiforecasts BVDOutbreakSize v3: NOT UPDATED since the previous run**
+- Summary page: "Last updated: 1 October 2026. Data as of: 27 September 2026." Verified by curl on 14 Oct, although the HTTP Last-Modified header is 13 Oct 23:57, so the site was rebuilt without new estimates.
+- The figures are unchanged from the 7 Oct update:
+
+| Estimate | Value |
+|---|---|
+| Latest R | 0.67–0.93 (60% CrI), 0.56–1.05 (90% CrI) |
+| Growth rate (per day) | −0.027 to −0.006 (60% CrI) |
+| Cumulative infections | 14,801–21,712 (60% CrI) |
+| Mandima R | 1.06–2.16 |
+
+- The national forecast covers only the week to 4 Oct (median 446). It was scored against observed 487.
+- The release cadence seems to be roughly weekly or fortnightly, so a new release could come around 15 Oct. This is unknown.
+
+**Other models and estimates**
+- No new preprints were found in 7–14 Oct.
+- The latest already-known items are the medRxiv hierarchical Rt preprint v2 (https://www.medrxiv.org/content/10.64898/2026.08.19.26360792v2.full) and the Virological phylodynamic R posts with data to 6 Sep (R 0.72 for 15 Jun–29 Aug).
+- WHO SitRep 21 mentions "regional cross-border risk modelling" used for prioritisation, but gives no numbers.
+
+### V11. Vaccines and trials
+
+- The **TUMAINI** Phase 2/3 platform trial of BDBV vaccines in contacts is registered as NCT07842107 (https://clinicaltrials.gov/study/NCT07842107), sponsored by the University of Antwerp. It is **not yet recruiting**, with an estimated start of 20 Oct 2026. CIDRAP (about 13 Oct) says CEPI is preparing Tumaini with Ervebo plus 2 or more BDBV candidates. The BRAVO study has vaccinated 857 frontline workers.
+- Wikipedia says the ChAdOx1-BDBV Phase 1b began on 6 Oct. This is unverified.
+- Ervebo stock-outs: Ituri vaccination is suspended, and Bas-Uélé's provincial stock is at 0. Tshopo received 400 doses for Makiso-Kisangani (SitRep 144).
+
+### V12. What these updates mean for each forecast question
+
+**Counts.** The latest official figure is **9,066 cases and 4,381 deaths, with data to 11 Oct** (INSP via Reuters and AP, 13 Oct). The latest PDF-verified figure is 8,978 / 4,336 for 10 Oct.
+
+**Trend**
+- Week 41 (5–11 Oct) had **463 cases**, against 487 in week 40 and 383 in week 39. Deaths were 233, against 224.
+- So there is a plateau at a high level after the week-40 rebound, not a return to decline.
+- Nord-Kivu is steady at about 26 a day.
+- Ituri is driven by Mandima, Beni (in Nord-Kivu) and Bunia.
+- WHO (8 Oct): "remains uncontrolled". AP (13 Oct): "efforts … falter".
+
+**Under-ascertainment**
+- Community deaths are 64–71% of deaths (and 75% per MSF).
+- Africa CDC: about 70% of new cases have no known contacts, and effective contact tracing is about 40%.
+- AP: officials say confirmed cases are about one third of all cases.
+- Only about 52% of suspects are isolated.
+- Nord-Kivu suspect beds are 96% full, with 31% of patients managed outside CTEs.
+
+**Geographic expansion**
+- **Dakwa (Bas-Uélé) is the 65th HZ (8 Oct).** Ganga has 2 new untreated cases.
+- The Kenyan case originated in Buta and became ill in Kisangani, which suggests hidden transmission in Bas-Uélé and Tshopo.
+- Dungu has its first case (WHO SitRep 21).
+
+**Spillover**
+- Kenya has 1 case, no secondary cases yet, and 122 contacts followed to about 26 Oct.
+- Uganda has had no case, but its exposure window runs until about 24 Oct and its contact data are unpublished.
+- Tanzania is unverified and probably false. No other neighbour has reported an event.

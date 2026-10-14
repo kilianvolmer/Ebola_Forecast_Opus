@@ -350,3 +350,6 @@ Mandima +64 (wk40 56 in 7 days), Beni +49, Bunia +33 (wk40 74), Nizi +23, Katwa 
 - Mambasa suspect not referred for lack of CTE beds (9 Oct); in Ituri on 10 Oct only 1 of 5 validated PoC alerts was referred (patients refused transfer).
 - 5 Oct: a corpse arriving from Uganda intercepted at a Tchomia PoC (Lake Albert), swab result pending (not reported positive in later SitReps through 10 Oct).
 - Isolation census 945–950 (8–10 Oct); cumulative recovered 2,320 → 2,356.
+
+## 11 Oct (N-0150) — headline only, via the press
+N-0150 is not on insp.cd at the cutoff. Its headline (9,066 cases / 4,381 deaths, "dernier rapport de situation" of INSP) was published on 13 Oct by Reuters FR (Boursorama), AP (Al Jazeera; AP FR via Noovo gives "88 nouveaux cas") and CIDRAP (verified directly 14 Oct). 9,066 − 8,978 = 88 = AP's daily count, so these are the 11 Oct figures. Derived 11 Oct: +88 cases, +45 deaths. Epi week 41 (5–11 Oct): **463 cases, 233 deaths** (wk40: 487, 224).

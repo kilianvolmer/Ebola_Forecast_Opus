@@ -1,4 +1,4 @@
-# Forecast code (runs from 2026-09-30 onward; 2026-10-07 adds SPILL_EXTRA_EVENTS)
+# Forecast code (runs from 2026-09-30 onward; 2026-10-07 adds SPILL_EXTRA_EVENTS; 2026-10-14 uses the same model)
 
 - `forecast_model.py <forecast_date>` — reads `params_<YYYY_MM_DD>.py`, simulates, writes the five CSVs to `forecasts/all/*/<forecast_date>_full.csv` and prints diagnostics.
 - `params_<YYYY_MM_DD>.py` — every judgment call for that run as a named, commented constant.
