@@ -353,3 +353,86 @@ Mandima +64 (wk40 56 in 7 days), Beni +49, Bunia +33 (wk40 74), Nizi +23, Katwa 
 
 ## 11 Oct (N-0150) — headline only, via the press
 N-0150 is not on insp.cd at the cutoff. Its headline (9,066 cases / 4,381 deaths, "dernier rapport de situation" of INSP) was published on 13 Oct by Reuters FR (Boursorama), AP (Al Jazeera; AP FR via Noovo gives "88 nouveaux cas") and CIDRAP (verified directly 14 Oct). 9,066 − 8,978 = 88 = AP's daily count, so these are the 11 Oct figures. Derived 11 Oct: +88 cases, +45 deaths. Epi week 41 (5–11 Oct): **463 cases, 233 deaths** (wk40: 487, 224).
+
+# N-0150 to N-0157 (11–18 Oct 2026), collected 2026-10-21
+
+Listing: `https://insp.cd/wp-json/wp/v2/media?per_page=40&orderby=date&order=desc&media_type=application`, read 2026-10-21 00:10 UTC (`search=MVEBDB` gives the same files). Newest upload is N-0157 at 2026-10-19 20:11. Direct URLs for N-0158 (19 Oct), N-0159 (20 Oct) and the SE41 profile all return 404. PDFs were downloaded with curl and parsed with `pdftotext -layout`. Press searches found no figures newer than N-0157.
+
+| Report date | N° | URL | Uploaded (UTC) |
+|---|---|---|---|
+| 11 Oct | 150 | https://insp.cd/wp-content/uploads/2026/10/SitRep_MVEBDB_150_11_10_2026.pdf | 2026-10-14 08:13 |
+| 12 Oct | 151 | https://insp.cd/wp-content/uploads/2026/10/SitRep_MVEBDB_151_12_10_2026.pdf | 2026-10-14 08:16 |
+| 13 Oct | 152 | https://insp.cd/wp-content/uploads/2026/10/SitRep_MVEBDB_152_13_10_2026.pdf | 2026-10-15 16:38 |
+| 14 Oct | 153 | https://insp.cd/wp-content/uploads/2026/10/SitRep_MVEBDB_153_14_10_2026.pdf | 2026-10-16 06:50 |
+| 15 Oct | 154 | https://insp.cd/wp-content/uploads/2026/10/SitRep_MVEBDB_154_15_10_2026.pdf | 2026-10-17 10:53 |
+| 16 Oct | 155 | https://insp.cd/wp-content/uploads/2026/10/SitRep_MVEBDB_155_16_10_2026.pdf | 2026-10-18 08:21 |
+| 17 Oct | 156 | https://insp.cd/wp-content/uploads/2026/10/SitRep_MVEBDB_156_17_10_2026.pdf | 2026-10-19 08:58 |
+| 18 Oct | 157 | https://insp.cd/wp-content/uploads/2026/10/SitRep_MVEBDB_157_18_10_2026.pdf | 2026-10-19 20:11 |
+
+Also new: the weekly CNC profile SE40 (`Repartition_hebdomadaire_des_cas_deces_letalite_SE40_2026.pdf`, uploaded 2026-10-19 08:04, meeting of 14 Oct). It covers 4–10 Oct: 434 cases vs 477 the week before, 222 vs 213 deaths, matching our series. No new information.
+
+## Consistency
+- **N-0150 confirms the press-derived headline.** It gives 9,066 cases and 4,381 deaths, with +88 cases and 45 deaths (37 community + 8 in CTE). The headline-only row has been replaced. Tableau 1 misprints the total as 9 065 and Haut-Uélé as 382; Tableau 2 and the HZ sum give 383 and 9,066. The header also repeats "Date du rapport : 12 octobre".
+- **Silent revision on 12 Oct (−1).** Ituri reads 6,734, but 6,695 + 40 = 6,735. Adja HZ went from 12 to 11. National 9,144 = 9,066 + 79 − 1. No other revisions were found.
+- All other days: Δcumulative cases = stated 24 h count, and Δdeaths = community + CTE deaths. Provinces sum to the national totals. Tableau 2 HZ rows sum to the province totals, except that the Wanie-Rukula (Tshopo, 1 case) row is missing on 14 and 18 Oct while the province total still includes it.
+- Over 11→18 Oct, HZ changes sum to +486 = 9,552 − 9,066. The stated 24 h counts for 12–18 Oct sum to 487.
+- **N-0155 (16 Oct).** The lab section lists 455 samples and 65 positives; the 2 Nord-Ubangi positives are not in it, and no national positivity is stated. The headline mistypes the date as "16 septembre".
+- **Completeness.** Sud-Ubangi alerts were ND on 12, 16, 17 and 18 Oct, and Sud-Kivu did not transmit on 13 Oct. Contact follow-up only covers the provinces that transmitted. Rungu HZ did not report contacts on 14 Oct. Tshopo/Bafwasende vaccination data have been missing for four days (16–18 Oct). Ituri vaccination data for the day were not transmitted on 16 and 18 Oct.
+- No statement about lab backlogs or delays in any report. Upload lag stays around 1.5–2.5 days after the report date.
+
+## Daily series
+| Date | N° | Cum cases | Cum deaths | New cases | New deaths (comm/CTE) | Samples | Positivity | Contacts seen/listed (%) | Isolated | Cum recovered |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 11 Oct | 150 | 9,066 | 4,381 | 88 | 45 (37/8) | 423 | 20.8% | 21,512/27,043 (79.5) | 895 | 2,389 |
+| 12 Oct | 151 | 9,144 | 4,410 | 79 | 29 (18/11) | 419 | 18.9% | 25,469/32,811 (77.6) | 899 | 2,418 |
+| 13 Oct | 152 | 9,212 | 4,441 | 68 | 31 (20/11) | 394 | 17.3% | 26,870/32,864 (81.8) | 903 | 2,448 |
+| 14 Oct | 153 | 9,277 | 4,478 | 65 | 37 (22/15) | 506 | 12.8% | 25,956/33,264 (78.0) | 924 | 2,486 |
+| 15 Oct | 154 | 9,348 | 4,510 | 71 | 32 (18/14) | 462 | 15.4% | 27,976/35,306 (79.2) | 916 | 2,507 |
+| 16 Oct | 155 | 9,415 | 4,536 | 67 | 26 (18/8) | 455 | (14.7%*) | 26,216/33,125 (79.1) | 916 | 2,522 |
+| 17 Oct | 156 | 9,455 | 4,561 | 40 | 25 (9/16) | 411 | 9.7% | 28,144/35,162 (80.0) | 925 | 2,530 |
+| 18 Oct | 157 | 9,552 | 4,602 | 97 | 41 (30/11) | 500 | 19.4% | 25,164/32,744 (76.9) | 937 | 2,550 |
+
+\*Positivity for 16 Oct is computed as 67/455; it is not stated in the report.
+
+The 24 h new-case counts above come from the reports. Alerts received were 2,503 / 3,100 / 3,140 / 4,048 / 3,779 / 3,320 / 2,659 / 3,244. Validated suspects were 334 / 522 / 513 / 612 / 545 / 530 / 458 / 474.
+
+**Epi week 42 (12–18 Oct):** 486 net new cases (487 stated), 221 deaths (135 community / 86 CTE). That is 3,147 samples at 15.5% positivity. Community deaths were 28% of new cases.
+**Epi week 41 (5–11 Oct):** 463 cases, 233 deaths, 2,916 samples at 15.9% positivity.
+**Change:** cases +5%, deaths −5%. The week ends on a high point: 17 Oct was 40 (the lowest) and 18 Oct was 97 (the highest since the 102 derived for 3 Oct).
+
+## Provinces: week 42 (12–18 Oct) vs week 41 (5–11 Oct), cases / deaths
+- **Ituri:** 265 / 118 vs 245 / 131. The 266 stated counts include the −1 Adja revision.
+- **Nord-Kivu:** 173 / 84 vs 182 / 87. Daily counts were 27, 25, 28, 22, 14, 9, then 48 on 18 Oct.
+- **Haut-Uélé:** 32 / 15 vs 24 / 10. Wamba +21.
+- **Tshopo:** 14 / 3 vs 9 / 5. Bafwasende +10, including 7 on 15 Oct at 43.8% positivity.
+- **Nord-Ubangi (new, 8th province):** 2 / 1, both on 16 Oct in HZ Wapinda (66/178 HZ).
+- Bas-Uélé, Sud-Kivu and Sud-Ubangi: 0. Bas-Uélé is still at 13 with 0 positives from about 15–27 samples a day.
+
+## Health zones, 11→18 Oct (cum differences)
+Mandima +79, Beni +66, Bunia +63, Rwampara +35, Mambasa +31, Wamba +21, Katwa +16, Vuhovi +16 (15 on 18 Oct alone), Butembo +15, Nizi +14, Mangala +12, Mabalako +12, Oicha +10, Bafwasende +10, Komanda +9, Kalunguta +9, Musienene +9, Lita +7, Kyondo +7, Lubero +7, Isiro +6, Nia-Nia +4, Pawa +4, Aru +3, Mongbwalu +3, Masereka +3, Kabondo +3, Bambu +2, Wapinda +2 (new), then single cases. Adja −1 (revision).
+- 11 Oct: Bunia 20, Mandima 18, Beni 16.
+- 18 Oct: Beni 18, Vuhovi 15, Bunia 14.
+- Mandima led on 14–17 Oct (+21, +18, +14). Mambasa had +15 on 13 Oct.
+
+## Response notes
+- **Ervebo vaccination.**
+  - Ituri received 5,900 doses from the national EPI on 12 Oct, ending the suspension of health-worker (PPL) vaccination. Cumulative PPL vaccinated: 938 → 1,007 → 1,033 → 1,120 → 1,260 (17 Oct), with 2 serious AEFIs.
+  - Nord-Kivu PPL vaccination was launched at HGR Beni on 16 Oct with 600 doses. Cumulative: 62 → 192 → 322, against a Beni target of 7,105 and a provincial target of 36,070.
+  - Haut-Uélé: cumulative 589, with 1,000 more doses ordered.
+  - Bas-Uélé: stock was at 0 until 500 doses arrived on 18 Oct; coverage is 11.4%.
+  - Ituri is preparing the TUMAINI trial of a BDBV-specific candidate vaccine for new contacts (briefing in Rwampara on 18 Oct).
+- **Safe burials and swabbing.**
+  - Ituri EDS completion was 80.9%, 70.8%, 69.9%, 62.7%, 59.6%, 83.1% and 57.9%. Unswabbed bodies: 21/90 (15 Oct), 17/92, 14/79, 16/67 (18 Oct). There were 32 failures on 13 Oct from resistance at Bambu, Nia-Nia, Tchomia, Mangala and Mandima.
+  - Nord-Kivu carried 40–50 EDS over to the next day every day: 45, 41, 50 pending for lack of family consent, 45, 44, 47, 40. On 14–15 Oct, 55–63% of alerted deaths occurred in non-dedicated health facilities.
+- **Contact tracing.** Overall follow-up stayed at 77–82%. Bunia is very low (24.9–27.7% on 16–18 Oct, about 3,600 contacts). Manguredjipa was 0/215 on 17 Oct. Nord-Kivu has about 1,750 contacts never seen (Beni about 1,450).
+- **Insecurity and refusals.**
+  - Bafwasende (Tshopo): a patient's body was seized from a Red Cross EDS team on 14 Oct, and threats against teams block investigation of cases 65–70.
+  - Beni: decontamination teams were attacked in Butsili and Butanuka on 18 Oct. Community resistance is reported in Katwa, Beni, Butembo and Kalunguta.
+  - Haut-Uélé: the Wamba sub-coordination moved to the Bolebole-Mambati "resistance zone", and teams were refused access to a church in Isiro.
+  - PoC Butuhe has been closed since 26 Sep and PoC Avakubi is down because of insecurity.
+  - Validated PoC suspects in Ituri keep refusing transfer.
+  - A health-worker strike over unpaid wages hit Bunia HZ (14 Oct), and PoC PK12 Isiro staff are on strike.
+- **Cross-border.** On 13 Oct a body from Arua (Uganda) was intercepted at PoC Sans Plainte (Ariwara) and swabbed; no positive result was reported later. Bodies were also intercepted at Kavimvira (Sud-Kivu) PoE on 16–17 Oct.
+- **Capacity.** Nord-Kivu suspect beds were 95–99% full (164/165 on 13–14 Oct). CTE beds rose from 374 to 392 with the Musienene CTE, planned for 15 Oct. Over 120–140 patients were managed outside CTE/CT. Ituri occupancy was 33–41%, with critical patients rising from 41 to 59 by 18 Oct.
+- **Health workers.** 20 of Tshopo's 63 cases are health workers (12 Oct). Two PPL were infected among Nord-Kivu's 27 cases of 12 Oct, and one in Buta.
+- **Recoveries:** 2,389 → 2,550. Isolation census: 895 → 937.
