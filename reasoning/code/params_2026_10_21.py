@@ -112,68 +112,82 @@ TP_STEEP_EXTRA = 0.25   # only used for growth/decline regimes; kept for referen
 
 # ----------------------------------------------------------------- spillover
 # Weekly hazard at the anchor-week DRC incidence (486/wk), scaled on each path by
-# (DRC 7-day count / 463)^elasticity.  Calibration: Uganda 15 imported + 5 local
-# in May-Jul; no confirmed case in any neighbour since mid-July (~13 weeks) while
-# DRC ran 380-640 cases/wk -> pooled weekly hazard well below 0.1.
-# (Per-country values and changes vs 2026-10-07 are justified in the reasoning
+# (DRC 7-day count / 486)^elasticity.  Calibration: Uganda 15 imported + 5 local
+# in May-Jul; no confirmed case in any of the 9 neighbours since mid-July (~14
+# weeks) while DRC ran 380-640 cases/wk -> pooled weekly hazard well below 0.1.
+# Kenya (9 cases, one nosocomial cluster, 14-20 Oct) and Nigeria (1 imported,
+# confirmed 20 Oct) are NOT in the neighbour set; they enter only as evidence on
+# the export corridor (both travellers came from eastern DRC via Uganda).
+# (Per-country values and changes vs 2026-10-14 are justified in the reasoning
 # file, Section 4.3.)
 SPILL_COMMON_SD = 0.6
 SPILL = {
-    "Uganda":                   dict(weekly_hazard=0.028, sd=0.7, elasticity=1.0, p_local_given_import=0.45, local_lag_weight=0.7),
-    "South Sudan":              dict(weekly_hazard=0.010, sd=0.7, elasticity=0.6, p_local_given_import=0.45, local_lag_weight=0.7),
-    "Central African Republic": dict(weekly_hazard=0.009, sd=0.7, elasticity=0.6, p_local_given_import=0.45, local_lag_weight=0.7),
+    "Uganda":                   dict(weekly_hazard=0.034, sd=0.7, elasticity=1.0, p_local_given_import=0.45, local_lag_weight=0.7),
+    "South Sudan":              dict(weekly_hazard=0.011, sd=0.7, elasticity=0.6, p_local_given_import=0.45, local_lag_weight=0.7),
+    "Central African Republic": dict(weekly_hazard=0.013, sd=0.7, elasticity=0.6, p_local_given_import=0.45, local_lag_weight=0.7),
     "Rwanda":                   dict(weekly_hazard=0.011, sd=0.7, elasticity=1.0, p_local_given_import=0.30, local_lag_weight=0.7),
-    "Republic of the Congo":    dict(weekly_hazard=0.006, sd=0.8, elasticity=0.5, p_local_given_import=0.40, local_lag_weight=0.7),
+    "Republic of the Congo":    dict(weekly_hazard=0.007, sd=0.8, elasticity=0.5, p_local_given_import=0.40, local_lag_weight=0.7),
     "Burundi":                  dict(weekly_hazard=0.007, sd=0.7, elasticity=0.8, p_local_given_import=0.35, local_lag_weight=0.7),
     "Tanzania":                 dict(weekly_hazard=0.004, sd=0.8, elasticity=0.8, p_local_given_import=0.30, local_lag_weight=0.7),
     "Zambia":                   dict(weekly_hazard=0.002, sd=0.8, elasticity=0.5, p_local_given_import=0.30, local_lag_weight=0.7),
     "Angola":                   dict(weekly_hazard=0.002, sd=0.8, elasticity=0.5, p_local_given_import=0.30, local_lag_weight=0.7),
 }
 
-# Changes vs 2026-10-07: WHO SitRep 21 (8 Oct) places the Kenyan case's origin in
-# Buta (Bas-Uele) -> Kisangani (onset ~20 Sep) -> Beni, i.e. an undetected chain in
-# Bas-Uele/Tshopo; Bas-Uele has new cases again (new HZ Dakwa 8 Oct, Ganga +2 not
-# isolated) and its Ervebo stock is exhausted -> CAR 0.007 -> 0.009 (Bas-Uele
-# borders CAR), Republic of the Congo 0.005 -> 0.006 (Kisangani river corridor).
-# Others unchanged: NK flat (~26/day; Beni +49 near Kasindi) for Uganda; Goma still 1
-# case and Rwanda restricted Goma-Gisenyi crossings from 10 Oct; Haut-Uele flat
-# for South Sudan; Tanzania Mwanza claim still unverified, ignored.
-# One-off exposure: the Kenyan traveller's symptomatic transit through Uganda
-# (1-3 Oct, entering at Kasindi per Africa CDC).  Kenyan contacts: 122 listed, none
-# symptomatic (11 Oct); Uganda has reported no case.  Prior (2026-10-07 run): p = 0.07 with confirmation cdf 0.30/0.70/
-# 0.92/1.00 by 11/18/25 Oct/1 Nov.  Updated on no Ugandan case by the cutoff
-# (14 Oct, prior cdf there ~0.45):
-#   p_post = 0.07*(1-0.45) / (1 - 0.07*0.45) = 0.040
-#   remaining cdf by 18 Oct (0.70-0.45)/0.55 = 0.45, 25 Oct 0.85, 1 Nov 1.00.
+# Changes vs 2026-10-14:
+# * Uganda 0.028 -> 0.034: a second long-distance export transited Uganda within
+#   ~3 weeks (Nigeria case: eastern DRC -> Uganda ~3 Oct -> Abuja, confirmed 20 Oct),
+#   showing the Kasindi/Mpondwe corridor carries undetected infected travellers;
+#   Ituri rising (Bunia +63, Mambasa +31, Mandima +79), a body from Arua (Uganda)
+#   intercepted at Ariwara 13 Oct (N-0152), NK Vuhovi/Beni surge near Kasindi; the
+#   NK ban on travellers from Ituri (19-25 Oct) may divert movement but not stop it.
+# * CAR 0.009 -> 0.013: NEW province Nord-Ubangi (Wapinda HZ, 2 cases/1 death 16 Oct),
+#   on the Ubangi side; CAR set up a checkpoint at Bema opposite Yakoma.
+# * Republic of the Congo 0.006 -> 0.007: Tshopo 14 cases (9), 7 confirmed cases
+#   lost to follow-up, body seized at Bafwasende; Nord-Ubangi/Ubangi river corridor.
+# * South Sudan 0.010 -> 0.011: Haut-Uele 32 cases (24), Wamba; Dungu quiet.
+# * Others unchanged (Goma still 1 cumulative case; Rwanda restrictions continue;
+#   Tanzania 21-day monitoring; no change in Burundi/Zambia/Angola exposure).
+# One-off exposure: the Kenyan index case's symptomatic transit through Uganda
+# (1-3 Oct).  Prior (2026-10-14 run): p = 0.040 with remaining confirmation cdf
+# 0.45 / 0.85 / 1.00 by 18 Oct / 25 Oct / 1 Nov.  By the cutoff (21 Oct; cdf
+# ~0.45 + 0.40*3/7 = 0.62) Uganda has reported no case:
+#   p_post = 0.040*(1-0.62) / (1 - 0.040*0.62) = 0.016
+# The Kenyan nosocomial cluster (3 HCWs + relatives infected 3-4 Oct) shows the
+# index was highly infectious during transit -> KENYA_TRANSIT_INFECTIVITY_BUMP
+# raises this to 0.020.  Remaining cdf by 25 Oct (0.85-0.62)/0.38 = 0.61, then 1.
+KENYA_TRANSIT_INFECTIVITY_BUMP = 0.004
 SPILL_EXTRA_EVENTS = {
-    "Uganda": dict(p=0.040, cdf=[0.45, 0.85, 1.00, 1.00]),
+    "Uganda": dict(p=0.016 + KENYA_TRANSIT_INFECTIVITY_BUMP, cdf=[0.61, 1.00, 1.00, 1.00]),
 }
 
 # ------------------------------------------------------------ underreporting
 REPORTING_SIGNALS = {
     "cases": [
-        # CFR consistency: observed cumulative CFR 48.3% (4,336/8,978) vs true BDBV CFR
-        # ~30-35%; with deaths ascertained ~0.66 -> ~0.66*0.32/0.483
+        # CFR consistency: observed cumulative CFR 48.2% (4,602/9,552) vs true BDBV CFR
+        # ~30-35%; with deaths ascertained ~0.66 -> ~0.66*0.32/0.482 = 0.44
         dict(name="cfr_consistency", rate=0.44, logit_sd=0.45),
-        # Surveillance process: contact follow-up 80-83.5% (target 95%); Africa CDC
-        # (1 Oct) ~23% of expected contacts listed, ~80% of new cases outside contact
-        # lists; Ituri EDS 57-78% realised with refusals; community alerts 27% of expected (Bas-Uele)
-        # + Africa CDC (9 Oct): effective contact tracing ~40%, ~70% of new cases with
-        # no known contact; WHO SitRep 21: only 52% of suspects isolated
-        dict(name="surveillance_process", rate=0.38, logit_sd=0.55),
+        # Surveillance process: national contact follow-up 76.9-81.8% (target 95%) but
+        # Bunia only 25-28% of ~3,600 contacts (16-18 Oct), ~1,750 NK contacts never
+        # seen; WHO SitRep 22: only 48.9% of suspects isolated within 24 h, 49.6% of
+        # suspects transferred (N-0157); Africa CDC (9 Oct) effective tracing ~40%,
+        # ~70% of new cases with no known contact; both exported cases (Kenya,
+        # Nigeria) were on no contact list -> 0.38 -> 0.36
+        dict(name="surveillance_process", rate=0.36, logit_sd=0.55),
         # Officials quoted by AP (13 Oct): confirmed cases are "about a third of all
-        # cases" (AP paraphrase; basis not stated -> wide)
-        dict(name="official_statement", rate=0.33, logit_sd=0.65),
-        # epiforecasts BVDOutbreakSize v3 reporting fraction (see reasoning file)
-        dict(name="model_posterior", rate=0.53, logit_sd=0.55),
-        # post-mortem share of new cases: 32% 5-10 Oct (34% wk40)
-        dict(name="post_mortem_share", rate=0.40, logit_sd=0.60),
+        # cases"; IHR EC "3-4x higher" (1/3.5 = 0.29) -> 0.32 (basis not stated -> wide)
+        dict(name="official_statement", rate=0.32, logit_sd=0.65),
+        # epiforecasts BVDOutbreakSize v3 reporting fraction (still not updated since 1 Oct)
+        dict(name="model_posterior", rate=0.53, logit_sd=0.60),
+        # post-mortem share of new cases: 28% wk42 (135 community deaths / 486),
+        # 32% wk41, 34% wk40 -> 0.40 -> 0.41
+        dict(name="post_mortem_share", rate=0.41, logit_sd=0.60),
     ],
     "deaths": [
-        # Ituri EDS realised 57.6-78% of alerts (32 refusals on 8 Oct); NK: of 87-101
-        # expected deaths/day only 36-64 bodies swabbed, 37-48 carried over; Tshopo
-        # 3/8 bodies swabbed 7 Oct; Bas-Uele community-death alerts "faible et tardive";
-        # WHO DON619 (8 Oct): 71% of deaths since 25 Sep occurred in the community
+        # Ituri EDS 58-83% realised, 17-24% of bodies unswabbed daily; NK 40-50
+        # burials carried over each day (family refusals), 55-63% of NK deaths in
+        # non-Ebola facilities; WHO SitRep 22: 67.4% community deaths; NK governor
+        # gives 1,252 NK deaths to 17 Oct vs INSP 1,156 confirmed (0.92, but likely
+        # incl. probable) -> 0.60 (unchanged)
         dict(name="swab_coverage", rate=0.60, logit_sd=0.45),
         dict(name="model_posterior", rate=0.85, logit_sd=0.70),
         dict(name="cfr_consistency", rate=0.64, logit_sd=0.50),
@@ -182,17 +196,18 @@ REPORTING_SIGNALS = {
 REPORTING_STRUCT_SD = {"cases": 0.30, "deaths": 0.35}
 
 # ------------------------------------------------------------ late reporting
-# Cohort: onsets / deaths 5-11 Oct (epi week 41) that will EVENTUALLY be reported.
-# Within-week incidence weighting: flat (week 41 vs 40: -0.05 cases, +0.04 deaths).
-# INSP weekly profile SE39 (uploaded 12 Oct): "les retards liés à la détection de
-# cas ne permet[tent] pas une meilleure évaluation de la situation".
-# Cases: body mean 7.2 d (unchanged): Fataki added 1 case in 6 days (samples
-# still routed with difficulty), NK suspect testing coverage low, Ituri patients
-# refusing transfer; lab turnaround still same-day.  Tail Beta(2,22) unchanged.
-# Deaths: body mean 2.6 -> 2.9 d: NK carried 37-48 expected bodies a day over to
-# the next day (9-10 Oct); Ituri EDS refusals.  Tail unchanged.
+# Cohort: onsets / deaths 12-18 Oct (epi week 42) that will EVENTUALLY be reported.
+# Within-week incidence weighting: flat (week 42 vs 41: +0.05 cases, -0.05 deaths).
+# Cases: body mean 7.2 -> 7.5 d: NK data completeness 71% on 18 Oct and the 17 Oct
+# dip (40) / 18 Oct catch-up (97); NK suspect beds 94-99% full with 120-140
+# patients managed outside CTE; only 49.6% of suspects transferred; Bunia contact
+# follow-up 26%; 19 Oct "Journee Stop Ebola" lockdown in NK towns and Ituri->NK
+# travel ban 19-25 Oct may slow sample transport.  Lab turnaround still same-day.
+# Tail Beta(2,22) unchanged.
+# Deaths: body mean 2.9 d (unchanged): NK still carries 40-50 burials/day over to
+# the next day; Ituri 17-24% of bodies unswabbed.  Tail unchanged.
 COHORT_WEEKLY_GROWTH = 0.0
 LATE = {
-    "cases":  dict(mean_days=7.2, mean_logsd=0.20, cv=0.65, tail_beta=(2, 22), tail_mean_days=24.0),
+    "cases":  dict(mean_days=7.5, mean_logsd=0.20, cv=0.65, tail_beta=(2, 22), tail_mean_days=24.0),
     "deaths": dict(mean_days=2.9, mean_logsd=0.25, cv=0.90, tail_beta=(2, 22), tail_mean_days=18.0),
 }
