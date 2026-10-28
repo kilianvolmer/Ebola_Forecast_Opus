@@ -123,7 +123,7 @@ TP_STEEP_EXTRA = 0.25   # only used for growth/decline regimes; kept for referen
 # neighbour set; they enter only as evidence on the export corridor.
 SPILL_COMMON_SD = 0.6
 SPILL = {
-    "Uganda":                   dict(weekly_hazard=0.039, sd=0.7, elasticity=1.0, p_local_given_import=0.45, local_lag_weight=0.7),
+    "Uganda":                   dict(weekly_hazard=0.037, sd=0.7, elasticity=1.0, p_local_given_import=0.45, local_lag_weight=0.7),
     "South Sudan":              dict(weekly_hazard=0.010, sd=0.7, elasticity=0.6, p_local_given_import=0.45, local_lag_weight=0.7),
     "Central African Republic": dict(weekly_hazard=0.014, sd=0.7, elasticity=0.6, p_local_given_import=0.45, local_lag_weight=0.7),
     "Rwanda":                   dict(weekly_hazard=0.012, sd=0.7, elasticity=1.0, p_local_given_import=0.30, local_lag_weight=0.7),
@@ -134,9 +134,11 @@ SPILL = {
     "Angola":                   dict(weekly_hazard=0.002, sd=0.8, elasticity=0.5, p_local_given_import=0.30, local_lag_weight=0.7),
 }
 # Changes vs 2026-10-21 (justified in the reasoning file, Section 4.3):
-# * Uganda 0.034 -> 0.039: NK (the Uganda-facing province) +30%, Beni +97, Mutwanga
-#   +20; a positive child's body (from Mutwanga) found on a bus at the Kasindi
-#   checkpoint on the Uganda axis (22 Oct, N-0161).
+# * Uganda 0.034 -> 0.037: up for NK (the Uganda-facing province) +30%, Beni +97,
+#   Mutwanga +20 and a positive child's body (from Mutwanga) found on a bus at the
+#   Kasindi checkpoint on the Uganda axis (22 Oct, N-0161) (-> ~0.040); partly
+#   offset by Uganda's 21-day quarantine of DRC returnees and ban on non-essential
+#   travel from DRC (25 Oct, secondary W8), which cuts flow but raises detection.
 # * Burundi 0.007 -> 0.009: unswabbed bodies repatriated from Burundi arrived at
 #   Kavimvira PoE (Uvira) 20-21 Oct -> deaths of DRC travellers in Burundi untested.
 # * Rwanda 0.011 -> 0.012: NK growth (mostly Beni/Butembo axis, far from Goma).
@@ -150,8 +152,19 @@ SPILL = {
 # most of the residual is removed: KENYA_TRANSIT_RESIDUAL = 0.003 (an infection
 # outside the listed contacts), confirmed by +1 (cdf 1.0).
 KENYA_TRANSIT_RESIDUAL = 0.003
+# New one-off exposure: the Nigerian case (onset 7 Oct) was, per Swiss authorities,
+# infected in Uganda; Uganda's minister says relatives from West Nile who had been
+# in DRC visited her in Kampala; her virus is "closely related" to the Kenyan index
+# case and both passed Entebbe on 3 Oct (secondary W5, W8).  No Ugandan contact is
+# reported tested.  An undetected Ugandan source (relatives) or onward chain could
+# still be confirmed.  It is ~3 weeks since her infection, so an onward chain would
+# be in its 2nd generation now; detection is likely to be retrospective (a
+# relative tested, or a sequel case).  P(>=1 confirmed in-country case from this
+# exposure) = 0.05, confirmed by +1..+4 with cdf 0.35/0.65/0.85/1.00.
+UGANDA_KAMPALA_CHAIN_P = 0.05
 SPILL_EXTRA_EVENTS = {
-    "Uganda": dict(p=KENYA_TRANSIT_RESIDUAL, cdf=[1.00, 1.00, 1.00, 1.00]),
+    "Uganda": dict(p=KENYA_TRANSIT_RESIDUAL + UGANDA_KAMPALA_CHAIN_P,
+                   cdf=[0.35, 0.65, 0.85, 1.00]),
 }
 
 # ------------------------------------------------------------ underreporting
@@ -163,8 +176,11 @@ REPORTING_SIGNALS = {
         # Surveillance process: national follow-up 78-89% but list sizes erratic (NK
         # 19,410 -> 11,203 -> 17,828), Kayna 0/330, Manguredjipa 0/71, Bunia 38.8%;
         # NK 626 alerts unverified (23 Oct), 100 suspects not investigated (25 Oct);
-        # ~9 confirmed cases at large in Tshopo, 5 on the HU Bolebole axis -> 0.36
-        dict(name="surveillance_process", rate=0.36, logit_sd=0.55),
+        # ~9 confirmed cases at large in Tshopo, 5 on the HU Bolebole axis; AP (27 Oct):
+        # ~80% of recorded cases come from outside monitored contacts; WHO SitRep 23:
+        # 48.0% of suspects isolated within 24 h; Nia-Nia response strike from
+        # 22-23 Oct -> 0.36 -> 0.34
+        dict(name="surveillance_process", rate=0.34, logit_sd=0.55),
         # Officials: confirmed cases "about a third" (AP, 13 Oct); IHR EC "3-4x";
         # ECDC 27 Oct: outbreak "probably larger than reported" -> 0.32
         dict(name="official_statement", rate=0.32, logit_sd=0.65),

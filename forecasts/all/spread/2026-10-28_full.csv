@@ -1,12 +1,12 @@
 forecast_date,anchor_date,days_from_anchor,source_countries,neighbour_country,event,horizon,horizon_date,probability
-2026-10-28,2026-10-25,7,DRC,Uganda,imported_case,+1,2026-11-01,0.042
-2026-10-28,2026-10-25,14,DRC,Uganda,imported_case,+2,2026-11-08,0.079
-2026-10-28,2026-10-25,21,DRC,Uganda,imported_case,+3,2026-11-15,0.116
-2026-10-28,2026-10-25,28,DRC,Uganda,imported_case,+4,2026-11-22,0.152
-2026-10-28,2026-10-25,7,DRC,Uganda,local_transmission,+1,2026-11-01,0.009
-2026-10-28,2026-10-25,14,DRC,Uganda,local_transmission,+2,2026-11-08,0.026
-2026-10-28,2026-10-25,21,DRC,Uganda,local_transmission,+3,2026-11-15,0.043
-2026-10-28,2026-10-25,28,DRC,Uganda,local_transmission,+4,2026-11-22,0.060
+2026-10-28,2026-10-25,7,DRC,Uganda,imported_case,+1,2026-11-01,0.055
+2026-10-28,2026-10-25,14,DRC,Uganda,imported_case,+2,2026-11-08,0.105
+2026-10-28,2026-10-25,21,DRC,Uganda,imported_case,+3,2026-11-15,0.150
+2026-10-28,2026-10-25,28,DRC,Uganda,imported_case,+4,2026-11-22,0.190
+2026-10-28,2026-10-25,7,DRC,Uganda,local_transmission,+1,2026-11-01,0.024
+2026-10-28,2026-10-25,14,DRC,Uganda,local_transmission,+2,2026-11-08,0.056
+2026-10-28,2026-10-25,21,DRC,Uganda,local_transmission,+3,2026-11-15,0.083
+2026-10-28,2026-10-25,28,DRC,Uganda,local_transmission,+4,2026-11-22,0.106
 2026-10-28,2026-10-25,7,DRC,South Sudan,imported_case,+1,2026-11-01,0.010
 2026-10-28,2026-10-25,14,DRC,South Sudan,imported_case,+2,2026-11-08,0.020
 2026-10-28,2026-10-25,21,DRC,South Sudan,imported_case,+3,2026-11-15,0.030
@@ -71,11 +71,11 @@ forecast_date,anchor_date,days_from_anchor,source_countries,neighbour_country,ev
 2026-10-28,2026-10-25,14,DRC,Angola,local_transmission,+2,2026-11-08,0.001
 2026-10-28,2026-10-25,21,DRC,Angola,local_transmission,+3,2026-11-15,0.001
 2026-10-28,2026-10-25,28,DRC,Angola,local_transmission,+4,2026-11-22,0.002
-2026-10-28,2026-10-25,7,DRC,ANY_NEIGHBOUR,imported_case,+1,2026-11-01,0.099
-2026-10-28,2026-10-25,14,DRC,ANY_NEIGHBOUR,imported_case,+2,2026-11-08,0.181
-2026-10-28,2026-10-25,21,DRC,ANY_NEIGHBOUR,imported_case,+3,2026-11-15,0.257
-2026-10-28,2026-10-25,28,DRC,ANY_NEIGHBOUR,imported_case,+4,2026-11-22,0.323
-2026-10-28,2026-10-25,7,DRC,ANY_NEIGHBOUR,local_transmission,+1,2026-11-01,0.017
-2026-10-28,2026-10-25,14,DRC,ANY_NEIGHBOUR,local_transmission,+2,2026-11-08,0.056
-2026-10-28,2026-10-25,21,DRC,ANY_NEIGHBOUR,local_transmission,+3,2026-11-15,0.092
-2026-10-28,2026-10-25,28,DRC,ANY_NEIGHBOUR,local_transmission,+4,2026-11-22,0.128
+2026-10-28,2026-10-25,7,DRC,ANY_NEIGHBOUR,imported_case,+1,2026-11-01,0.111
+2026-10-28,2026-10-25,14,DRC,ANY_NEIGHBOUR,imported_case,+2,2026-11-08,0.205
+2026-10-28,2026-10-25,21,DRC,ANY_NEIGHBOUR,imported_case,+3,2026-11-15,0.285
+2026-10-28,2026-10-25,28,DRC,ANY_NEIGHBOUR,imported_case,+4,2026-11-22,0.354
+2026-10-28,2026-10-25,7,DRC,ANY_NEIGHBOUR,local_transmission,+1,2026-11-01,0.032
+2026-10-28,2026-10-25,14,DRC,ANY_NEIGHBOUR,local_transmission,+2,2026-11-08,0.085
+2026-10-28,2026-10-25,21,DRC,ANY_NEIGHBOUR,local_transmission,+3,2026-11-15,0.130
+2026-10-28,2026-10-25,28,DRC,ANY_NEIGHBOUR,local_transmission,+4,2026-11-22,0.172

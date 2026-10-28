@@ -1427,3 +1427,357 @@ Upload times come from the WP media API. Files are at `https://insp.cd/wp-conten
   - Uganda contact-tracing numbers for the Kenyan case.
   - Any LSHTM, Imperial or WHO Rt or reporting-fraction estimate in October.
   - An epiforecasts update.
+
+## Update collected 2026-10-28 (published 21–28 Oct)
+
+Information cutoff: 2026-10-28. Everything here was published on or before that date. "NOT FOUND" means I searched and found nothing published by the cutoff. Anything marked [UNVERIFIED] has only one non-official source or is from a search snippet only.
+
+### W0. INSP SitReps 158–164: availability and headline cross-check only (not a full extraction)
+
+Uploads come from the WP media API (`https://insp.cd/wp-json/wp/v2/media?search=SitRep_MVEBDB`). Headline lines were grepped from the PDFs, so the full tables were not extracted.
+
+**Numbering quirk:** two different files are both numbered "163", one for 23 Oct and one for 24 Oct, and there is no 162. **SitRep for 26 Oct had NOT been uploaded at check time (28 Oct).**
+
+| SitRep (file) | Data date | Uploaded (UTC) | Cumulative confirmed / deaths | Stated new cases | Stated new deaths (community + CTE) |
+|---|---|---|---|---|---|
+| 158 (`SitRep_MVEBDB_158_19_10_2026.pdf`) | 19 Oct | 21 Oct 05:05 | 9,637 / 4,646 | 85 (Ituri 43, …) | 44 by cumulative difference (29 community) |
+| 159 (`SITREP_MVEBDB_159_20_10_2026.pdf`) | 20 Oct | 21 Oct 21:06 | 9,704 / 4,687 | 67 | 41 (23+18) |
+| 160 (`SITREP_MVEBDB_160_21_10_2026.pdf`) | 21 Oct | 24 Oct 08:30 | 9,765 / 4,727 | **"71", but the cumulative difference is +61** | "41 (23+18)", but the difference is +40; looks copied from SitRep 159 |
+| 161 (`SITREP_MVEBDB_161_22_10_2026.pdf`) | 22 Oct | 24 Oct 10:55 | 9,816 / 4,757 | 51 | 30 (12+18) |
+| "163" (`SITREP_MVEBDB_163_23_10_2026.pdf`) | 23 Oct | 25 Oct 10:11 | 9,876 / 4,803 (the text says "Au 22 octobre", a typo) | 60 | 46 (31+15) |
+| "163" (`SitRep_MVEBDB_163_24_10_2026.pdf`) | 24 Oct | 26 Oct 06:34 | 9,964 / 4,841 | 88 | 38 (26+12) |
+| 164 (`SitRep_MVEBDB_164_25_10_2026.pdf`) | 25 Oct | 27 Oct 08:09 | **10,060 / 4,887** | **96 (Nord-Kivu 58, Ituri 32, Tshopo 6)** | 46 (40+6) |
+
+**Week 43 (19–25 Oct), from cumulative differences**
+- **508 new confirmed cases**, against 487 in week 42 (+4%). The stated daily counts add to 518 because of the 21 Oct inconsistency.
+- **285 new deaths**, against 221 in week 42 (+29%).
+- **Community deaths were about 184 of 285 (about 65%)**, using the stated daily community counts with 21 Oct taken as 23.
+- 25 Oct is the first day in this series with Nord-Kivu (58) well above Ituri (32).
+- Recoveries on 25 Oct were 2,684 cumulative (+14).
+- Contact follow-up on 25 Oct was **81.6% (16,205 of 19,853), but only 5 provinces reported**, so the denominator is much smaller than 31,725 on 19 Oct. (actualite.cd, 27 Oct, citing the MoH report cut off on 25 Oct: https://actualite.cd/2026/10/27/rdc-lepidemie-debola-depasse-les-10-000-cas-confirmes-pres-de-4-900-morts)
+- By province on 25 Oct: Ituri 7,211 cases / 3,370 deaths (71.7%); Nord-Kivu 2,309 / 1,293.
+
+### W1. WHO AFRO Weekly External SitRep 23 (data to 19 Oct), PDF created 21 Oct 2026 12:39 UTC
+
+- Page: https://afro.who.int/countries/nigeria/publication/ebola-bundibugyo-virus-disease-outbreak-democratic-republic-congo-uganda-weekly-external-situation (listed under Nigeria; the DRC publications list dates it "19 Oct 2026")
+- PDF: https://iris.who.int/bitstreams/b1d5141b-f884-4fef-ac8a-151afe71259d/download (16 pp.; PDF CreationDate 21 Oct 2026)
+
+**Headline figures**
+- Since SitRep 22: **572 cases and 265 deaths** (this covers 8 days, 12–19 Oct). Cumulative **9,637 / 4,646 (CFR 48.2%)**, matching INSP SitRep 158.
+- 66 HZ in 8 provinces. **50 HZ (75.8%) have active transmission** (a case in the last 21 days), and **6 provinces are active**.
+- **301 health-worker cases and 48 health-worker deaths.** SitRep 22 had 269 and 47, so **+32 HCW cases in one week**.
+- 1,029 active cases in isolation (suspected plus confirmed). Bed capacity is 1,539 and occupancy 66.9%. 2,574 recovered. 26 labs.
+
+**WHO's trend assessment (a change from SitRep 22)**
+- **"The most recent seven-day moving average indicates a modest upward trend, suggesting renewed intensification of transmission."**
+- "Following a decline in late September, incidence rebounded in early October."
+- "Ituri shows a slight recent rebound despite an overall decline from its August peak, while Nord-Kivu continues to experience elevated but fluctuating transmission. Haut-Uélé remains relatively stable with a slight increase, and Tshopo shows renewed upward activity."
+- Sud-Kivu and Sud-Ubangi have had no transmission in the last 21 days.
+- Event description: the outbreak "is becoming increasingly challenging", with "escalating insecurity, population displacement and restricted humanitarian access threaten to further undermine surveillance".
+
+**21-day comparison (29 Sep–19 Oct against 8–28 Sep)**
+- Cases: **1,466 against 1,328 (+10.4%)**. SitRep 22's comparison had shown −18.4%.
+  - Ituri 757 to 785 (+3.7%).
+  - **Nord-Kivu 460 to 564 (+22.6%)**, now 38.5% of national cases.
+  - Haut-Uélé 82 to 81.
+- Deaths: **692 against 644 (+7.5%)**. Ituri 302 to 374, Nord-Kivu 213 to 269, Haut-Uélé 35 to 38, Tshopo 7 to 10.
+- Incidence increased in 31 HZ and decreased in 21.
+  - Mandima 87 to 216 (+148%), Mambasa 12 to 45, Mabalako 22 to 47, Oicha 17 to 28, Beni 158 to 194.
+- 16 HZ have had no case in 21 days, including Goma, Dungu, Gombari, Buta, Viadana, Bulu and Miti-Murhesa.
+
+**Deaths**
+- Week 42 had 221, down from 233 (−5.2%).
+- **Community deaths were 135 (61.1%)**, down from 157 (67.4%). "more than six in ten confirmed deaths continued to occur in the community".
+
+**Surveillance**
+- 12–18 Oct: **23,290 alerts (+26.1%)** and 3,654 suspects validated, of which 3,574 were investigated.
+- **Only 1,715 (48.0%) were isolated and transferred within 24 hours** (48.9% the week before). "timely isolation and referral remain a critical weakness".
+- Contacts needing follow-up averaged 33,611 a day (+18.1%), and **average follow-up fell from 81.4% to 79.0%**. On 19 Oct, 24,679 of 31,725 (77.8%) were seen.
+- PoE/PoC reporting completeness was 88.3% (55.6% in Sud-Kivu and Tshopo). The Butuhe and Avakubi PoCs are still closed.
+
+**Laboratory and case management**
+- Lab capacity is **over 5,000 samples a day**. A new lab has opened at Biakato (Mandima). No backlog was mentioned.
+- **Nord-Kivu: 509 hospitalised, of whom 177 (34.8%) are managed outside designated facilities** (20.2% on 18 Oct per INSP). Suspect-bed occupancy is 86.5%.
+- Ituri: 431 hospitalised, with occupancy 42.5%.
+- Bas-Uélé: 47 in isolation, and all 3 confirmed-case beds are full.
+
+**Burials:** SDB requests average about 180 a day in October, against about 140 in September. On 19 Oct, Nord-Kivu had 44 requests carried forward, and Ituri completed 85 of 115.
+
+**IPC:** Nord-Kivu scores 36–49%, and Haut-Uélé as low as 13%. Nord-Kivu household decontamination was 18.5% on 18 Oct.
+
+**Vaccination:** **8,497 vaccinated with Ervebo across 15 HZ in 5 provinces.** Ituri vaccination and the cross-immunity study were "temporarily suspended pending replenishment".
+
+**Response plan:** DRC's 180-day plan needs **US$1.3bn**.
+
+**Kenya, as of 19 Oct**
+- 135 contacts: 46 JKIA staff, 45 hospital staff, 26 passengers, 14 relatives and 4 crew.
+- **8 passengers travelled outside Kenya** (5 on 12 Oct). 118 of the 119 remaining are quarantined, and 1 passenger is outside quarantine.
+- Sequencing shows the virus is "closely related" to the DRC strain.
+
+**Regional prioritisation (18 Oct)**
+- Priority 1A: DRC and Kenya.
+- **Priority 1B: Uganda, CAR, South Sudan, RoC, Burundi, Rwanda.**
+- Priority 2: Angola, Ethiopia, Tanzania, Zambia.
+
+**Nigeria:** WHO says "the prolonged period between symptom onset and confirmation raises concern about potentially undetected exposures and secondary transmission."
+
+**SitRep 24 (data to 26 Oct) was NOT FOUND by the cutoff.** The afro.who.int DRC publications list and search show SitRep 23 as the latest.
+
+### W2. WHO Disease Outbreak News DON622 (published 23 Oct 2026; data to 20 Oct)
+
+- URL: https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON622 ("Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo, Kenya and Nigeria")
+- DRC: **9,704 / 4,687 (CFR 48.3%)** as of 20 Oct, matching INSP SitRep 159. 67 new cases in the last 24 hours.
+- **Since 8 Oct: 976 new cases and 482 deaths, of which 307 (63.7%) were community deaths** and 175 in ETCs.
+- Trend: **"Sustained, high-level transmission continues in the Democratic Republic of the Congo." "The high proportion of deaths occurring in communities continues to highlight challenges in early case detection."**
+- 50 of 66 HZ had a case in the last 21 days.
+- Contact follow-up was 79.7% (24,017 of 30,130), with **Nord-Kivu lowest at 73.3%**. 7 Ituri contacts became suspects.
+- Kenya: 9 cases, 1 death, 135 contacts all traced, and "no evidence of transmission outside this cluster". 709,093 travellers screened and 461 samples tested (as of 22 Oct).
+- Nigeria: onset 7 Oct, 4 days after arrival, and care sought 11 Oct. 44 contacts.
+- Risk: very high nationally, high for neighbours sharing land borders, and low regionally and globally (the 14 Aug assessment). It "is currently being revised."
+- DON623–625 return 404, so there is no later DON. No third IHR Emergency Committee meeting was found.
+- **WHO online press conference on 22 Oct** (Pavel Ursu, per Reuters via ThePrint, 22 Oct: https://theprint.in/world/who-was-not-told-nigerias-ebola-patient-travelled-to-congo-as-uganda-has-said/3078974/): "The information supplied to WHO did not include travel to another country (other than Uganda)."
+- **Tedros on X (about 25–26 Oct), after a nurse was killed:** "Everyone working to protect communities from this deadly disease must be able to work in dignity and safety" (quoted in Al Jazeera, 27 Oct).
+
+### W3. ECDC and UKHSA
+
+**ECDC live page, updated 27 Oct 16:30:** https://www.ecdc.europa.eu/en/ebola-outbreak-democratic-republic-congo-and-uganda
+- DRC: "a total of 10 060 confirmed cases, including 4 887 related deaths", reported 26 Oct with data to 25 Oct. 8 provinces, with no per-province counts on the page.
+- **Kenya: 9 confirmed, including 2 deaths.** The last case was reported 20 Oct, and the second death was 23 Oct.
+- **Nigeria: 1 case**, onset 7 Oct and care sought 11 Oct. It **"has since been medically evacuated to Switzerland."**
+- EU/EEA imports or medevacs: Germany 2, Netherlands 1, France 1, plus the UK precautionary evacuation in July.
+
+**ECDC CDTR week 43:** the URL `communicable-disease-threats-report-week-43-2026.pdf` returned **404 (NOT published by the cutoff)**. CDTR week 42 (10–16 Oct) is superseded by the live page.
+
+**UKHSA "Outbreaks under monitoring" week 42 (week ending 16 Oct), added 22 Oct:** https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026/outbreaks-under-monitoring-week-42-week-ending-16-october-2026
+- DRC 9,552 / 4,602 as of 18 Oct ("468 more cases and 221 more deaths" since week 41).
+- Trend: "a general decrease" in Ituri, transmission continuing in North Kivu and Haut-Uele, and national incidence "high and fluctuating".
+- Kenya: 9 cases as of 20 Oct, 134 of 135 contacts quarantined, and 5 contacts outside Kenya.
+- Nigeria: 44 contacts as of 20 Oct.
+- **Week 43 was NOT posted by the cutoff.**
+
+### W4. US CDC situation summary (updated 27 Oct; "Total Cases (as of Oct. 25, 2026)")
+
+- URL: https://www.cdc.gov/ebola/situation-summary/index.html
+- **DRC 10,060 / 4,887.** Kenya 9 / 2. **Nigeria 1 / 0.** Uganda 20 / 2, plus 1 probable case and 1 probable death. France 1 / 0. **Total 10,091 / 4,891.**
+- An intermediate version, via a search-result summary, had **DRC 9,964 / 4,841 as of 24 Oct**, matching INSP for 24 Oct [snippet only].
+- CDC calls this "the second-largest Ebola outbreak on record" and says it "is spreading substantially faster than previous Ebola outbreaks". Sud-Kivu has had no case since 29 May.
+
+**Headline DRC confirmed totals from non-INSP sources, all consistent with INSP**
+
+| Data date | Cases / deaths | Source |
+|---|---|---|
+| 18 Oct | 9,552 / 4,602 | UKHSA week 42 |
+| 19 Oct | 9,637 / 4,646 | WHO SitRep 23 |
+| 20 Oct | 9,704 / 4,687 | WHO DON622 |
+| 24 Oct | 9,964 / 4,841 | CDC, snippet only |
+| 25 Oct | 10,060 / 4,887 | ECDC 27 Oct, CDC 27 Oct, AP / Al Jazeera 27 Oct |
+
+### W5. Africa CDC
+
+**Press release, 21 Oct:** https://africacdc.org/news-item/africa-cdc-convenes-african-ministers-of-health-as-ebola-outbreak-spreads-across-three-regions/
+- An **extraordinary virtual meeting of African health ministers on 28 Oct**, to prepare a Heads of State summit under the AU Chair, Burundi's Ndayishimiye.
+- Kaseya: "Ebola is now affecting three regions of Africa." (AP, 21 Oct: https://abcnews.com/Health/wireStory/africa-cdc-calls-ebola-crisis-summit-nigeria-records-137440882)
+- **Meeting outcome NOT FOUND by the cutoff.**
+
+**Joint statement with Kenya, 27 Oct:** https://africacdc.org/news-item/africa-cdc-commends-kenyas-decisive-leadership-and-strengthens-joint-efforts-to-contain-ebola/. About US$1.5m mobilised and 10 experts deployed. No epidemiological figures.
+
+**Kaseya interview with Reuters in London, 26–27 Oct** (MyJoyOnline, 27 Oct: https://www.myjoyonline.com/ebola-scientists-to-probe-nigeria-case-origin-africa-cdc-says/)
+- He says the Nigerian patient's travel documents show **she had not visited the DRC epicentre**: "We have so many unknowns."
+- He is sending scientists to Abuja to investigate the origin.
+- On 22 Oct, Africa CDC's Wessam Mankoula said: "So far, there is no validated information (that) this case traveled to DRC" [snippet only].
+
+**Underreporting signal (AP, 27 Oct, via Al Jazeera and KIMS Kashmir)**
+- **"About 80% of recorded cases are still coming from outside of monitored contacts"**, against Africa CDC's benchmark that at least 95% should come from known contacts.
+- "At least half of deaths recorded are among people who have not been admitted to treatment centers."
+- The 80% figure is unattributed in the AP text [UNVERIFIED as to source; consistent with Africa CDC's 6 Oct statement that more than 70% of new cases are detected in the community].
+- URLs:
+  - https://www.aljazeera.com/news/2026/10/27/ebola-cases-in-dr-congo-surpass-10000-in-fastest-growing-outbreak
+  - https://kimskashmir.com/congos-ebola-outbreak-tops-10000-cases-nearly-half-of-patients-dead/
+- **No Africa CDC weekly briefing with new DRC figures was found** for 21–28 Oct.
+
+### W6. DRC context
+
+**Nord-Kivu overtaking Ituri day to day**
+- MediaCongo, 27 Oct, citing provincial response data: https://www.mediacongo.net/article-actualite-168750_nord_kivu_1_424_deces_lies_a_ebola_le_centre_de_traitement_de_beni_deborde.html
+- **Nord-Kivu: 2,423 confirmed and 1,424 deaths as of 25 Oct.** INSP gives 2,309 / 1,293, so the provincial count is about 114 cases and 131 deaths higher. This is the same pattern as the governor's 1,252 deaths on 17 Oct.
+- 63 cases and 27 deaths on 25 Oct, and 39 cases and 20 deaths on 24 Oct. 17 of 34 HZ affected.
+- **The Beni CTE, built for 20 patients, recently held 40.**
+- UN News, 22 Oct (https://news.un.org/en/story/2026/10/1168647): Mangina reported "15 deaths per day the previous week" [UNVERIFIED, implausibly high against INSP Mabalako counts; possibly a misreading]. A WHO team reached Mangina after negotiating access. Armed violence in Nord-Ubangi is displacing thousands.
+- Eringeti (Oicha HZ): 15 cases and 5 deaths since 13 Sep, and **1 confirmed patient escaped**. Journal des Nations, 27 Oct: https://journaldesnations.net/nord-kivu-15-cas-debola-enregistres-a-eringeti-dont-cinq-deces/
+- Butembo: a lack of drinking water is hampering prevention. Radio Okapi, 25 Oct: https://radiookapi.net/2026/10/25/actualite/societe/ebola-butembo-le-manque-deau-potable-complique-lapplication-des-mesures
+- Katwa reports fewer community deaths despite new cases. Radio Moto, 22 Oct: https://www.radiomoto.net/2026/10/22/butembo-malgre-les-nouveaux-cas-debola-dans-certaines-aires-de-sante-la-zone-de-sante-de-katwa-note-moins-de-deces-communautaires/
+
+**Nord-Kivu travel ban from Ituri (19–25 Oct):** **no report of an extension or lifting was found.**
+
+**Strikes**
+- **Nia-Nia (Mambasa, Ituri): an unlimited strike by response workers from 22–23 Oct**, covering surveillance, risk communication and community engagement, and IPC. Bonuses have been unpaid since August, and the strike suspends case finding and contact follow-up.
+  - Radio Moto, 22 Oct: https://www.radiomoto.net/2026/10/22/ituri-sans-prime-depuis-aout-les-agents-de-la-riposte-contre-ebola-decretent-une-greve-illimitee-a-nia-nia/
+  - Radio Okapi, 24 Oct: https://www.radiookapi.net/2026/10/24/actualite/sante/les-prestataires-de-la-riposte-contre-ebola-en-greve-nia-nia-pour
+  - actualite.cd, 25 Oct: https://actualite.cd/2026/10/25/ebola-en-ituri-impayes-depuis-aout-les-agents-de-la-riposte-decretent-une-greve
+- **Beni–Butembo–Lubero intersyndicale:** the 14-day notice (from 15 Oct) expires about 29 Oct. **No governor response, and no confirmation that the strike has started or been called off, by 28 Oct.**
+  - On 21 Oct, a Katwa HZ official said some partners had started paying and that there would be no strike locally (Radio Moto, 22 Oct).
+
+**Attack on responders**
+- **A nurse was killed and another health worker severely injured on 24 Oct**, while responding to an Ebola alert.
+- Most reports place it in Bafwasende (Tshopo), with attackers armed with machetes and batons who believed the team was contaminating water. The AP dateline is Butembo, so the location is not fully settled.
+- WHO's Janabi and Tedros condemned the attack.
+- Sources:
+  - Nursing Times, 27 Oct: https://nursingtimes.net/global-nursing/tributes-paid-to-nurse-killed-while-treating-ebola-patients-27-10-2026
+  - GBC Ghana: https://gbcghanaonline.com/africa/nurse-killed/2026
+  - Gulf News / AP: https://gulfnews.com/world/africa/attackers-kill-nurse-severely-injure-health-worker-responding-to-ebola-case-in-eastern-congo-1.500723456
+
+**Nord-Ubangi**
+- Sources:
+  - actualite.cd, 26 Oct 10:00: https://actualite.cd/2026/10/26/nord-ubangi-un-patient-confirme-debola-sevade-wapinda
+  - Congo Quotidien, 26 Oct: https://www.congoquotidien.com/2026/10/26/evasion-patient-ebola-nord-ubangi/
+- **3 confirmed cases, 1 of them a death.** A **confirmed patient escaped from the Wapinda HGR.**
+- "La province ne dispose d'aucun Centre de Traitement d'Ebola."
+- Wapinda borders Bas-Uélé, and the province borders CAR.
+
+**Vaccination**
+- **TUMAINI Phase 2/3 ring trial: first participant vaccinated on 23 Oct in Bunia.** The first arm is Ervebo, and 2 BDBV-specific candidates are "expected to enter the trial shortly." CEPI: https://cepi.net/first-participant-vaccinated-pivotal-phase-23-bundibugyo-vaccine-trial-drc
+- Kenya is seeking 10,000 doses. The Standard: https://www.standardmedia.co.ke/health/health-science/article/2001560759/tumaini-ebola-vaccine-trial-starts-as-kenya-seeks-10000-doses
+- WHO SitRep 23: 8,497 vaccinated with Ervebo in total, with Ituri temporarily suspended for stock.
+
+**Funding:** WHO SitRep 23 gives the 180-day plan as US$1.3bn. WFP is appealing for about US$214m over 6 months (econotimes; date not verified).
+
+**MSF Elikia (Bunia) closure:** **no msf.org confirmation found.**
+
+### W7. Kenya: still 9 cases; second death 23 Oct; contacts starting to be released
+
+**Second death**
+- **23 Oct: the 65-year-old woman (case 3, a close relative) died in quarantine.** That makes 9 cases and 2 deaths (CFR 22%), with 7 patients still in treatment.
+- AP via News4Jax, 23 Oct: https://www.news4jax.com/health/2026/10/23/kenya-announces-2nd-ebola-death-a-close-relative-of-the-first-patient/
+- **No 10th case was found by 28 Oct.** The last case was reported 20 Oct.
+
+**Contacts**
+- Contacts were released from about 24–26 Oct.
+- Per WHO (Al Jazeera, 27 Oct): **20 contacts released on 26 Oct, and 98 still monitored.**
+- Daily Maverick says Uganda reports that **all 60 Ugandan contacts linked to the Kenyan index case completed 21-day monitoring and were discharged.**
+
+**Suspected cases ruled out:** a suspect in **Nyandarua tested negative on 24 Oct**; the man had recently returned from the DRC. Citizen Digital: https://citizen.digital/article/suspected-ebola-case-in-nyandarua-tests-negative-n392662
+
+**Wider surveillance (WHO SitRep 23):** more than 350 alerts in 17 counties since May, and 20 suspects at PoEs.
+
+**Remaining risk**
+- The 8 onward-travelling passengers (destinations notified) and the 1 passenger outside quarantine.
+- No further spillover has been reported.
+
+### W8. Nigeria: index case evacuated to Switzerland on 26 Oct; suspects negative; origin disputed
+
+**The index case and evacuation**
+- She is a **42-year-old Ugandan-born woman, the wife of a Swiss diplomat** in Abuja.
+- She spent about two weeks on holiday in Uganda (Kansanga, Kampala) and **flew Entebbe → Addis Ababa → Abuja on 3 Oct**.
+- **On 26 Oct she was evacuated to the Geneva University Hospitals.** Her asymptomatic husband is isolated at University Hospital Zurich.
+- Sources:
+  - ITV, 26 Oct: https://www.itv.com/news/2026-10-26/first-confirmed-ebola-patient-in-nigeria-evacuated-to-switzerland (503 when fetched; content from search summary)
+  - ThePrint / Reuters: https://theprint.in/world/swiss-woman-with-ebola-evacuated-from-nigeria-to-geneva/3082352/
+
+**Contacts and suspects**
+- **53–54 primary contacts:** 44 hospital staff, 9 others, 3 from the Julius Berger office she visited and 3 HCWs.
+- **Two suspects tested negative**: one in Rivers State on 23 Oct and one in the FCT. 3 symptomatic contacts tested negative.
+- NCDC: "The fact that we currently have no confirmed case does not mean we should declare Nigeria Ebola-free."
+- Sources:
+  - ThisDay, 26 Oct: https://www.thisdaylive.com/2026/10/26/ncdc-two-ebola-suspects-test-negative-53-primary-contacts-identified/
+  - allAfrica, 26 Oct: https://allafrica.com/stories/202610260032.html
+
+**Where she was infected (disputed)**
+- **Swiss authorities: she was "believed to have contracted the virus in Uganda."**
+- **Uganda's Health Minister Baryomunsi** says Switzerland is "speaking prematurely". He says "her relatives from West Nile visited her while she was in Kansanga, and those relatives have been to Congo" ("We should speak science, not politics").
+- Kaseya (Africa CDC) and the WHO say there is no validated travel to the DRC.
+- **Nigerian sequencing shows the virus is "closely related genetically to Kenya's index case."** Both cases passed through Entebbe on 3 Oct, and Uganda says CCTV shows no physical interaction between them.
+- Sources:
+  - Daily Maverick / Reuters, 26 Oct: https://www.dailymaverick.co.za/article/2026-10-26-uganda-imposes-21-day-quarantine-on-citizens-returning-from-congo/
+  - Monitor (Uganda), 26 Oct: https://www.monitor.co.ug/uganda/news/national/new-details-emerge-on-swiss-diplomat-s-wife-in-nigeria-ebola-case-kampala-trip-5646226
+
+**Implications**
+- A **credible possibility of undetected BDBV transmission in Kampala or West Nile (Uganda), or a shared unrecognised source.**
+- Uganda's Olaro: "we do not know how she moved, who met her". **No Ugandan contacts are reported as tested.**
+
+### W9. Uganda and the other neighbours
+
+**Uganda**
+- **No confirmed case.** Uganda declared its outbreak over (dates given as 28 Jul or 27 Aug).
+- **Minister Baryomunsi dismissed reports of an Ebola death in Kasese**: "Kasese has no confirmed Ebola cases and has recorded no deaths from the disease" (Monitor, 26 Oct). [This was a rumour, not a confirmed suspect.]
+- **New measures announced 25 Oct:**
+  - A 21-day quarantine, at the traveller's own cost, for citizens returning from the DRC.
+  - A **ban on non-essential travel from the DRC.** Non-essential DRC nationals are returned at the border, and travellers with a DRC history may not transit Uganda.
+  - Passenger locator forms for all arrivals.
+  - Sources:
+    - Al Jazeera, 25 Oct: https://www.aljazeera.com/news/2026/10/25/uganda-orders-21-day-ebola-quarantine-for-citizens-returning-from-dr-congo
+    - Africanews, 26 Oct: https://www.africanews.com/2026/10/26/ebola-uganda-introduces-21-day-quarantine-for-people-entering-from-drc/
+    - ChimpReports: https://chimpreports.com/uganda-bars-non-essential-travellers-from-congo-orders-21-day-quarantine-for-returning-citizens/
+- **The investigation into the Nigeria case's Ugandan exposure is ongoing (W8).** This is the main neighbour-country risk signal this week.
+
+**Central African Republic:** no suspected or confirmed case found. Nord-Ubangi now has 3 cases and an escaped confirmed patient, and WHO classes CAR as Priority 1B.
+
+**South Sudan:** no new suspected or confirmed case found in 21–28 Oct. The alert has been raised since 8 Oct, and simulation exercises were held in Juba, Yei and Yambio (Radio Tamazuj: https://www.radiotamazuj.org/en/news/article/south-sudan-raises-ebola-alert-after-kenya-confirms-first-case).
+
+**Rwanda, Burundi, Tanzania, Republic of the Congo, Zambia, Angola:** NOT FOUND (no suspected or confirmed cases reported 21–28 Oct).
+
+**Other exports:** none beyond Kenya and Nigeria. Kenya has 8 onward-travelling passengers, and none is reported positive.
+
+### W10. Models
+
+**epiforecasts BVDOutbreakSize: still NOT UPDATED (checked 28 Oct)**
+- https://epiforecasts.io/BVDOutbreakSize/stable/ still reads "Last updated: 1 October 2026. Data as of: 27 September 2026", although HTTP Last-Modified is 27 Oct 18:32 GMT, so the site was rebuilt without new estimates.
+- The forecasts/national page still shows "about 446 (90% CrI 312 to 615) new laboratory-confirmed cases in the week to 2026-10-04". The figures from V10 stand.
+
+**Virological phylodynamic post** ("Reproduction number … from genomes collected up to 5 October 2026"): https://virological.org/t/reproduction-number-of-the-2026-bundibugyo-virus-disease-outbreak-over-time-phylodynamic-estimates-from-genomes-collected-up-to-5-october-2026/1051
+- **It returned 404 when fetched, and its posting date was not verified** (probably mid-October).
+- From the search snippet: R = 1.27 (1.00–1.56) for 15 May–15 Jun, and **R = 0.86 (0.73–0.99) for 15 Jun–27 Sep**. It covers the Ituri-sampled population only. "R below 1 is not firmly established" [snippet only].
+
+**Others:** no new LSHTM, Imperial or WHO modelling found for 21–28 Oct. WHO SitRep 23 mentions "regional cross-border risk modelling" used for country prioritisation, with no figures.
+
+**Underreporting and delay signals this week**
+- AP reports that about 80% of cases come from outside monitored contacts (W5).
+- Community deaths: 61% (week 42) and about 65% (week 43, INSP).
+- Fewer than 50% of suspects isolated within 24 hours.
+- Nord-Kivu provincial counts exceed INSP by about 5% of cases and about 10% of deaths.
+- 35% of Nord-Kivu patients are managed outside designated facilities.
+- Contact data come from only 5 provinces (25 Oct).
+- Escaped confirmed patients in Wapinda and Eringeti.
+- The Nia-Nia strike halts case finding.
+- Nigeria: 13 days from onset to confirmation.
+- INSP reporting lag is about 2 days (data date to upload), and the 21 Oct SitRep has an internal inconsistency (stated 71 against a cumulative difference of 61).
+
+### W11. What these updates mean for each forecast question
+
+**Counts.** The latest official figure is **10,060 cases and 4,887 deaths, with data to 25 Oct** (INSP SitRep 164, ECDC, CDC). The 26 Oct SitRep was not online by 28 Oct.
+
+**Trend: modest acceleration**
+- Week 43 had 508 cases, against 487 in week 42 (+4%), and 285 deaths against 221 (+29%).
+- WHO now says the "seven-day moving average indicates a modest upward trend, suggesting renewed intensification". The 21-day comparison is +10.4% for cases and +7.5% for deaths.
+- **Nord-Kivu is now the growth driver** (+22.6% over 21 days; 58 of 96 cases on 25 Oct). Ituri is roughly flat.
+- The last two days (88 and 96) are the highest since 18 Oct.
+
+**Spillover**
+- Kenya is static at 9 cases (2 deaths), with contacts being released.
+- Nigeria has 1 case (now in Switzerland), and its suspects are negative.
+- **A possible undetected Uganda (Kampala / West Nile) exposure for the Nigeria case is a key uncertainty.** Uganda has tightened its border sharply (25 Oct).
+- No case in CAR or South Sudan.
+
+**Response stress**
+- HCW infections +32 in one week (301 in total).
+- A nurse was killed on 24 Oct.
+- Strikes at Nia-Nia, with the Nord-Kivu strike deadline about 29 Oct.
+- The Beni CTE is at 200% of capacity.
+
+### W12. Not accessible or not found
+
+- WHO AFRO SitRep 24: not posted.
+- No DON after DON622.
+- No third IHR Emergency Committee meeting.
+- ECDC CDTR week 43: 404.
+- UKHSA week 43: not posted.
+- The outcome of the Africa CDC ministers' meeting on 28 Oct.
+- An Africa CDC weekly briefing with DRC figures.
+- INSP SitRep for 26 Oct.
+- Blocked or unavailable: Forbes, 27 Oct (403); CBC (403); US News / Reuters (503); ITV (503); the Virological post (404). Their content comes from search summaries only.
+- Not found:
+  - Confirmation that the Nord-Kivu Ituri-entry ban was extended.
+  - Whether the Beni–Butembo–Lubero strike will start on 29 Oct.
+  - An msf.org note on the Elikia closure.
+  - Uganda testing of the Nigerian case's contacts.
+  - Any suspected case in Rwanda, Burundi, Tanzania, RoC, Zambia, Angola, CAR or South Sudan.
+  - An epiforecasts update.
