@@ -436,3 +436,127 @@ Mandima +79, Beni +66, Bunia +63, Rwampara +35, Mambasa +31, Wamba +21, Katwa +1
 - **Capacity.** Nord-Kivu suspect beds were 95–99% full (164/165 on 13–14 Oct). CTE beds rose from 374 to 392 with the Musienene CTE, planned for 15 Oct. Over 120–140 patients were managed outside CTE/CT. Ituri occupancy was 33–41%, with critical patients rising from 41 to 59 by 18 Oct.
 - **Health workers.** 20 of Tshopo's 63 cases are health workers (12 Oct). Two PPL were infected among Nord-Kivu's 27 cases of 12 Oct, and one in Buta.
 - **Recoveries:** 2,389 → 2,550. Isolation census: 895 → 937.
+
+# N-0158 to N-0164 (19–25 Oct 2026), collected 2026-10-28
+
+Listing: `https://insp.cd/wp-json/wp/v2/media?per_page=50&search=SitRep_MVEBDB&orderby=date` (also `search=MVEBDB`, and the unfiltered media listing after 2026-10-19), read 2026-10-28 00:10 UTC. All seven daily reports for epi week 43 are on insp.cd. Newest upload is N-0164 (25 Oct) at 2026-10-27 08:09. Direct URLs for 26 Oct (N-0165) and 27 Oct return 404. PDFs were downloaded with curl and parsed with `pdftotext -layout`; Tableau 2 HZ rows were parsed by script and compared day to day.
+
+| Report date | N° | URL | Uploaded (UTC) |
+|---|---|---|---|
+| 19 Oct | 158 | https://insp.cd/wp-content/uploads/2026/10/SitRep_MVEBDB_158_19_10_2026.pdf | 2026-10-21 05:05 |
+| 20 Oct | 159 | https://insp.cd/wp-content/uploads/2026/10/SITREP_MVEBDB_159_20_10_2026.pdf | 2026-10-21 21:06 |
+| 21 Oct | 160 | https://insp.cd/wp-content/uploads/2026/10/SITREP_MVEBDB_160_21_10_2026.pdf | 2026-10-24 08:30 |
+| 22 Oct | 161 | https://insp.cd/wp-content/uploads/2026/10/SITREP_MVEBDB_161_22_10_2026.pdf | 2026-10-24 10:55 |
+| 23 Oct | 162 | https://insp.cd/wp-content/uploads/2026/10/SITREP_MVEBDB_163_23_10_2026.pdf | 2026-10-25 10:11 |
+| 24 Oct | 163 | https://insp.cd/wp-content/uploads/2026/10/SitRep_MVEBDB_163_24_10_2026.pdf | 2026-10-26 06:34 |
+| 25 Oct | 164 | https://insp.cd/wp-content/uploads/2026/10/SitRep_MVEBDB_164_25_10_2026.pdf | 2026-10-27 08:09 |
+
+- An identical copy of N-0160 was also uploaded as `SITREP_MVEBDB_160_21_10_2026-1.pdf` (08:30:56, same MD5).
+- The 23 Oct file is named "163", but the document itself is SitRep N°162.
+- Also new: the weekly CNC profile SE41 (`Repartition_hebdomadaire_des_cas_deces_letalite_SE41_2026.pdf`, uploaded 2026-10-24 18:13, meeting of 21 Oct). Its Ebola block repeats the 17 Oct SitRep figures (9,455 / 4,561), so it adds nothing.
+- Upload lag was about 1.5 days for 19 Oct and 2.5–3 days for 21–22 Oct (uploaded together on 24 Oct), then back to about 1.5 days for 23–25 Oct.
+- Press: actualite.cd (27 Oct, https://actualite.cd/2026/10/27/rdc-lepidemie-debola-depasse-les-10-000-cas-confirmes-pres-de-4-900-morts) and the ECDC update of 27 Oct (https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-10-27) both report 10,060 / 4,887 for 25 Oct. No figures for 26 or 27 Oct were found by the cutoff.
+
+## Consistency
+- **Silent revision on 21 Oct: −10 cases, −1 death, all in Nord-Kivu/Beni.**
+  - The stated count for the day was +71, but the cumulative rose only 9,704 → 9,765 (+61).
+  - Nord-Kivu shows 2,163, but 2,146 + 27 = 2,173. Beni went 553 → 552 although 9 new Beni cases were stated, so 10 cases were removed.
+  - Deaths: 4,687 + 41 = 4,728 against 4,727 shown. Nord-Kivu deaths went 1,199 → 1,210 (+11) although 12 were stated.
+  - The same report misprints the Nord-Kivu HZ count as 16/34 and the national total as 63/167; the HZ rows did not change. The 23 Oct report misprints Bas-Uélé as 3/11.
+- **All other days:**
+  - Δcumulative cases = stated 24 h count, and Δdeaths = community + CTE deaths.
+  - Provinces sum to the national totals, and Tableau 2 HZ rows sum to the province totals, including Wanie-Rukula, which is present every day this week.
+- Over 18→25 Oct, HZ changes sum to +508 = 10,060 − 9,552. The stated 24 h counts sum to 518; the 10-case difference is the 21 Oct Beni revision.
+- **Lab totals.** The lab lines sum to the stated sample totals every day except 23 Oct (435 listed against 450 stated; positivity 60/450 = 13.3%). On 24 Oct Tshopo is missing from the lab section.
+- **Completeness: provinces not transmitting.**
+  - Alerts:
+    - Sud-Ubangi: ND on 19, 21, 22, 23 and 24 Oct.
+    - Nord-Ubangi: ND on 21, 22, 23 and 25 Oct.
+    - Tshopo and Bas-Uélé: ND on 24 Oct.
+    - **Ituri: ND on 25 Oct**, so 25 Oct alerts (1,839) and contacts (16,205/19,853) exclude Ituri and are not comparable with earlier days.
+  - Care data:
+    - Haut-Uélé: not received on 20 Oct, and the 24 Oct paragraph is copied from 23 Oct.
+    - Nord-Kivu: completeness was 86% on 19 Oct, 93% on 20 Oct and 79% on 21 Oct.
+  - The Ituri and Nord-Kivu PCI/EDS sections are missing on 25 Oct.
+  - Bafwasende HZ could not transmit data on 25 Oct after attacks.
+  - The 24 Oct vaccination paragraph is a verbatim copy of 23 Oct.
+- **Contact denominators jump around.** The Nord-Kivu list shrank from 19,410 (21 Oct) to 11,203 (22 Oct), then rose to 17,828 (23 Oct). The Ituri list was 6,879 on 20 Oct and about 10,000–14,000 on other days. The national follow-up % is driven by these list changes.
+- **Possible backlog.** On 23 Oct, Nord-Kivu had 626 of 2,074 alerts unverified (972 carried over from the previous day) and 85 suspects not investigated. On 25 Oct, 107 suspects were not investigated (100 of them in Nord-Kivu). This came just before Nord-Kivu's 39 (24 Oct) and 58 (25 Oct) cases.
+
+## Daily series
+| Date | N° | Cum cases | Cum deaths | New cases | New deaths (comm/CTE) | Samples | Positivity | Contacts seen/listed (%) | Isolated | Cum recovered |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 19 Oct | 158 | 9,637 | 4,646 | 85 | 44 (29/15) | 514 | 16.5% | 24,679/31,725 (77.8) | 1,029 | 2,574 |
+| 20 Oct | 159 | 9,704 | 4,687 | 67 | 41 (23/18) | 462 | 14.5% | 24,017/30,130 (79.7) | 1,041 | 2,595 |
+| 21 Oct | 160 | 9,765 | 4,727 | 71 (net 61) | 41 (23/18) (net 40) | 580 | 12.3% | 28,615/33,736 (84.8) | 1,091 | 2,618 |
+| 22 Oct | 161 | 9,816 | 4,757 | 51 | 30 (12/18) | 545 | 9.4% | 25,005/28,067 (89.1) | 1,130 | 2,635 |
+| 23 Oct | 162 | 9,876 | 4,803 | 60 | 46 (31/15) | 450* | 13.3% | 32,023/36,218 (88.4) | 1,018 | 2,646 |
+| 24 Oct | 163 | 9,964 | 4,841 | 88 | 38 (26/12) | 512 | 17.2% | 32,697/37,552 (87.1) | 1,008 | 2,670 |
+| 25 Oct | 164 | 10,060 | 4,887 | 96 | 46 (40/6) | 479 | 20.1% | 16,205/19,853 (81.6)** | n/s | 2,684 |
+
+\*Lab lines for 23 Oct sum to 435. \*\*Ituri is not included on 25 Oct.
+
+The 24 h new-case counts above come from the reports. Alerts received were 3,184 / 3,856 / 3,210 / 3,104 / 4,068 / 3,023 / 1,839 (the last without Ituri). Validated suspects were 556 / 663 / 481 / 451 / 549 / 424 / 249.
+
+**Epi week 43 (19–25 Oct):** 508 net new cases (518 stated), 285 net deaths (286 stated: 184 community / 102 CTE). That is 3,542 samples at 14.6% positivity (518/3,542). Community deaths were 35.5% of stated new cases.
+**Epi week 42 (12–18 Oct):** 486 cases, 221 deaths, 3,147 samples at 15.5% positivity. Community deaths were 28% of new cases.
+**Change:** cases +4.5% net (+6.6% stated), deaths +29%.
+- The week was U-shaped: 85, 67, 71, 51, 60, then 88 and 96.
+- Positivity fell from 16.5% to 9.4% (22 Oct), then climbed to 20.1% (25 Oct).
+- 25 Oct pushed the cumulative past 10,000.
+- On 25 Oct, 40 of 46 deaths were community deaths, and in Nord-Kivu 27 of 58 positives were post-mortem.
+
+## Provinces: week 43 (19–25 Oct) vs week 42 (12–18 Oct), cases / deaths (net cumulative change)
+- **Ituri:** 251 / 153 vs 265 / 118. Cases −5%, deaths +30%. Daily counts were 43, 37, 40, 27, 28, 44, 32.
+- **Nord-Kivu:** 225 / 117 vs 173 / 84. Stated cases were 235, the difference being the −10 Beni revision. Cases +30%, deaths +39%. Daily counts were 33, 29, 27, 20, 29, 39, 58. Nord-Kivu exceeded Ituri on 23 Oct (29 vs 28) and 25 Oct (58 vs 32).
+- **Haut-Uélé:** 21 / 13 vs 32 / 15. Daily counts were 6, 0, 4, 4, 2, 5, 0; Wamba +14 and Pawa +5.
+- **Tshopo:** 10 / 2 vs 14 / 3. There were 6 cases on 25 Oct (Kabondo 5, Tshopo HZ 1) at 31.6% positivity, after Tshopo did not report on 24 Oct. Bafwasende did not report on 25 Oct.
+- **Nord-Ubangi:** 1 / 0 vs 2 / 1. One more Wapinda case on 19 Oct brings it to 3. Twelve samples (10 from Wapinda) were en route to Gbadolite on 24 Oct, and both confirmed cases escaped isolation.
+- Bas-Uélé (13), Sud-Kivu (3) and Sud-Ubangi (2): 0. No new province and no new HZ this week (66/178).
+
+## Health zones, 18→25 Oct (cum differences)
+Beni +97 (net of −10 revision; deaths +63), Mandima +96 (deaths +65), Bunia +54, Mabalako +25, Oicha +22, Mutwanga +20, Butembo +20, Rwampara +18, Katwa +17, Wamba +14, Lita +13, Aru +13, Nizi +12, Kalunguta +11, Mambasa +9, Tchomia +9, Nia-Nia +7, Kabondo +7, Lubero +6, Pawa +5, Komanda +5, Musienene +5, Mangala +5, Rimba +3, then 1–2 each in Mongbwalu, Nyankunde, Tshopo, Bambu, Isiro, Vuhovi, Bafwasende, Kyondo, Wapinda, Mahagi and Rungu.
+- Vuhovi had 15 cases on 18 Oct but only +1 since.
+- Beni was 35 on 25 Oct alone. Mandima was 10, 15, 18, 7, 15, 20, 11.
+- The Nord-Kivu outer zones are rising: Mabalako 75 → 100, Oicha 52 → 74, Mutwanga 24 → 44.
+
+## Response notes
+- **Safe burials and swabbing.**
+  - Ituri EDS completion was 73.9%, 62.8%, 58.6%, 61.8%, 66.2% and 71.8% (19–24 Oct). Unswabbed bodies: 18/104, 18/71 and 20/70 (19–21 Oct). There were 21–23 EDS failures a day, with resistance in Bambu, Mangala, Fataki and Mandima.
+  - Nord-Kivu carried 44, 57, 45 and 50 EDS over to the next day, mostly for lack of family consent.
+  - Tshopo: 9 bodies were unswabbed on 20 Oct, and families took bodies (case no.71).
+  - Haut-Uélé: a body was removed by the family at CH Libiki, and EDS was refused at Boma Mangbetu and Legu.
+  - Bas-Uélé did no EDS all week.
+  - Post-mortem share of positives was high in Nord-Kivu: 17/29 (23 Oct), 14/39 and 27/58 (25 Oct).
+- **Contact tracing.**
+  - Bunia was at 38.8% (19 Oct). Nia-Nia was 54–70%, Lita 32.5–70.7% and Bambu 28% (22 Oct).
+  - Kayna 0/330 and Manguredjipa 0/71 were not seen on 24 Oct; Beni was about 71%.
+  - Suspects not investigated: 23, 7, 12, 41, 100, 49 and 107.
+  - Bas-Uélé did not transfer any validated suspects (18–26 a day).
+- **Insecurity and attacks.**
+  - Bafwasende (Tshopo): repeated assaults and threats, and **a nurse was killed by the population (reported 25 Oct)**, which stopped the HZ's data transmission. Confirmed cases are at large: case no.53, 4 escaped from CT Bafwasende, and 4 refusing hospitalisation.
+  - Buta road (Tshopo): a RECO's house was burned at PK15 and response teams were attacked.
+  - Musienene: a decontamination team narrowly escaped an attack at PS Kitaviro.
+  - Ituri: insecurity in 17 AS of Mambasa and Mandima, PoC Avakubi down, and screening refusals at PoC Pluto (30%) and Nzebi (39%).
+  - Nord-Kivu: PoC Butuhe has been closed since 26 Sep.
+- **Capacity.**
+  - Nord-Kivu suspect beds were 86.5% → 90.6% → 90.1% → 84.9% → 91.7% → 97.9% (188/192, 24 Oct). Between 107 and 177 patients were managed outside CTE/CT. Overall occupancy reached 87.8% on 25 Oct, with 495 admissions.
+  - Ituri occupancy was 38–49%, with 57–64 critical patients.
+  - Bas-Uélé: 3/3 confirmed beds full and 86–118 suspects isolated in health facilities with no food.
+  - Nord-Ubangi has no CTE or isolation site.
+- **Health workers.** Two PPL were infected at Mabalako (20 Oct), a CTE Météo nurse (Tshopo) was confirmed on 23 Oct, and one PPL was confirmed in Wamba.
+- **Vaccination and trials.**
+  - Ituri: Ervebo PPL vaccination paused on 19 Oct pending research-committee validation, then resumed. Cumulative: 1,311 → 1,502 → 1,613, with 5 serious AEFIs.
+  - **TUMAINI trial (Ervebo, Phase 2/3, contacts) launched in Bunia on 23 Oct.**
+  - Nord-Kivu: PPL cumulative reached 600/7,105, and the stock was exhausted on 20 Oct.
+  - Haut-Uélé: PPL vaccination halted because the generator for the UCC freezers broke down.
+  - Bas-Uélé: 1,500 → 1,735 of 13,202.
+- **Cross-border.**
+  - Sud-Kivu: 3 bodies repatriated from Burundi and Kinshasa arrived at Kavimvira PoE on 20 Oct without a swab, and another from Burundi on 21 Oct.
+  - A positive child's body from Mutwanga was found in a bus at PoC Foner Kasindi (Uganda border axis) on 22 Oct.
+  - External (ECDC 21 and 27 Oct):
+    - **Nigeria:** one case reported 20 Oct, a traveller from Uganda (Uganda's health minister says she had been in DRC). Onset 7 Oct, she sought care in Abuja on 11 Oct, 53 contacts, evacuated to Geneva on 26 Oct.
+    - **Kenya:** 9 confirmed / 2 deaths as of 26 Oct. The index case was a Kenyan resident of DRC who travelled via Uganda on 3 Oct; the secondary cases are family members and 4 HCWs, and the last case was reported 20 Oct.
+    - **Uganda:** no new cases; 60 contacts of the Kenya index case completed follow-up on 25 Oct, and new border restrictions are in place.
+  - ECDC says the outbreak is "probably larger than reported".
+- **Recoveries:** 2,550 → 2,684. Isolation census: 937 → 1,130 (22 Oct) → 1,008 (24 Oct).
