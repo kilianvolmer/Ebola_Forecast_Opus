@@ -122,6 +122,22 @@ def simulate_numbers(P, rng):
     mean_d = rho_t * lam_lagged * dow_d
     deaths = nb(rng, mean_d, P.NB_K_DEATHS) + death_extra
 
+    # one-off step revisions (added 2026-11-04): a known pending reclassification
+    # (e.g. INSP's Ituri death "harmonisation" published 30 Oct and withdrawn 31 Oct)
+    # that may be (re)adopted.  Each entry: metric, size_median, size_logsd and a
+    # list WEEK_HAZARD[w] = P(adopted in horizon week w+1 | not before).  The step
+    # is added on the Wednesday of the adoption week; at most one adoption per path.
+    for rev in getattr(P, "STEP_REVISIONS", []):
+        arr = cases if rev["metric"] == "cases" else deaths
+        done = np.zeros(n, dtype=bool)
+        size = np.round(rev["size_median"] * np.exp(rng.normal(0, rev["size_logsd"], n))).astype(int)
+        for w, h in enumerate(rev["week_hazard"]):
+            hit = (~done) & (rng.random(n) < h)
+            day = 7 * w + 2  # Wednesday of horizon week w+1 (anchor is a Sunday)
+            if day < ndays:
+                arr[:, day] += np.where(hit, size, 0)
+            done |= hit
+
     # horizon windows
     out = {"cases": {}, "deaths": {}}
     for metric, arr in (("cases", cases), ("deaths", deaths)):

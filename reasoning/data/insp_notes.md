@@ -560,3 +560,166 @@ Beni +97 (net of −10 revision; deaths +63), Mandima +96 (deaths +65), Bunia +5
     - **Uganda:** no new cases; 60 contacts of the Kenya index case completed follow-up on 25 Oct, and new border restrictions are in place.
   - ECDC says the outbreak is "probably larger than reported".
 - **Recoveries:** 2,550 → 2,684. Isolation census: 937 → 1,130 (22 Oct) → 1,008 (24 Oct).
+
+# N-0165 to N-0171 (26 Oct–1 Nov 2026), collected 2026-11-04
+
+Listing: `https://insp.cd/wp-json/wp/v2/media?per_page=60&orderby=date&order=desc&media_type=application`, read 2026-11-04 through Playwright (the bot check cleared on its own), then PDFs fetched with curl and the session cookies, parsed with `pdftotext -layout`. Tableau 2 HZ rows parsed by script and compared day to day (25 Oct N-0164 re-downloaded as the baseline). All seven daily reports for epi week 44 are on insp.cd. **The newest upload is N-0171 (1 Nov) at 2026-11-03 09:41 UTC. N-0172 (2 Nov) is not in the listing, and guessed URLs return 404** (`2026/11/SitRep_MVE_RDC_N_172_02-11-2026.pdf`, `…/final_draft_SitRep_MVE_RDC_N_172_02-11-2026.pdf`). So there is no partial week 45 from INSP. A press search (actualite.cd, Radio Okapi) found no 2 Nov figures either.
+
+| Report date | N° | URL | Uploaded (UTC) |
+|---|---|---|---|
+| 26 Oct | 165 | https://insp.cd/wp-content/uploads/2026/10/SitRep_MVEBDB_165_26_10_2026.pdf | 2026-10-28 07:09 |
+| 27 Oct | 166 | https://insp.cd/wp-content/uploads/2026/10/SitRep_MVEBDB_166_27_10_2026_VF.pdf | 2026-10-28 21:06 |
+| 28 Oct | 167 | https://insp.cd/wp-content/uploads/2026/10/SitRep_MVEBDB_167_28_10_2026_VF.pdf | 2026-10-30 07:01 |
+| 29 Oct | 168 | https://insp.cd/wp-content/uploads/2026/10/final_draft_SitRep_MVEBDB_168_29_10_2026.pdf | 2026-10-30 19:19 |
+| 30 Oct | 169 | https://insp.cd/wp-content/uploads/2026/10/final_draft_SitRep_MVE_RDC_N_169_30-10-2026.pdf | 2026-10-31 23:27 |
+| 31 Oct | 170 | https://insp.cd/wp-content/uploads/2026/11/final_draft_SitRep_MVE_RDC_N_170_31-10-2026.pdf | 2026-11-02 05:19 |
+| 1 Nov | 171 | https://insp.cd/wp-content/uploads/2026/11/SitRep_MVE_RDC_N_171_01-11-2026_1.pdf | 2026-11-03 09:41 |
+
+- The file naming changed from 29 Oct ("final_draft_…", then "SitRep_MVE_RDC_N_…"). The 1 Nov file carries a `_1` suffix, and the un-suffixed URL returns 404.
+- Upload lag was about 1.3–2 days, the same as before.
+- Also new: the weekly CNC profile SE42 (`Repartition_hebdomadaire_des_cas_deces_letalite_SE42_2026.pdf`, uploaded 2026-10-30 07:23, meeting of 28 Oct).
+  - Its Ebola block repeats N-0163 (24 Oct: 9,964 / 4,841) and gives 18–24 Oct = 509 cases / 280 deaths.
+  - It adds an **EpiEstim HZ table** (21-day window to 18 Oct): Beni Rt 1.02, Bunia 0.94, Mandima 0.95, Rwampara 0.82, Katwa 0.93. Rt > 1 with P > 90%: Bafwasende 1.96, Aru 2.16, Mutwanga 1.49, Mambasa 1.37, Oicha 1.34, Vuhovi 1.42, Kabondo 1.67.
+  - On children: under-5s were 27% of confirmed deaths, and 93.5% of under-5 deaths were community deaths.
+  - Line-list deaths were −32% versus the SitRep, which shows recent line-list entry is incomplete.
+- The INSP reports do **not** mention a Nord-Kivu (Beni-Butembo-Lubero) health-worker strike. The strikes they do name are Tshopo (from 27 Oct), Bas-Uélé (from 29 Oct, a province-wide "grève sèche" of nurses by 1 Nov), Ituri CTE Kasenyi (30 Oct–1 Nov) and Haut-Uélé PoC Magambe (1 Nov). Indirect NK signals in the same window:
+  - NK alerts fell to 1,216 (29 Oct) and 1,111 (1 Nov), from about 1,900–2,100.
+  - NK care-data completeness was 71% (31 Oct) and 79% on 1 Nov, when Butembo, Beni and Musienene were missing.
+  - NK contact follow-up was 79% (Beni 64.7%).
+  - A web search found no press confirmation of the NK strike by the cutoff.
+
+## Consistency
+- **Silent case addition on 28 Oct: +3 cases in Nord-Ubangi (new HZ Yakoma).**
+  - Stated new cases were 78, but the cumulative went 10,193 → 10,274 (+81).
+  - Nord-Ubangi went 3 → 6 with 0 stated new cases, because a new HZ row "Yakoma 3 / 0 deaths" appeared.
+  - The HZ count rose 66 → 67/178 (Nord-Ubangi 2/11) while the text says "aucune nouvelle zone de santé". The other provinces reconcile exactly. The Yakoma cases have no lab line and no narrative mention, and NU alerts were "ND" all week.
+- **Ituri death harmonisation on 30 Oct (N-0169), silently reversed on 31 Oct (N-0170).**
+  - N-0169 says a 29 Oct reconciliation between the data-management pillar and SGI Ituri moved Ituri deaths "de 3436 à 3750". Ituri is then 3,769 after the day's 19, and the national total is **5,372** (CFR 51.6%).
+  - On the continuing series it would be 5,026 + 32 = 5,058, so the jump is +314.
+  - In N-0169 the "A ventiler" row (493 CTE deaths) disappears. Ituri HZ cases are reshuffled within an unchanged provincial total of 7,380: Bunia 1,990 → 1,873, Rwampara 1,197 → 1,267, Mangala 396 → 443, Lita 326 → 292, Nia-Nia 340 → 368, Bambu 220 → 243, Mongbwalu 717 → 695, Fataki 84 → 94, Nyankunde 139 → 154.
+  - HZ deaths rise sharply: Nizi 308 → 494, Bunia 686 → 938, Bambu 49 → 121, Nia-Nia 197 → 259.
+  - **N-0170 goes back to the pre-harmonisation series without comment.** Deaths are 5,103 = 5,026 + 32 + 45, Ituri is 3,483 = 3,436 + 19 + 28, the "A ventiler" 493 row is back, and the HZ rows continue the 29 Oct values (for example Bunia 1,990 + 9 + 8 = 2,007), yet the harmonisation footnote is kept.
+  - Against the published N-0169, the 31 Oct change is −269 deaths (45 − 314). N-0171 continues the old series (5,126).
+  - **Treat 5,372 as an outlier, not a level shift. Expect a possible future upward step of about 300 Ituri deaths** if the harmonised series is adopted. The harmonised Ituri CFR would be about 51% instead of 47%.
+- **All other days:**
+  - Δcumulative cases = stated 24 h count, and Δdeaths = community + CTE deaths.
+  - Province rows sum to the national totals.
+  - Tableau 2 HZ rows sum to the province totals every day, including the harmonised N-0169.
+  - HZ day-to-day changes equal the stated HZ new counts. On the pre-harmonisation series, 29 Oct → 31 Oct HZ changes equal the 30 + 31 Oct stated counts.
+- **Week:** 26 Oct → 1 Nov HZ changes sum to +472 cases and +239 deaths (= 10,532 − 10,060 and 5,126 − 4,887). Stated 24 h counts sum to 469 / 239. The 3-case difference is Yakoma.
+- **Lab.** Lab lines sum to the stated sample totals every day (383, 474, 488, 430, 439, 421, 464). The 26 Oct positivity is stated as 21.4%, but 81/383 = 21.1%. From 30 Oct, NK positives are phrased "retenus par la surveillance", with 38 follow-up re-samples reported separately.
+- **Data gaps and quality issues:**
+  - Nord-Ubangi alerts are ND every day. Sud-Ubangi alerts are ND on 27, 29 and 31 Oct.
+  - Wamba contacts were not transmitted on 28 Oct and 1 Nov.
+  - The 1 Nov Ituri contact figures (13,768/15,155) are a verbatim copy of 30 Oct. The Bas-Uélé contact list fell from 695 to 4.
+  - Haut-Uélé care data are missing on 29 Oct and 1 Nov. Haut-Uélé PCI came from only 4/7, 5/7 and 3/7 HZ.
+  - Tshopo: Bafwasende response is suspended since 24 Oct, the province had 0 cases on 30 Oct, 31 Oct and 1 Nov on 6–9 samples a day, and there is a strike, so these zeros are likely under-ascertainment.
+  - The 31 Oct Figure 1 caption still reads "19 octobre".
+
+## Daily series
+| Date | N° | Cum cases | Cum deaths | New cases | New deaths (comm/CTE) | Samples | Positivity | Contacts seen/listed (%) | Isolated | Cum recovered |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 26 Oct | 165 | 10,141 | 4,928 | 81 | 41 (28/13) | 383 | 21.1% | 29,528/34,935 (84.5) | 999 | 2,708 |
+| 27 Oct | 166 | 10,193 | 4,960 | 52 | 32 (20/12) | 474 | 11.0% | 32,930/38,538 (85.4) | 936 | 2,749 |
+| 28 Oct | 167 | 10,274 | 4,992 | 78 (net 81, +3 Yakoma) | 32 (18/14) | 488 | 16.0% | 31,489/36,095 (87.2) | 1,052 | 2,766 |
+| 29 Oct | 168 | 10,351 | 5,026 | 77 | 34 (20/14) | 430 | 17.9% | 31,573/37,367 (84.5) | 1,101 | 2,788 |
+| 30 Oct | 169 | 10,414 | 5,372* | 63 | 32 (23/9) | 439 | 14.4% | 32,306/37,674 (85.8) | 1,002 | 2,803 |
+| 31 Oct | 170 | 10,467 | 5,103 | 53 | 45 (26/19) | 421 | 12.6% | 31,621/36,517 (86.6) | 980 | 2,824 |
+| 1 Nov | 171 | 10,532 | 5,126 | 65 | 23 (20/3) | 464 | 14.0% | 30,362/36,126 (84.0)** | 961 | 2,834 |
+
+\*Harmonised Ituri deaths. On the continuing series the 30 Oct total is 5,058, and N-0170 reverted to it. \*\*The Ituri component is copied from 30 Oct.
+
+- Alerts received were 4,203 / 3,990 / 3,743 / 2,790 / 3,802 / 3,246 / 2,758.
+- Validated suspects were 581 / 632 / 611 / 413 / 465 / 506 / 342.
+- Suspects not investigated were 24 / 18 / 10 / 4 / 99 (86 NK) / 12 / 5.
+
+## Weekly aggregates: epi week 44 (Mon 26 Oct–Sun 1 Nov) vs week 43 (19–25 Oct)
+| | Wk 43 | Wk 44 | Change |
+|---|---|---|---|
+| New confirmed cases (net Δcum) | 508 | 472 | −7.1% |
+| New confirmed cases (stated 24 h) | 518 | 469 (+3 Yakoma unstated) | −9.5% |
+| New confirmed deaths | 285 net (286 stated: 184 community / 102 CTE) | 239 (155 community / 84 CTE) | −16% |
+| Community deaths / stated new cases | 35.5% | 33.0% | ↓ |
+| Samples / positivity | 3,542 / 14.6% | 3,099 / 15.1% (469/3,099) | samples −12.5% |
+| Alerts received | 22,284 (25 Oct excludes Ituri) | 24,532 | +10% |
+| Validated suspects / not investigated | 3,373 / 339 | 3,550 / 172 | |
+| Contacts followed (mean daily %) | ~84.1% | ~85.4% (84.0–87.2%), lists 34.9–38.5k | flat |
+| Recoveries added | +134 | +150 | |
+| Isolation census, end of week | 1,008 (24 Oct) | 961 | |
+
+- **Trend within the week:** 81, 52, 78, 77 in the first four days (288), then 63, 53, 65 (181 in three days, mean 60/day against 72/day before).
+- Deaths fell to 23 on 1 Nov, with only 3 CTE deaths.
+- The headline 1 Nov anchor is **10,532 cases / 5,126 deaths** (CFR 48.7%), with the harmonisation caveat above.
+
+## Provinces: week 44 vs week 43, cases / deaths (net cumulative change)
+- **Ituri:** 220 / 122 vs 251 / 153. Cases −12%, deaths −20%. Daily counts were 36, 31, 40, 28, 34, 32, 19 (1 Nov is the lowest Ituri day in the recent series). Ituri's share of new cases was 46.6%.
+- **Nord-Kivu:** 209 / 102 vs 225 / 117 (235 stated). Cases −7%, deaths −13%. Daily counts were 36, 16, 30, 45, 25, 18, 39. NK exceeded Ituri on 29 Oct (45 vs 28) and 1 Nov (39 vs 19), and was 44.3% of the week.
+- **Haut-Uélé:** 31 / 15 vs 21 / 13, cases +48%. Daily counts were 6, 2, 6, 3, 4, 3, 7. The increase was in Wamba +14, Pawa +7, Isiro +6 and Rungu +3, and positivity was 15–46%.
+- **Tshopo:** 9 / 0 vs 10 / 2. Daily counts were 3, 3, 2, 1, 0, 0, 0 (Kabondo +4, Makiso-Kisangani +4, Tshopo HZ +1). Bafwasende was +0 while its response was suspended.
+- **Nord-Ubangi:** +3 (Yakoma, a new HZ, silent). **Bas-Uélé (13), Sud-Kivu (3), Sud-Ubangi (2):** 0.
+- One new HZ this week (Yakoma), bringing the total to 67/178. No new province.
+
+## Health zones, 25 Oct → 1 Nov (cum differences, continuing series; cases / deaths)
+- **Nord-Kivu:**
+  - Beni +99 / +59 (daily 22, 2, 16, 16, 13, 13, 17)
+  - Mutwanga +22 / +2 (11 on 1 Nov alone)
+  - Oicha +19 / +6
+  - Katwa +17 / +11
+  - Mabalako +16 / +3 (6 on 27 Oct, 9 on 29 Oct)
+  - Butembo +12 / +7
+  - Kalunguta +9 / +7
+  - Musienene +5, Masereka +4, Lubero +2, Biena +2, Kyondo +1, Alimbongo +1
+  - Vuhovi 0 (+1 death)
+- **Ituri:**
+  - Bunia +63 / +37
+  - Mandima +58 / +29 (13, 10, 16, 3, 4, 9, 3; week 43 was +96)
+  - Mambasa +22 / +20 (week 43 +9)
+  - Rwampara +19 / +14
+  - Nizi +16 / +6
+  - Mangala +11 / +4
+  - Lita +9 / +3
+  - Mongbwalu +5, Nia-Nia +5, Nyankunde +3, Rimba +3, Bambu +2, Kilo +2, Lolwa +1, Tchomia +1
+- **Haut-Uélé:** Wamba +14 / +8, Pawa +7, Isiro +6, Rungu +3, Boma Mangbetu +1.
+- **Compared with week 43:** Beni is flat (+97 → +99) and Bunia is up (+54 → +63). Mandima is down sharply (+96 → +58). Mambasa (+9 → +22) and Mutwanga (+20 → +22, with a late spike) are rising. Mabalako (+25 → +16) and Butembo (+20 → +12) are down.
+
+## Response notes
+- **Strikes and pay:**
+  - **Tshopo:** health-worker strike plus attacks on teams from 27 Oct. Contact follow-up was 44.5–73%. The strike is cited daily.
+  - **Bas-Uélé:** provider strike from 29 Oct, which paralysed Buta, Ganga and Viadana (no EDS, no rings). By 1 Nov it was a province-wide "grève sèche" of nurses, and PoC completeness fell to 45%.
+  - **Ituri:** CTE Kasenyi not reporting because of a strike (30 Oct–1 Nov). PoC September salaries are unpaid.
+  - **Haut-Uélé:** Pawa PCI supervisors refuse to work (unpaid), and PoC Magambe is stopped by the strike.
+  - Bas-Uélé PoC staff threaten to strike.
+- **Insecurity:**
+  - **Tshopo/Bafwasende:**
+    - Response suspended since 24 Oct.
+    - CTE Bafwasende building burned (30 Oct; "by youth pressure groups", 31 Oct).
+    - 2 escaped confirmed cases are still at large.
+    - 22 PPL interrupted prophylaxis.
+    - A confirmed case at Rekapi refuses transfer, and his identity has been passed to security services.
+  - **Nord-Kivu:** PoC Maboya (Kalunguta) hut burned on the night of 29–30 Oct, PoC Butuhe has been closed since 26 Sep, threats on the Butembo axis continue, and EDS/PCI teams need escorts in Beni (Bundji, Masiani, Benengule).
+  - **Ituri:** gunfire stopped screening at PoC Iga Barrière (Nizi) on 1 Nov, and PoC Avakubi is still down.
+  - **Haut-Uélé:** the Bolebole community (Pawa/Wamba) refuses PoCs and threatens staff.
+- **EDS and swabbing:**
+  - **Ituri:**
+    - EDS completion was 54.8%, 61.1%, 71.0%, 69.1%, 72.3%, 72.5% and 67.1% of alerts.
+    - There were 11–16 swab failures a day (17–22%).
+    - Resistance in Bambu, Mangala and Mandima.
+  - **Nord-Kivu:** carried 37–48 EDS over to the next day (38 of 48 in Beni on 31 Oct).
+  - **Tshopo:** 7/10, 9/10 and 6/6 bodies unswabbed (26–28 Oct), then no EDS done on 29 Oct.
+  - **Bas-Uélé:** no EDS all week.
+  - **Post-mortem share of positives:** NK Beni had 11 of 13 positives dead on 31 Oct. Haut-Uélé had 4/6 (28 Oct) and 3/4 (30 Oct).
+- **Capacity:**
+  - **Nord-Kivu:** CTE/CT occupancy was 90.2%, 88.5%, 86.3%, 87.3%, 88.0% and 87.3%, then 85.4% after beds rose from 410 to 424. Between 143 and 188 patients were managed outside CTE/CT.
+  - **Ituri:** occupancy 34–41%, with 32–40 critical patients, a persistent blood stock-out (need estimated at 4,900 units/month), and up to 14 patients unfed at Mandima.
+  - **Bas-Uélé:** 38–124 suspects isolated in ESS with no CTE and no food. Buta CTE is 50% built.
+  - Tshopo CTE Météo was at 39–61%.
+- **Vaccination:**
+  - **Ituri:** PPL cumulative 1,748 → 2,448 (+96, +112, +134, +233 a day), with none on 1 Nov. There are 5 serious AEFIs, and the TUMAINI, Partners, EBO-PEP and Oracle trials are ongoing.
+  - **Nord-Kivu:** received 2,000 Ervebo doses (2,600 cumulative). Beni PPL vaccinated: 800 → 1,000 → 1,191 of 7,105, and an ultra-cold chain was activated (MSF France).
+  - **Bas-Uélé:** 1,735 → 1,972 of 13,202, and 500 doses arrived on 31 Oct for Bili.
+  - **Haut-Uélé:** PPL vaccination stopped (generator failure).
+- **Other:**
+  - Intra-Action Review held in Kisangani, 29–31 Oct.
+  - The Tshopo lab is close to running out of the EVD buffer, and 2 Radione modules are down. One of 5 Radi-One machines at Isiro is down.
+  - Sud-Kivu Kavimvira PoE received repatriated bodies from Burundi: 2 secured on 27 Oct, 1 unswabbed on 28 Oct and 3 unswabbed on 31 Oct.
+  - Zongo (Sud-Ubangi) had 3 alerts transferred to HGR on 29 Oct.
