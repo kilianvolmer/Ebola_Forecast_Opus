@@ -2142,3 +2142,382 @@ Relevance: there is no further spillover from Kenya. The cluster is close to clo
 - An epiforecasts update.
 - New quantitative forecasts.
 - Blocked: Japan Times commentary, 3 Nov (402); PubMed (cookie wall).
+
+## Update collected 2026-11-11 (published 4–11 Nov)
+
+Information cutoff: 2026-11-11. Everything here was published on or before that date. "NOT FOUND" means I searched and found nothing published by the cutoff. Anything marked [UNVERIFIED] has only one non-official source or comes from a search snippet only.
+
+### Y0. INSP SitReps 173–179 (data 3–9 Nov): headline extraction
+
+The uploads come from the WP media API (`https://insp.cd/wp-json/wp/v2/media?search=SitRep`), and all files are under `https://insp.cd/wp-content/uploads/2026/11/`. **SitRep 172 (data 2 Nov) was never uploaded.** Searches for "172", "N172" and "02-11-2026" return nothing. The figures for 2 Nov below are implied by difference.
+
+| SitRep (file) | Data date | Uploaded (UTC) | Cumulative confirmed / deaths | Stated new cases (by province) | Stated new deaths (community + CTE) | Contact follow-up |
+|---|---|---|---|---|---|---|
+| 172 (not uploaded) | 2 Nov | — | (10,606 / 5,164 implied) | **74 implied** | **38 implied** | — |
+| 173 (`final_draft_SitRep_MVE_RDC_N_173_03-11-2026.pdf`) | 3 Nov | 5 Nov 07:16 | 10,668 / 5,198 | 62 (NK 36, Ituri 23, HU 3) | 34 (18+16) | 83.9% |
+| 174 (`final_draft_SitRep_MVE_RDC_N_174_04-11-2026.pdf`) | 4 Nov | 6 Nov 10:27 | 10,741 / 5,230 | 73 (NK 36, Ituri 30, HU 6, Tshopo 1) | 32 (23+9) | 82.7% |
+| 175 (`final_draft_SitRep_MVE_RDC_N_175_05-11-2026.pdf`) | 5 Nov | 7 Nov 07:24 | 10,803 / 5,267 | 62 (NK 32, Ituri 28, HU 1, Tshopo 1) | 37 (22+15) | 82.6% |
+| 176 (`SitRep_MVE_RDC_N176_06-11-2026_vf.pdf`) | 6 Nov | 8 Nov 15:49 | 10,879 / 5,302 | 76 (**Ituri 47**, NK 24, HU 4, **N-Ubangi 1**) | 35 (22+13) | **75.4%** |
+| 177 (`SitRep_MVE_RDC_N177_07-11-2026_final_corrige.pdf`) | 7 Nov | 9 Nov 05:17 | 10,920 / 5,323 | 41 (Ituri 24, NK 12, HU 5) | 21 (12+9) | **69.8%** |
+| 178 (`SitRep_MVE_RDC_N178_08-11-2026_corrige.pdf`) | 8 Nov | 10 Nov 07:53 | **10,990 / 5,354** | 70 (Ituri 40, NK 23, HU 5, Tshopo 2) | 31 (22+9) | 79.2% |
+| 179 (`SitRep_N179_09-11-2026_corrige.pdf`) | 9 Nov | 10 Nov 21:50 | **11,042 / 5,387** | 52 (Ituri 30, NK 17, HU 5) | 33 (19+14) | 79.7% |
+
+**Harmonised Ituri deaths not re-adopted**
+- Ituri deaths run 3,532 (3 Nov) → 3,628 (9 Nov). That is the unharmonised series (3,492 on 1 Nov), not the harmonised one (3,750 on 29 Oct).
+- **No SitRep from 173 to 179 mentions "harmonisation" or the figure 5,372.** The national death series is still about 314 below the harmonised one, which Africa CDC uses.
+- ECDC (Y2) carried the "+314" note on 5 and 6 Nov but dropped it from 9 Nov, keeping only "under continuous review and harmonisation".
+
+**Week 45 (2–8 Nov), by cumulative difference against 1 Nov (10,532 / 5,126)**
+- **458 new confirmed cases**, against 472 in week 44 (−3%) and 508 in week 43.
+- **228 new deaths**, against 239 (−5%) and 285.
+- Community deaths were 119 of 190 (63%) on 3–8 Nov. The split for 2 Nov is unknown. WHO gives 66.8% for 1–7 Nov (Y1).
+- By province (cases): **Ituri +223** (7,431→7,654), **Nord-Kivu +202** (2,518→2,720), Haut-Uélé +24, Tshopo +6, Nord-Ubangi +3 (6→9).
+  - The NK share fell back late in the week. It led on 3–5 Nov (32–36 a day, 58%) but Ituri led on 6–9 Nov.
+- 9 Nov (start of week 46): 52 cases and 33 deaths.
+- Daily positivity was 9.3–16.7%. **Positivity was below 10% on 7 Nov (9.7%) and 9 Nov (9.3%), the lowest seen recently**, with 423–614 samples a day.
+- 67 of 178 HZ have been affected; no new HZ was affected in the window.
+  - **Mahagi (Ituri) reported a case on 4 Nov after 91 days without one.**
+  - **Yakoma (Nord-Ubangi, CAR border) went from 3 to 4 on 6 Nov.**
+
+**Health zones of note: 1 Nov (X0) → 9 Nov (cases / deaths)**
+- **Beni 720 / 476 → 831 / 537 (+111 in 8 days).** On 9 Nov INSP noted that Beni had the highest daily positivity, 36.8%.
+- **Mutwanga 66 → 102 (+36).**
+- Oicha 93 → 108.
+- Kalunguta 99 → 112.
+- Mabalako 116 → 127.
+- **Katwa 678 → 686 (+8 only)** and Butembo 344 → 351. The decline in Katwa and Butembo is consistent with Y6.
+- **Mandima 491 → 582 (+91).**
+- **Mambasa 105 → 143 (+38).** INSP 179 says a DPS/WHO/UNICEF meeting was held on "la hausse des cas (Mambasa, Salama, Mputu, Binase)".
+- Bunia 2,012 → 2,050 (+38).
+- Bafwasende 18 / 3, unchanged, but "données non disponibles", so it is not truly zero.
+- Wapinda 5 and Yakoma 4.
+- **Reallocation artefact:** Biena showed 48 cases on 3 Nov (22 "new") and dropped back to 26 on 4 Nov, while Beni jumped +38 on 4 Nov. Cases were being moved between HZ inside Nord-Kivu, with no national effect.
+
+**Contacts**
+- 7 Nov: **69.8% nationally, with NK 62.3% and Tshopo 49.3%** (23,276 of 33,346), the lowest in weeks.
+- 9 Nov: 79.7% (27,012 of 33,900). Ituri 85.0%, HU 90.6%, NK 76.9% (14,520 of 18,890), Tshopo 56.1%.
+- 3 Nov: "aucun des 141 contacts de Kayna ni des 301 contacts de Lubero" were seen. Bas-Uélé ended follow-up with 6 contacts lost to follow-up.
+
+**Isolation headline**
+- "Patients en isolement/CTE" read 1,056 (3 Nov) → 966 (8 Nov) → **651 (9 Nov)**, a sudden drop that is not explained.
+- The provincial narrative on 9 Nov still gives Ituri 364 and NK 535 in beds, so the headline is probably an artefact.
+- The NK ETCs were at 90.8% occupancy on 6 Nov (394 of 434 beds), with 184 patients held outside the ETCs.
+
+**Security and response disruption flagged in the SitReps**
+- SitRep 176, NK: an "attaque des ADF dans le groupement Baswagha-Madiwe (territoire de Beni) a entraîné … la fuite de plusieurs malades, dont des contacts à haut risque".
+- SitRep 178: "ADF à Mabalako (44 corps recensés, tentative d'incendie du CTE de Beni)". **"grèves dans les quatre provinces en raison des salaires impayés"**.
+- Strikes:
+  - Kasenyi ETC staff strike over unpaid wages (8–9 Nov).
+  - Bas-Uélé nurses' strike continues: 4 PoC in Viadana are down.
+  - Tshopo agents' strike continues.
+  - Mangala (Ituri) is disrupted by strike.
+- Wages: "salaires de septembre impayés (Ituri, Haut-Uélé), 3 mois de retard au Nord-Kivu".
+- Bafwasende activities have been suspended since 24 Oct (still the case on 9 Nov). The rumours include "Ebola est un business" and "appel à incendier l'HGR".
+- Lolwa: the Mabitane health centre was burned (9 Nov).
+- In Ituri, only 15 of 29 rings could be opened (6 Nov).
+- Ituri community alerts on 9 Nov: 335 alerts, including 43 deaths (completeness 8 of 28 HZ).
+- Blood stock-out persists in Ituri.
+
+**Vaccination**
+- Ituri: 3,368 cumulative (9 Nov), against 2,448 on 1 Nov.
+- NK: the vaccine has run out (Y6).
+
+Relevance:
+- Numbers: the latest official count is **11,042 / 5,387 as of 9 Nov**, and week 45 had 458 cases and 228 deaths.
+- Reporting artefacts: the SitRep for 2 Nov is missing (74 cases implied), the Biena/Beni reallocation, the isolation headline drop, and the harmonisation still not applied.
+- Growth: flat to slightly down nationally. Beni, Mutwanga, Mandima and Mambasa are still growing.
+
+### Y1. WHO AFRO External SitReps 24 and 25, and WHO DON625
+
+**WHO AFRO Weekly External Situation Report 25, data as of 7 Nov 2026**
+- Listed on https://www.afro.who.int/countries/democratic-republic-of-congo/publications. PDF: https://iris.who.int/bitstreams/eb1ff8a3-b3b3-420f-b505-e372a5a38a21/download. Exact publication date not shown; between 8 and 10 Nov.
+- SitRep 24 (data to 1 Nov) is also now listed: https://iris.who.int/bitstreams/c09f292b-cd7e-42a5-bdd4-7a031c606fc9/download. I did not read it.
+- **Totals:** DRC 10,920 / 5,323. "+388 confirmed cases and 197 confirmed deaths" since SitRep 24.
+- 46 HZ have active transmission (a case in the last 21 days). 357 health-worker cases and 55 health-worker deaths.
+- Bed occupancy 49.7% (1,792 beds). 33,346 contacts.
+- **Overall assessment:** "continues at a high, sustained level of transmission, with no sign of decline … the national seven-day average has stayed between 65 and 67 cases per day".
+  - The 7-day average was 64.7 on 7 Nov, against 67.0 on 1 Nov, a late-October high of 76 and the mid-August peak of 94.
+  - Ituri's 7-day average was 29/day, against 31 on 1 Nov and 38 on 19 Oct.
+  - **Nord-Kivu's was 31/day**, against 30 and 26.
+- **21-day comparison** (18 Oct–7 Nov against 27 Sep–17 Oct):
+  - Cases: **1,472 against 1,388 (+5.5%)**. Ituri −8.8% (763→696). **NK +31.0% (513→671)**. HU stable at 77→78. Tshopo 30→23. N-Ubangi 2→4.
+  - **Deaths: 763 against 660 (+15.5%)**. NK +28.8%.
+  - HZ increases:
+    - Beni 177→309 (+74.6%).
+    - **Mutwanga 12→71**.
+    - Oicha 26→54.
+    - Mambasa 41→64.
+    - Aru 3→14.
+    - Kabondo (Tshopo) 4→15.
+    - Isiro 6→15.
+    - Kalunguta 25→34.
+    - Tchomia (10) and Mahagi (2) returned after a quiet period, and Yakoma (4) is new.
+  - HZ decreases: Katwa 84→45, Nia-Nia 46→14, Bunia 184→160, Rwampara 82→59, Komanda 22→5, Musienene 30→13, Butembo 55→38.
+  - Activity: 51 of 67 HZ had a case in the last 21 days, and 16 HZ had none.
+- **Weekly deaths:** 286 (19–25 Oct) → 239 (week 44) → 197 in the first 6 days of week 45.
+  - **Community deaths were 147 of 220 (66.8%) on 1–7 Nov.** "Two-thirds of confirmed deaths continue to occur outside treatment facilities."
+- **Alerts:** 25,369 on 1–7 Nov (+7.4% week on week). 3,336 were validated as suspected cases. **Only 51.0% of investigated suspected cases were isolated within 24 h** ("main weakness").
+- Insecurity in Beni and Bafwasende, and strikes in Bas-Uélé and Tshopo, constrain the response.
+- **Kenya:** the last 52 contacts finish on 11 Nov. Six of 7 survivors have been discharged. **Nigeria:** monitoring ends 13 Nov, with no secondary case.
+- Government 180-day plan: US$1.3bn.
+
+**WHO DON625, published 6 Nov 2026, data to 3 Nov:** https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON625
+- DRC 10,668 / 5,198.
+- **1,463 cases in the last 21 days**: Ituri 710, NK 640, HU 77, Tshopo 31, N-Ubangi 5.
+- "While some areas have seen a slight decline in cases, sustained, high-level transmission continues overall."
+- **335 of 512 deaths (about 65%) since 21 Oct occurred in the community.**
+- 14-day mean contact follow-up was 86%.
+- **Risk:** DRC very high, neighbouring countries high, region and globe low. "the rapid risk assessment is currently being revised". There is no mention of the 314 deaths.
+- DON626 and DON627 return 404.
+
+Relevance: WHO now calls the outbreak a high plateau with "no sign of decline", with NK driving the 21-day increase and deaths rising faster than cases.
+
+### Y2. ECDC event updates (5, 6, 9, 10 Nov) and UKHSA week 44
+
+**ECDC event updates**
+
+| ECDC update | URL | DRC confirmed / deaths | "As of" / data to | Other content |
+|---|---|---|---|---|
+| 5 Nov | https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-11-05 | 10,668 / 5,198 | 4 Nov / data to 3 Nov | Still carries the "+314 deaths … not reflected in the 1 and 2 November reports" note. UK HCW medevac on 4 Nov. Nigeria: 62 contacts, 5 completed. |
+| 6 Nov | https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-11-06 | 10,741 / 5,230 | 5 Nov / data to 4 Nov | +314 note repeated. |
+| 9 Nov | https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-11-09 | 10,920 / 5,323 | 8 Nov / data to 7 Nov | +179 / +93 since 6 Nov. **The +314 note is dropped** in favour of "under continuous review and harmonisation". Follow-up 69.8%. N-Ubangi 9 / 1. Kenya: 6 recovered, 1 in care. Nigeria: 7 of 62 contacts completed (5 Nov). |
+| 10 Nov | https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-11-10 | **10,990 / 5,354** | 9 Nov / data to 8 Nov | Ituri 7,654 / 3,613, NK 2,720 / 1,488, HU 491 / 214, Tshopo 98 / 32, BU 13 / 4, NU 9 / 1, SK 3 / 1, SU 2 / 1. 67 of 178 HZ. "it is likely that the outbreak in DRC is larger than currently reported" (repeated). |
+
+**UKHSA "Outbreaks under monitoring" week 44 (week ending 1 Nov), updated 5 Nov 2026:** https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026/outbreaks-under-monitoring-week-44-week-ending-1-november-2026
+- DRC 10,532 / 5,126 (1 Nov). "an increase of 472 confirmed cases and 239 deaths".
+- "The latest affected health zone is Yakoma, North Ubangi, which borders the Central African Republic."
+- Contact tracing 84.0%. Nothing on harmonisation.
+- Week 45 was not posted (404 on 11 Nov).
+
+### Y3. US CDC situation summary (updated 10 Nov); CFA scenario page not updated
+
+**Situation summary, updated 10 Nov, "as of November 8":** https://www.cdc.gov/ebola/situation-summary/index.html
+- **DRC 10,990 / 5,354.** Kenya 9 / 2. Nigeria 1 / 0. Uganda 20 / 2 (+1 / +1 probable). France 1 / 0.
+- **Total 11,021 / 5,358.**
+- **The UK medevac case is not counted separately**: it is part of the DRC total.
+
+**CFA scenario assessment:** https://www.cdc.gov/cfa-qualitative-assessments/php/data-research/eboladrc2026-scenarioassessment.html is **still the 2 Nov version** (Scenario C most likely, with several indicators consistent with B). No newer version was found.
+
+### Y4. Headline DRC confirmed totals from non-INSP sources, all consistent with INSP (unharmonised)
+
+| Data date | Cases / deaths | Source (publication date) |
+|---|---|---|
+| 1 Nov | 10,532 / 5,126 | UKHSA week 44 (5 Nov); UN News (5 Nov) |
+| 3 Nov | 10,668 / 5,198 | ECDC (5 Nov); WHO DON625 (6 Nov) |
+| 4 Nov | 10,741 / 5,230 | ECDC (6 Nov) |
+| 7 Nov | 10,920 / 5,323 | ECDC (9 Nov); WHO AFRO SitRep 25 |
+| 8 Nov | 10,990 / 5,354 | ECDC (10 Nov); CDC (10 Nov) |
+| 9 Nov | 11,042 / 5,387 | INSP 179 (10 Nov) only |
+
+**Africa CDC / harmonised figure**
+- Al Jazeera, 6 Nov, cites Africa CDC for "more than 5,300 deaths", which is consistent with the harmonised series (Y7).
+- **No source in the window shows INSP re-adopting the +314.**
+
+### Y5. DRC context: security collapse around Beni, 5–9 Nov
+
+**Cantine (Beni territory) ADF massacre, night of 5–6 Nov**
+- Toll: **at least 33 killed and 50+ houses burned.** Al Jazeera, 6 Nov: https://aljazeera.com/news/2026/11/6/armed-men-kill-at-least-33-in-village-in-ebola-hit-eastern-drc
+- "about 180 patients from the Kelekele Hospital Centre fled, including suspected cases and one confirmed case"; "High-risk contacts and other individuals under monitoring have all fled" (Dr Christian Kakule).
+- Radio Okapi, 7 Nov (https://www.radiookapi.net/2026/11/07/actualite/sante/la-fuite-de-malades-suspects-debola-apres-une-attaque-des-adf-inquiete-0): "Tous les patients sont partis, y compris ceux qui étaient en isolement". There is no report of them being traced.
+- INSP 178 counts 44 bodies (Mabalako).
+
+**Mabalako HZ: 3 health facilities burned on 5–6 Nov, with patients killed.** Response activities planned for 6 Nov were suspended.
+- WHO statement reported by Radio Okapi, 10 Nov: https://www.radiookapi.net/2026/11/10/actualite/sante/ebola-au-nord-kivu-loms-alerte-sur-les-consequences-des-attaques-contre
+- Tedros on X, 6 Nov: "La violence dans l'est de la RDC coûte des vies et compromet la réponse à Ebola". Source: actualite.cd, 8 Nov: https://actualite.cd/2026/11/08/ebola-en-rdc-le-meilleur-remede-cest-la-paix-le-dg-de-loms-alerte-sur-les-consequences
+
+**Attempted arson of the MSF Beni ETC (Biautu), 6 Nov at about 22:00**
+- Gunfire was heard, and petrol bottles were found. **36 patients were inside, and none was harmed.**
+- Police link it to the death of a confirmed patient, the wife of a presumed Wazalendo fighter, whose relatives tried to take the body.
+- actualite.cd, 9 Nov: https://actualite.cd/2026/11/09/beni-msf-condamne-une-tentative-dincendie-de-son-centre-ebola-ou-etaient-hospitalises-36
+
+**A grenade was found at the Beni HZ office** over the weekend of 7–8 Nov. actualite.cd, 9 Nov: https://actualite.cd/2026/11/09/ebola-en-rdc-une-grenade-decouverte-devant-le-bureau-de-la-zone-de-sante-de-beni
+
+**Africa CDC (Kaseya statement, 8 Nov)**
+- Condemns the attack. Patients, "including hundreds who were infected or suspected", fled.
+- Calls for a **"corridor de paix"**.
+- actualite.cd, 9 Nov: https://actualite.cd/2026/11/09/apres-lattaque-meurtriere-des-adf-cantine-aloya-beni-africa-cdc-reclame-un-corridor-de
+- The "hundreds" figure is probably rhetorical: INSP and Al Jazeera mention about 180 patients at Kelekele, mostly non-Ebola.
+
+**Health-worker deaths**
+- Nurse Justin Kataliko (Beni) died on 5 Nov. Dr Safari Samuel (Lwemba, Ituri) died on 29 Oct, with "une quinzaine" of others ill at his facility, untreated.
+- actualite.cd, 7 Nov: https://actualite.cd/2026/11/07/beni-un-autre-infirmier-emporte-par-ebola
+- WHO SitRep 25 gives 357 HCW cases and 55 deaths.
+
+Relevance:
+- Contacts and suspects dispersed from Cantine and Mabalako create a risk of new chains appearing in week 46–47.
+- NK reporting and follow-up dipped on 6–7 Nov (69.8%).
+
+### Y6. DRC context: government framing, provincial counts and capacity
+
+**Council of Ministers (Kamba), reported 10 Nov** (actualite.cd: https://actualite.cd/2026/11/10/ebola-en-rdc-le-nord-kivu-devient-le-principal-foyer-de-nouvelles-notifications-lituri)
+- "Le foyer s'est déplacé vers le Nord-Kivu qui compte le plus grand nombre de notifications de cas"; Ituri "ne conduit plus la dynamique".
+- **The government claims "un recul de la transmission dans plusieurs foyers".**
+- It says 25 HZ have had no case for ≥21 days (15 of them for ≥42 days). Sud-Ubangi is past 42 days.
+- "Mandima a passé son pic". This conflicts with INSP, which shows Mandima +91 since 1 Nov.
+- The figures appear to be from about 3 Nov.
+
+**NK provincial press conference, Beni, 10 Nov** (Radio Moto: https://www.radiomoto.net/2026/11/10/le-nord-kivu-face-a-une-rupture-de-stock-du-vaccin-contre-ebola/)
+- **NK has 2,826 confirmed cases and 1,738 deaths, with 587 active cases.**
+  - INSP has 2,737 / 1,505 on 9 Nov. **The provincial count is about 90 cases and about 230 deaths ahead of INSP**, a possible pending NK harmonisation similar to Ituri's.
+- **"À nos jours, nous sommes en rupture du vaccin"** (Dr Kinyamatwe). 2,599 frontline workers have been vaccinated in Beni, Kalunguta, Mabalako and Oicha. More than 14,000 contacts need to be reached.
+
+**Katwa declining** (Radio Moto, 10 Nov: https://www.radiomoto.net/2026/11/10/butembo-baisse-des-cas-debola-a-katwa-un-signal-encourageant-selon-le-docteur-papy-mafuta/)
+- Provincial count 725 cases / 440 deaths. INSP has 686 / 425.
+- "Auparavant, on enregistrait 15. Aujourd'hui … 3, 2" a day.
+
+**Other Nord-Kivu items**
+- Kayna's last patient recovered (actualite.cd, 5 Nov: https://actualite.cd/2026/11/05/lubero-kayna-le-dernier-malade-debola-declare-gueri-les-autorites-sanitaires-appellent).
+- Two Alimbongo (Lubero) health centres reopened on 5 Nov after a month's closure (Radio Okapi, 10 Nov: https://www.radiookapi.net/2026/11/10/actualite/sante/lubero-deux-structures-sanitaires-rouvrent-apres-leur-fermeture-liee).
+- 13 recovered patients left the Beni HGR ETC on 9 Nov. The "deux centres de traitement de Beni continuent d'enregistrer de nouveaux cas". Radio Okapi, 10 Nov: https://www.radiookapi.net/2026/11/10/actualite/sante/beni-13-patients-gueris-debola-quittent-le-centre-de-traitement
+- Kalunguta (Mataba health area): fear of Ebola keeps residents away from facilities, and community deaths are being recorded. Radio Moto, 9 Nov: https://www.radiomoto.net/2026/11/09/beni-la-peur-debola-eloigne-les-habitants-de-mataba-des-structures-de-sante/
+- Oicha ETC staff memorandum (4 Nov) on equipment shortages (snippet only) [UNVERIFIED].
+
+**Tshopo provincial assembly suspended for 21 days (6 Nov)**
+- An unofficial report says a deputy's family member tested positive [UNVERIFIED].
+- Tshopo has 95 cases. **Makiso (Kisangani) has 33 confirmed cases** and is the provincial epicentre.
+- actualite.cd, 6 Nov: https://actualite.cd/2026/11/06/ebola-lassemblee-provinciale-de-la-tshopo-suspend-ses-activites-pendant-21-jours
+
+**Bunia airport** closure to commercial flights extended to 8 Feb 2027. Radio Okapi, 10 Nov: https://www.radiookapi.net/2026/11/10/actualite/sante/la-fermeture-de-laeroport-de-bunia-prolongee-jusquau-8-fevrier-2027
+
+**Strikes**
+- The health intersyndicale's general strike in public facilities "depuis le 15 octobre" is hitting hospitals outside the outbreak zone: Lubumbashi (Radio Okapi, 7 Nov: https://www.radiookapi.net/2026/11/07/actualite/sante/la-greve-des-infirmiers-perturbe-le-fonctionnement-de-lhopital-general-de) and Kindu (9 Nov).
+- In the outbreak zone, INSP 178 says "grèves dans les quatre provinces" (Y0).
+- **No specific report of the Beni–Butembo–Lubero intersyndicale ETC strike starting** was found (NOT FOUND).
+
+**Vaccines:** WHO announced on 5 Nov that ChAdOx1-BDBV (Oxford / Serum Institute) and mRNA-1469 (Moderna) will join the TUMAINI trial "after national approvals". No start date was given. UN News, 5 Nov: https://news.un.org/en/story/2026/11/1168742
+
+**MSF:** the page was updated 9 Nov with a statement on Ervebo access (https://www.doctorswithoutborders.org/latest/ebola-disease-outbreak-2026-how-msf-responding).
+- NK "now accounts for 40 percent of all newly reported cases".
+- **The Munigi (Goma) 40-bed ETC has suspended admissions because there are few cases.**
+
+**New provinces or HZ (Kinshasa, Sud-Kivu new HZ, Tanganyika, Maniema):** NOT FOUND. No confirmed case outside the 8 provinces.
+
+### Y7. Africa CDC
+
+- A 5 Nov special briefing was scheduled. **No transcript or report of it was found.**
+- The 8 Nov statement on Cantine is covered in Y5.
+- Al Jazeera, 6 Nov, attributes to Africa CDC: "more than 10,000 cases … more than 5,300 deaths", and NK "almost half of new infections". So Africa CDC still uses the harmonised death series.
+- A snippet (date not verified, probably late October) cites an Africa CDC NK ETC occupancy of 139% / 128.4% and NK cases more than doubling to 381 over 3 weeks [UNVERIFIED].
+
+### Y8. Kenya: 9 cases, last on 19/20 Oct; 1 patient in care; final 52 contacts due out 11 Nov
+
+- **The 6th patient was discharged on 6 Nov, and 1 remains in care.** The Standard, 6 Nov: https://www.standardmedia.co.ke/health-science/article/2001561720/ebola-recoveries-rise-to-seven-as-52-contacts-remain-in-quarantine
+- Contacts: 66 have completed monitoring. **The final 52 complete on 11 Nov**, per WHO SitRep 25 and ECDC (9 and 10 Nov).
+- **The 42-day countdown starts only after the last patient is discharged.** No end date has been set yet.
+- No new case or suspect was reported in the window.
+- Whether the 52 were released on 11 Nov is NOT FOUND (too recent).
+
+### Y9. Nigeria: 1 case (evacuated); 62 contacts; follow-up ends 13 Nov
+
+- As of 5 Nov, 7 of 62 contacts had completed follow-up and none had symptoms (WHO SitRep 25; ECDC 9 Nov).
+- The suspected cases in the North-East tested negative (2 Nov, X8).
+- **No NCDC update after 2 Nov was found.**
+- WHO flags the 12-day gap from onset to notification as "the main concern for undetected exposures".
+
+### Y10. Other exported or evacuated cases
+
+**UK: a British doctor working for a humanitarian organisation, infected in DRC, was medevaced to the Royal Free HLIU on 5 Nov**
+- Sources:
+  - UKHSA blog, 5 Nov: https://ukhsa.blog.gov.uk/2026/11/05/uk-providing-specialist-care-to-aid-worker-with-ebola/
+  - AP via Click2Houston, 5 Nov: https://www.click2houston.com/health/2026/11/05/british-doctor-who-tested-positive-for-ebola-in-congo-is-evacuated-to-london-hospital/
+  - LSHTM: https://www.lshtm.ac.uk/newsevents/news/2026/rapid-reaction-british-healthcare-worker-ebola-flown-back-uk
+- ECDC dates it 4 Nov in one update and 5 Nov in the next.
+- **He was diagnosed in DRC and is counted there.** This is not a new exportation chain, and CDC does not list the UK.
+
+### Y11. Uganda and other neighbours
+
+**Uganda**
+- **No suspected or confirmed case in the window.** No new MoH statement was found.
+- The measures of 25 Oct stand: 21-day self-paid quarantine for returnees from DRC, transit restrictions and locator forms. ECDC (10 Nov) repeats that Uganda has new PoE measures.
+- The investigation into the Nigeria case's Kampala exposure: still no resolution found (NOT FOUND).
+
+**South Sudan**
+- **A suspected case at Malual-Kon PHCC (Aweil, Northern Bahr el Ghazal) tested negative in Juba.** "South Sudan has not recorded any confirmed case of Ebola" (NPHI, Dr Ader Macar Aciek). Eye Radio, 5 Nov: https://eyeradio.org/south-sudan-reports-no-confirmed-ebola-cases-after-aweil-alert-tests-negative/
+- UNICEF is scaling up preparedness in priority counties (press release, about 3 Nov): https://www.unicef.org/southsudan/press-releases/unicef-scales-preparedness-response-ebola-outbreaks-neighbouring-countries
+
+**Central African Republic**
+- **No case reported.** No November news was found.
+- Yakoma (DRC), opposite Béma (CAR), went from 3 to 4 cases (INSP 176).
+- UNICEF CAR has a story on Béma as a "ville sentinelle" (undated, probably September–October): https://www.unicef.org/car/en/stories/bema-key-frontier-town-ramps-ebola-prevention
+
+**Rwanda, Burundi, Tanzania, Republic of the Congo, Zambia, Angola, Ethiopia:** NOT FOUND. No suspected or confirmed cases were reported in the window. ECDC notes Rwanda has reinforced its land PoE.
+
+### Y12. Models and forecasts
+
+**epiforecasts BVDOutbreakSize, updated 5–6 Nov, data as of 1 Nov**
+- Pages:
+  - https://epiforecasts.io/BVDOutbreakSize/stable/estimates/summary
+  - https://epiforecasts.io/BVDOutbreakSize/stable/forecasts/national
+- This is the first update since 1 Oct, and it uses a new joint model.
+- **Cumulative infections: 15,569–32,374 (90% CrI)**, central range 20,118–24,013. That is "roughly 1.5–3.1× as many infections" as the 10,532 confirmed cases, so **confirmed cases capture about 33–68% of infections**.
+- **Latest Rt: 0.97–1.09 (30% CrI), 0.76–1.40 (90% CrI).** Latest growth rate −0.019 to +0.025 per day (90%).
+- Initial R0: 1.62–2.74. Outbreak start: 2–27 March 2026. CFR 0.40–0.63.
+- **Province R at the cut-off (90% CrI):** Ituri 0.63–1.28, NK 0.78–1.58, HU 0.65–1.68, Tshopo 0.71–1.56, **Nord-Ubangi 0.82–2.45**.
+- **HZ: P(R>1)** was Mutwanga 76%, Beni 67%, Oicha 64%, Mambasa 55%, Katwa 48%, Bunia 33% and **Mandima 12%**.
+  - The Mandima estimate was contradicted by Mandima's +91 cases in 8 days afterwards.
+- **One-week-ahead forecast for the week to 8 Nov:**
+  - Confirmed cases: **511 (369–703)**. **Observed: 458** (2–8 Nov), within the interval and below the median.
+  - Confirmed deaths: 252 (195–327). **Observed: 228**.
+  - New infections: 981 (502–1,973). Rt on 8 Nov: 1.04 (0.75–1.49).
+  - Beni 102 (50–183) forecast against **about 103** observed (1 Nov 720 → 8 Nov 823). Bunia 62 (27–123) against **31** observed. Mandima 43 (14–96) against **79** observed.
+
+**CDC CFA:** no update since 2 Nov (Y3).
+
+**Imperial, LSHTM, Vespignani or WHO quantitative projections:** NOT FOUND in the window.
+
+### Y13. What these updates mean for each forecast question
+
+**Counts**
+- The latest official figure is **11,042 cases and 5,387 deaths as of 9 Nov** (INSP 179). The latest widely cross-checked figure is **10,990 / 5,354 as of 8 Nov** (ECDC and CDC, 10 Nov).
+- **The +314 Ituri harmonisation has still not been adopted**, and the NK provincial deaths figure runs about 230 above INSP. **The death series therefore risks a one-off upward jump of about 300–550** if harmonisation is applied.
+
+**Trend: flat plateau, very slightly down**
+- **Week 45 had 458 cases** (against 472 and 508) **and 228 deaths** (against 239 and 285).
+- The WHO 7-day average was 65–67 a day. WHO says "no sign of decline", while the government claims a retreat in several hotspots.
+- NK and Ituri are roughly equal. Beni, Mutwanga, Mandima and Mambasa are rising, while Katwa, Butembo, Bunia, Rwampara and Nia-Nia are falling.
+- Positivity has dipped below 10% on 2 of the last 3 days. 9 Nov had 52 cases.
+- The epiforecasts Rt is about 1.0, with its week-ahead forecast slightly too high.
+
+**Signals of downside reporting artefacts in the coming weeks**
+- The Cantine and Mabalako attacks, and the patients and contacts who fled.
+- The vaccine stock-out in NK.
+- Unpaid-wage strikes "in all four provinces".
+- Contact follow-up at 69.8% on 7 Nov.
+- Bafwasende has been dark since 24 Oct.
+- SitRep 172 is missing.
+- The isolation headline dropped to 651.
+
+**Underreporting**
+- 63–67% of deaths are community deaths.
+- Only 51% of suspects are isolated within 24 h.
+- Epiforecasts estimates 33–68% of infections are ascertained.
+- ECDC repeats "larger than currently reported".
+- Provincial NK and Katwa totals exceed INSP.
+- Kayna and Lubero contacts were not seen.
+
+**Spillover**
+- Kenya is closing (final contacts out on 11 Nov, with 1 patient still in care), and Nigeria closes on 13 Nov.
+- The UK medevac is part of the DRC count.
+- South Sudan had a suspect who tested negative.
+- **No confirmed case in any neighbour.**
+- Yakoma (CAR border) has 4 cases.
+
+### Y14. Not accessible or not found
+
+- INSP SitRep 172 (2 Nov): never uploaded.
+- WHO AFRO SitRep 24 PDF: not read. The exact publication dates of SitReps 24 and 25.
+- WHO DON626 and later (404).
+- UKHSA week 45 (404).
+- ECDC CDTR PDFs.
+- A CDC CFA update after 2 Nov.
+- An Africa CDC 5 Nov briefing transcript or figures.
+- An AP or Reuters wire story on outbreak numbers dated 4–11 Nov (only AP on the UK medevac).
+- Confirmation that the Beni–Butembo–Lubero ETC strike started.
+- Trace-back of the patients and contacts who fled Cantine.
+- An NCDC update after 2 Nov.
+- Release of Kenya's final 52 contacts (due 11 Nov).
+- A Uganda MoH statement in the window. Resolution of the Kampala-exposure investigation.
+- Any suspected or confirmed case in CAR, Rwanda, Burundi, Tanzania, RoC, Zambia, Angola or Ethiopia.
+- New provinces (Kinshasa, Tanganyika, Maniema, new Sud-Kivu HZ).
+- New Imperial, LSHTM or Vespignani projections.
+- Blocked: Nation (nation.africa) returned 403.
