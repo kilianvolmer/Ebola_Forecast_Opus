@@ -138,6 +138,15 @@ def simulate_numbers(P, rng):
                 arr[:, day] += np.where(hit, size, 0)
             done |= hit
 
+    # observed post-anchor days (added 2026-11-11): reports already published by the
+    # information cutoff for dates after the anchor (e.g. INSP N-0179 for 9 Nov when the
+    # anchor is the Sunday 8 Nov) replace the simulated values on every path, so the
+    # +1 bridging interval conditions on what is already known.  Optional; earlier runs
+    # do not define OBS_POST_ANCHOR and are unchanged.
+    for metric, arr in (("cases", cases), ("deaths", deaths)):
+        for i, v in enumerate(getattr(P, "OBS_POST_ANCHOR", {}).get(metric, [])):
+            arr[:, i] = v
+
     # horizon windows
     out = {"cases": {}, "deaths": {}}
     for metric, arr in (("cases", cases), ("deaths", deaths)):
