@@ -396,6 +396,10 @@ def main(fdate):
         q = quantiles(rr)
         rr_med[m] = float(q[9])
         diag[("rr", m)] = (q, mu, sd)
+        if getattr(P, "TRANSFORM_FROM_ROUNDED", False):
+            # (added 2026-11-18) transform the 3-dp rounded reporting rate so the
+            # published factor equals 1 / published rate to within 0.005
+            q = np.round(q, 3)
         ur = 1 - q[::-1]
         uf = 1 / q[::-1]
         rows.append([F, A, P.COUNTRY, m, "reporting_rate"] + [f"{v:.3f}" for v in q])
