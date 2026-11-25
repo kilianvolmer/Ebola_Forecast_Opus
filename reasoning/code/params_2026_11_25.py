@@ -64,8 +64,16 @@ LEVEL_W_LAST = 0.8
 # Down: Ituri -12% (Mandima 65 -> 50, Mangala 31 -> 18); HU 35 -> 27; Tshopo 10 -> 1;
 # Nord-Ubangi 0; total change only +2.7% (inside the plateau band).
 # Calibration: R0_MEAN -0.02 gave +1 median 451 vs observed 454 (0.52 quantile).
-# Net: R0_MEAN -0.02 -> 0.00 (NK resurgence offsets Ituri easing; secondary
-# evidence AA-items reviewed in the reasoning file).
+# Secondary (AA-items): WHO DON630 (20 Nov) NK 7-day +40%, Ituri 21-day -13%;
+# epiforecasts dev (data to 20 Nov, 24 Nov) Rt 0.90-1.03 (30% CrI), forecast
+# 21-27 Nov 508 (366-703) cases / 233 deaths, but its own evaluation shows
+# over-prediction (bias +0.43; 491 forecast for 15-21 Nov vs ~440 observed) ->
+# bias-corrected ~450-470.  Djugu army-CRP fighting from 21 Nov (WHO staff
+# evacuated from Akwe 24 Nov, Mongbwalu team withdrawn; displaced into Bunia);
+# Isiro ETC full strike from 21 Nov; Mambasa 7/17 health centres closed (ADF);
+# FRN took Kanjanja (Lubero) 24 Nov.  These raise true transmission but lower
+# ascertainment, so their net effect on REPORTED counts is ambiguous.
+# Net: R0_MEAN -0.02 -> 0.00 (NK resurgence offsets Ituri easing).
 R0_MEAN = 0.00
 LEVEL_MEDIAN = ((LEVEL_W_LAST * (454 - BACKLOG_ADJ_ANCHOR) + (1 - LEVEL_W_LAST) * 442) / 7.0
                 * 2.718281828 ** (0.5 * R0_MEAN))  # = 451.6 / 7 = 64.5/day
@@ -86,10 +94,11 @@ DOW_DEATHS = {i: 1.0 for i in range(7)}
 NB_K_CASES = 18
 NB_K_DEATHS = 12
 # Backlog: the Butembo/Katwa/Musienene ETC strike is no longer mentioned in the
-# SitReps 17 - 23 Nov and no catch-up dump appeared; NU lab now running (all
+# SitReps 17 - 23 Nov and no catch-up dump appeared; new Isiro ETC strike (21 Nov)
+# and Djugu insecurity could produce a later catch-up; NU lab now running (all
 # negative); N-0192 lab totals inconsistent; partial alerts (NK 806 on 21 Nov,
-# HU ND 4/7 days); 89 NK samples 'non ventiles' on 23 Nov.  0.12 -> 0.10.
-P_BACKLOG = 0.10
+# HU ND 4/7 days); 89 NK samples 'non ventiles' on 23 Nov.  Keep 0.12.
+P_BACKLOG = 0.12
 BACKLOG_FRAC = 0.30
 BACKLOG_DEATH_SHARE = 0.40
 # Deaths: same-week ratios wk39-47: 0.501, 0.460, 0.503, 0.455, 0.561, 0.506,
@@ -136,20 +145,22 @@ SPILL = {
     # 0.035*1.027 = 0.036 -> 0.040: NK Beni +48%, Mutwanga doubled (Rwenzori,
     # Kasindi-Mpondwe corridor), Oicha +29 (Kamango/Nobili route); Bunia still
     # rising (Mahagi/Aru); Ariwara case 23 Nov (border market town, West Nile);
-    # NK vaccine for compassionate use exhausted 21 Nov.
-    "Uganda":                   dict(weekly_hazard=0.040, sd=0.7, elasticity=1.0, p_local_given_import=0.45, local_lag_weight=0.7),
+    # NK vaccine for compassionate use exhausted 21 Nov; Kanyabayonga (Rutshuru)
+    # case adds the Ishasha/Bunagana corridor; Djugu displacement into Bunia.
+    "Uganda":                   dict(weekly_hazard=0.042, sd=0.7, elasticity=1.0, p_local_given_import=0.45, local_lag_weight=0.7),
     # 0.011*(454/442)^0.6 = 0.0112 -> 0.010: HU 35 -> 27, Watsa only +3;
     # Ariwara (Aru, near the Ugandan/South Sudanese tri-point) +1 on 23 Nov.
     "South Sudan":              dict(weekly_hazard=0.010, sd=0.7, elasticity=0.6, p_local_given_import=0.45, local_lag_weight=0.7),
     # 0.017 -> 0.015: Nord-Ubangi 0 new cases for 8 days (NU lab running, all
     # negative); Wapinda CTE overcrowded but no new positives.
     "Central African Republic": dict(weekly_hazard=0.015, sd=0.7, elasticity=0.6, p_local_given_import=0.45, local_lag_weight=0.7),
-    # 0.010*1.027 -> 0.013: NK +34% and new HZ Kibirizi (south of Lubero, toward
-    # Rutshuru / the Goma axis) is the first southward step of the NK focus.
-    "Rwanda":                   dict(weekly_hazard=0.013, sd=0.7, elasticity=1.0, p_local_given_import=0.30, local_lag_weight=0.7),
+    # 0.010*1.027 -> 0.015: NK +34% and new HZ Kibirizi = first confirmed case at
+    # Kanyabayonga (Rutshuru territory, 22 Nov, actualite.cd 23 Nov) - the first
+    # southward step of the NK focus, on the N2 road to Goma (~150 km).
+    "Rwanda":                   dict(weekly_hazard=0.015, sd=0.7, elasticity=1.0, p_local_given_import=0.30, local_lag_weight=0.7),
     # Tshopo 1 case this week; Bafwasende response suspended again - unchanged.
     "Republic of the Congo":    dict(weekly_hazard=0.007, sd=0.8, elasticity=0.5, p_local_given_import=0.40, local_lag_weight=0.7),
-    # 0.008 -> 0.009: southward NK step (Kibirizi) toward Goma/Bukavu axis.
+    # 0.008 -> 0.009: southward NK step (Kanyabayonga) toward the Goma/Bukavu axis.
     "Burundi":                  dict(weekly_hazard=0.009, sd=0.7, elasticity=0.8, p_local_given_import=0.35, local_lag_weight=0.7),
     "Tanzania":                 dict(weekly_hazard=0.004, sd=0.8, elasticity=0.8, p_local_given_import=0.30, local_lag_weight=0.7),
     "Zambia":                   dict(weekly_hazard=0.002, sd=0.8, elasticity=0.5, p_local_given_import=0.30, local_lag_weight=0.7),
@@ -198,13 +209,14 @@ REPORTING_STRUCT_SD = {"cases": 0.30, "deaths": 0.35}
 # ------------------------------------------------------------ late reporting
 # Cohort: onsets / deaths 16 - 22 Nov (epi week 47) that will EVENTUALLY be
 # reported.  Within-week weighting +0.027/wk.
-# Cases: body mean 8.6 -> 8.4 d: the Butembo/Katwa/Musienene strike is no longer
-# reported and no dump followed; NU lab running.  Offset: contact follow-up ~81%,
-# Ituri suspects not investigated (~40/day 20-22 Nov), NK partial alerts.
+# Cases: body mean 8.6 d unchanged: the Butembo/Katwa/Musienene strike is no
+# longer reported by INSP (no end found in the press) and NU lab is running, but
+# the Isiro ETC went on full strike 21 Nov, Djugu fighting withdrew WHO teams
+# (24 Nov), Ituri suspects not investigated (~40/day 20-22 Nov), NK partial alerts.
 # Deaths: body mean 3.5 -> 3.5 d unchanged (EDS swab failures persist).
 COHORT_WEEKLY_GROWTH = 0.027
 LATE = {
-    "cases":  dict(mean_days=8.4, mean_logsd=0.20, cv=0.65, tail_beta=(2, 20), tail_mean_days=24.0),
+    "cases":  dict(mean_days=8.6, mean_logsd=0.20, cv=0.65, tail_beta=(2, 20), tail_mean_days=24.0),
     "deaths": dict(mean_days=3.5, mean_logsd=0.25, cv=0.90, tail_beta=(2, 22), tail_mean_days=18.0),
 }
 

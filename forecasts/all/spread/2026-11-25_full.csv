@@ -1,12 +1,12 @@
 forecast_date,anchor_date,days_from_anchor,source_countries,neighbour_country,event,horizon,horizon_date,probability
-2026-11-25,2026-11-22,7,DRC,Uganda,imported_case,+1,2026-11-29,0.040
-2026-11-25,2026-11-22,14,DRC,Uganda,imported_case,+2,2026-12-06,0.077
-2026-11-25,2026-11-22,21,DRC,Uganda,imported_case,+3,2026-12-13,0.111
-2026-11-25,2026-11-22,28,DRC,Uganda,imported_case,+4,2026-12-20,0.145
+2026-11-25,2026-11-22,7,DRC,Uganda,imported_case,+1,2026-11-29,0.042
+2026-11-25,2026-11-22,14,DRC,Uganda,imported_case,+2,2026-12-06,0.081
+2026-11-25,2026-11-22,21,DRC,Uganda,imported_case,+3,2026-12-13,0.117
+2026-11-25,2026-11-22,28,DRC,Uganda,imported_case,+4,2026-12-20,0.151
 2026-11-25,2026-11-22,7,DRC,Uganda,local_transmission,+1,2026-11-29,0.006
-2026-11-25,2026-11-22,14,DRC,Uganda,local_transmission,+2,2026-12-06,0.022
-2026-11-25,2026-11-22,21,DRC,Uganda,local_transmission,+3,2026-12-13,0.038
-2026-11-25,2026-11-22,28,DRC,Uganda,local_transmission,+4,2026-12-20,0.053
+2026-11-25,2026-11-22,14,DRC,Uganda,local_transmission,+2,2026-12-06,0.024
+2026-11-25,2026-11-22,21,DRC,Uganda,local_transmission,+3,2026-12-13,0.040
+2026-11-25,2026-11-22,28,DRC,Uganda,local_transmission,+4,2026-12-20,0.055
 2026-11-25,2026-11-22,7,DRC,South Sudan,imported_case,+1,2026-11-29,0.010
 2026-11-25,2026-11-22,14,DRC,South Sudan,imported_case,+2,2026-12-06,0.019
 2026-11-25,2026-11-22,21,DRC,South Sudan,imported_case,+3,2026-12-13,0.029
@@ -23,14 +23,14 @@ forecast_date,anchor_date,days_from_anchor,source_countries,neighbour_country,ev
 2026-11-25,2026-11-22,14,DRC,Central African Republic,local_transmission,+2,2026-12-06,0.008
 2026-11-25,2026-11-22,21,DRC,Central African Republic,local_transmission,+3,2026-12-13,0.015
 2026-11-25,2026-11-22,28,DRC,Central African Republic,local_transmission,+4,2026-12-20,0.021
-2026-11-25,2026-11-22,7,DRC,Rwanda,imported_case,+1,2026-11-29,0.013
-2026-11-25,2026-11-22,14,DRC,Rwanda,imported_case,+2,2026-12-06,0.026
-2026-11-25,2026-11-22,21,DRC,Rwanda,imported_case,+3,2026-12-13,0.040
-2026-11-25,2026-11-22,28,DRC,Rwanda,imported_case,+4,2026-12-20,0.054
+2026-11-25,2026-11-22,7,DRC,Rwanda,imported_case,+1,2026-11-29,0.016
+2026-11-25,2026-11-22,14,DRC,Rwanda,imported_case,+2,2026-12-06,0.030
+2026-11-25,2026-11-22,21,DRC,Rwanda,imported_case,+3,2026-12-13,0.046
+2026-11-25,2026-11-22,28,DRC,Rwanda,imported_case,+4,2026-12-20,0.061
 2026-11-25,2026-11-22,7,DRC,Rwanda,local_transmission,+1,2026-11-29,0.001
-2026-11-25,2026-11-22,14,DRC,Rwanda,local_transmission,+2,2026-12-06,0.005
-2026-11-25,2026-11-22,21,DRC,Rwanda,local_transmission,+3,2026-12-13,0.009
-2026-11-25,2026-11-22,28,DRC,Rwanda,local_transmission,+4,2026-12-20,0.013
+2026-11-25,2026-11-22,14,DRC,Rwanda,local_transmission,+2,2026-12-06,0.006
+2026-11-25,2026-11-22,21,DRC,Rwanda,local_transmission,+3,2026-12-13,0.011
+2026-11-25,2026-11-22,28,DRC,Rwanda,local_transmission,+4,2026-12-20,0.015
 2026-11-25,2026-11-22,7,DRC,Republic of the Congo,imported_case,+1,2026-11-29,0.007
 2026-11-25,2026-11-22,14,DRC,Republic of the Congo,imported_case,+2,2026-12-06,0.013
 2026-11-25,2026-11-22,21,DRC,Republic of the Congo,imported_case,+3,2026-12-13,0.020
@@ -71,11 +71,11 @@ forecast_date,anchor_date,days_from_anchor,source_countries,neighbour_country,ev
 2026-11-25,2026-11-22,14,DRC,Angola,local_transmission,+2,2026-12-06,0.001
 2026-11-25,2026-11-22,21,DRC,Angola,local_transmission,+3,2026-12-13,0.001
 2026-11-25,2026-11-22,28,DRC,Angola,local_transmission,+4,2026-12-20,0.002
-2026-11-25,2026-11-22,7,DRC,ANY_NEIGHBOUR,imported_case,+1,2026-11-29,0.097
-2026-11-25,2026-11-22,14,DRC,ANY_NEIGHBOUR,imported_case,+2,2026-12-06,0.179
-2026-11-25,2026-11-22,21,DRC,ANY_NEIGHBOUR,imported_case,+3,2026-12-13,0.253
-2026-11-25,2026-11-22,28,DRC,ANY_NEIGHBOUR,imported_case,+4,2026-12-20,0.318
+2026-11-25,2026-11-22,7,DRC,ANY_NEIGHBOUR,imported_case,+1,2026-11-29,0.101
+2026-11-25,2026-11-22,14,DRC,ANY_NEIGHBOUR,imported_case,+2,2026-12-06,0.186
+2026-11-25,2026-11-22,21,DRC,ANY_NEIGHBOUR,imported_case,+3,2026-12-13,0.262
+2026-11-25,2026-11-22,28,DRC,ANY_NEIGHBOUR,imported_case,+4,2026-12-20,0.327
 2026-11-25,2026-11-22,7,DRC,ANY_NEIGHBOUR,local_transmission,+1,2026-11-29,0.012
-2026-11-25,2026-11-22,14,DRC,ANY_NEIGHBOUR,local_transmission,+2,2026-12-06,0.051
-2026-11-25,2026-11-22,21,DRC,ANY_NEIGHBOUR,local_transmission,+3,2026-12-13,0.086
-2026-11-25,2026-11-22,28,DRC,ANY_NEIGHBOUR,local_transmission,+4,2026-12-20,0.120
+2026-11-25,2026-11-22,14,DRC,ANY_NEIGHBOUR,local_transmission,+2,2026-12-06,0.053
+2026-11-25,2026-11-22,21,DRC,ANY_NEIGHBOUR,local_transmission,+3,2026-12-13,0.088
+2026-11-25,2026-11-22,28,DRC,ANY_NEIGHBOUR,local_transmission,+4,2026-12-20,0.124
