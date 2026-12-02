@@ -1314,3 +1314,198 @@ Listing: `https://insp.cd/wp-json/wp/v2/media?search=SitRep&per_page=50&orderby=
   - A positive body was intercepted at PoC Mudzi Bala (Bunia) on 18 Nov, the 73rd PoC positive in Ituri.
   - Over 35 bats died in Aru (18 Nov) and were not sampled.
   - Tshopo's sample transport was disrupted when its vehicle was withdrawn (22–23 Nov).
+
+## Update collected 2026-12-02: N-0194..N-0199
+
+Listing: `https://insp.cd/wp-json/wp/v2/media?search=SitRep&per_page=50&orderby=date`, plus `search=N198/N199/N200/N201/N202`, `search=Repartition_hebdo`, an unfiltered `per_page=30&orderby=date` listing, `after=2026-11-30T19:00:00` (empty) and `wp/v2/posts`, read 2026-12-02 00:11 UTC with plain curl. PDFs parsed with `pdftotext -layout`. Tableau 2 HZ rows were parsed by script and compared day to day, with N-0192 (22 Nov) and N-0193 (23 Nov) as baselines. **All seven reports for 23–29 Nov (epi week 48) are published.** N-0200 (30 Nov) and N-0201 (1 Dec) are not in any listing; guessed `_corrige_VF` names under /2026/11/ and /2026/12/ return 404. Nothing was uploaded after 2026-11-30 18:56 UTC.
+
+| Report date | N° | URL | Uploaded (UTC) |
+|---|---|---|---|
+| 24 Nov | 194 | https://insp.cd/wp-content/uploads/2026/11/SitRep_N194_24-11-2026_corrige_VF.pdf | 2026-11-26 00:25 |
+| 25 Nov | 195 | https://insp.cd/wp-content/uploads/2026/11/SitRep_N195_25-11-2026_corrige_VF.pdf | 2026-11-27 06:04 |
+| 26 Nov | 196 | https://insp.cd/wp-content/uploads/2026/11/SitRep_N196_26-11-2026_corrige_VF.pdf | 2026-11-27 19:25 |
+| 27 Nov | 197 | https://insp.cd/wp-content/uploads/2026/11/SitRep_N197_27-11-2026_corrigee_VF.pdf | 2026-11-29 11:32 |
+| 28 Nov | 198 | https://insp.cd/wp-content/uploads/2026/11/SitRep_N198_28-11-2026_corrige_VF-2.pdf | 2026-11-30 18:45 |
+| 29 Nov | 199 | https://insp.cd/wp-content/uploads/2026/11/SitRep_N199_29-11-2026_corrige_VF.pdf | 2026-11-30 18:53 |
+
+- **Naming:** `SitRep_N19x_DD-11-2026_corrige_VF`. N-0197 is spelled `corrigee`. N-0198 exists only as `-2`; the unsuffixed and `-1` names return 404.
+- **Upload lag:** 0.8–1.8 days after the end of the report day, shorter than in week 47. The cover "date de publication" is always report date + 1. N-0198 and N-0199 went up 8 minutes apart on 30 Nov. WordPress posts exist for each (e.g. `https://insp.cd/sitrep-n199-mve-bdbv-29-11-2026/`).
+- **Weekly CNC profile "SE46"** (`https://insp.cd/wp-content/uploads/2026/11/Repartition_hebdomadaire_des_cas_deces_letalite_SE46_2026.pdf`, uploaded 2026-11-30 09:12; post "Semaine Épidémiologique 46. Réunion du 25 Novembre 2026"):
+  - **Ebola block for 15–21 Nov (Sun–Sat, SitReps 185–191):** 445 cases / 244 deaths (ratio 54.8%). NK 227/139, Ituri 194/89, HU 22/12, Tshopo 2/4. Contacts at 21 Nov: 80.4% (29,200/36,324).
+  - **Cumulative page is internally inconsistent:** the header shows 11,955 / 5,867 (the 23 Nov values) with 2,208 isolated and 3,265 recovered (21 Nov), while Table 1 "au 22/11" holds N-0191 (21 Nov: 11,821 / 5,810, 68 HZ). It notes that the 493 non-allocated deaths are excluded from the province table.
+  - **New "Rt" page (EpiDynamics, to 21 Nov):** Katwa is the only "En hausse" HZ (Rt 1.06 median / 1.32 last week, 3/3 weeks >1, doubling ×2 in 19 days). Beni 0.92/0.79, Mandima 0.92/0.62, Nizi 1.24/0.98, Rwampara 0.74, Mangala 1.84/1.18 (r = 0), Bunia 1.07/0.71, Mambasa 1.02/0.82, all "stable / baisse".
+  - **New HZ status page:** new AS Doko (Watsa, 16 Nov), 0 new HZ. 22 HZ silent ≥21 days, 10 of them with active neighbours (Aungba, Gombari, Boga, Viadana, Gety, Damas, Manguredjipa, Logo, Tchomia, Lolwa). It lists Ariwara as silent (97 d) as of 21 Nov, but Ariwara then had cases on 23–24 Nov.
+  - **SE47 profile:** not posted.
+
+## Consistency (23–29 Nov)
+- **Reconciliation:**
+  - Δcumulative equals the stated 24 h count every day, for cases and deaths, nationally, by province and by HZ (script check, no exceptions).
+  - Province rows sum to the national totals on every day.
+  - Deaths always equal community + CTE.
+  - Recoveries reconcile: 3,307 → 3,332 → 3,349 → 3,363 → 3,387 → 3,406 → 3,421.
+  - **No missing SitRep and no back-calculation.**
+- **No harmonisation or reclassification:**
+  - **Ituri:** "A ventiler" stays at 0 / 493 every day to 29 Nov, now with "NA" lethality (the "#DIV/0!" of 21–22 Nov is gone). Ituri deaths move only by stated counts, 3,815 (22 Nov) → 3,904 (29 Nov). There is no +314 step.
+  - **Nord-Kivu:** deaths move only by stated counts, 1,740 → 1,891. No reconciliation of the gap.
+  - **Tshopo:** deaths stay at 35, with no new "\*\*" flag.
+- **No new HZ:** 69/178 HZ and 249 aires are unchanged all week. Kibirizi stays at 1 / 1.
+- **Nord-Ubangi:** the table stays at 10 / 1.
+  - On 28 Nov the NU lab reports **1 sample positive on the Radi-one tester**, but it is not in the table and is not mentioned again on 29 Nov (4 samples, all negative).
+  - The 27 Nov PEC text gives "cumul 11 confirmés", against 8 in earlier texts and 10 in the table.
+- **Bas-Uélé:** the 29 Nov PoE paragraph lists "1 cas confirmé" in the period, but the BU table stays at 13 / 4.
+- **Copy and draft artefacts:**
+  - **N-0194 (24 Nov):**
+    - The NK vaccination cumulative of 5,342 is copied from 23 Nov.
+    - The security paragraph lists Sud-Kivu and HU PoC gaps under "Nord-Kivu". It is repeated on 25 Nov.
+  - **N-0195 (25 Nov):**
+    - **The Ituri contact list jumps to 27,955** (16,529 on 24 Nov and 16,746 on 26 Nov).
+    - The NK PEC exits line is garbled ("839 sorties … 830 guéris cumulés").
+  - **N-0196 (26 Nov):**
+    - The NK lab counts (336 received / 333 analysed / 217 new) are identical to 27 Nov.
+    - The HU lab line reads "2 échantillons (24 sangs + 2 swabs)".
+    - **The HU PEC reports 3 CTE deaths (Isiro, Bole Bole, Watsa), while the HU table has 1 community death and 0 CTE deaths.**
+    - The Figure 1 caption is stale ("25/11"), and the Ituri continuity paragraph is copied from 25 Nov.
+  - **N-0197 (27 Nov):**
+    - The Tableau 3 caption is dated 26 Nov.
+    - The HU PEC gives "132 patients (129 suspects, 3 confirmed)", against 75 / 33 the day before, which is implausible. HU EDS "58/71" is also implausible.
+    - **The Sud-Ubangi PEC and PCI paragraphs contain HU text** (Watsa, Pawa, Boma Mangbetu).
+    - The HU PCI paragraph and the HU vaccination figure (5,474) are copied from 26 Nov.
+    - The Ituri free-care launch is described as "ce samedi 28/11", inside a 27 Nov report.
+  - **N-0198 (28 Nov):**
+    - **NK alerts are 0 (not transmitted), so the total is partial at 2,380.**
+    - **The Ituri contact list jumps again to 25,268** (17,027 the day before, 16,447 the day after).
+    - The Ituri PEC paragraph is truncated (it starts mid-sentence).
+    - The HU vaccination figure of 5,474 is copied (third day), with garbled pre-registration figures.
+    - The Ituri and Tshopo continuity paragraphs are copied from 27 Nov.
+  - **N-0199 (29 Nov):**
+    - **The Ituri death-alert cells are blank**, so death alerts total 56 nationally, against 108–207 on other days.
+    - The HU EDS and PCI lines are copied from 28 Nov.
+    - The HU PEC says 53 in beds but "74 patients" fed.
+    - The HU vaccination figure of 5,474 is copied (fourth day).
+    - **The Tshopo vaccination figure (15,617 / 280 left) reverts to the 25 Nov value.**
+    - Tshopo PEC shows 0 confirmed in beds on a day with 1 new Tshopo case (9 confirmed on 28 Nov).
+- **Lab sums vs stated:**
+  - 23 Nov: 507 vs 505.
+  - 24 Nov: 514 = 514.
+  - 25 Nov: 369 = 369.
+  - 26 Nov: 708 vs 750.
+  - 27 Nov: 566 = 566.
+  - 28 Nov: 546 = 546.
+  - 29 Nov: 419 = 419.
+  - From 24 Nov the stated sample total appears to be built from the lab lines.
+  - Stated positivity is 10.9–13.5%.
+  - **Lab capacity:** Ituri labs at Nizi (24 Nov), and at Nizi and Lita (25 Nov), were suspended for insecurity. Ituri tested only 107/232 on 25 Nov, 166/231 on 27 Nov and 149/193 on 29 Nov. HU has 3 of 13 labs working (23%).
+
+## Daily series
+| Date | N° | Cum cases | Cum deaths | New cases | New deaths (comm/CTE) | Samples | Positivity | Contacts seen/listed (%) | Isolated | Cum recovered |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **22 Nov** | 192 | **11,886** | **5,832** | 65 | 22 (18/4) | 310 | 17.1% | 24,696/32,645 (75.7) | 2,124 | 3,282 |
+| 23 Nov | 193 | 11,955 | 5,867 | 69 | 35 (22/13) | 505 | 13.6% | 24,760/31,924 (77.6) | 1,161 | 3,307 |
+| 24 Nov | 194 | 12,021 | 5,904 | 66 | 37 (18/19) | 514 | 12.4% | 29,867/35,105 (85.1) | 1,092 | 3,332 |
+| 25 Nov | 195 | 12,089 | 5,943 | 68 | 39 (25/14) | 369 | 13.5% | 38,131/46,424 (82.1)* | 1,248 | 3,349 |
+| 26 Nov | 196 | 12,176 | 5,978 | **87** | 35 (25/10) | 750 | 10.9% | 28,109/35,472 (79.2) | 1,183 | 3,363 |
+| 27 Nov | 197 | 12,254 | 6,025 | 78 | **47** (32/15) | 566 | 12.1% | 29,250/37,674 (77.6) | 1,160 | 3,387 |
+| 28 Nov | 198 | 12,318 | 6,056 | 64 | 31 (21/10) | 546 | 11.7% | 34,199/45,944 (74.4)* | 1,222 | 3,406 |
+| **29 Nov** | 199 | **12,366** | **6,082** | 48 | 26 (14/12) | 419 | 11.4% | 30,216/38,832 (77.8) | 1,194 | 3,421 |
+
+\*The Ituri contact list is inflated (27,955 and 25,268, against about 16,500–17,000 on other days).
+
+- Alerts received were 4,739 / 3,629 / 4,844 / 5,004 / 4,879 / 2,380 (partial, NK 0) / 3,492 (Ituri death alerts blank).
+- Validated suspects were 562 / 446 / 489 / 518 / 529 / 263 / 342 (23–29 Nov).
+- The cumulative case count crossed 12,000 on 24 Nov, and cumulative deaths crossed 6,000 on 27 Nov.
+
+## Weekly aggregates: epi week 48 (Mon 23 Nov–Sun 29 Nov) vs week 47 (16–22 Nov)
+| | Wk 47 | Wk 48 | Change |
+|---|---|---|---|
+| New confirmed cases (net Δcum) | 454 | **480** (11,886 → 12,366) | +5.7% |
+| New confirmed deaths (net) | 239 | **250** (5,832 → 6,082) = stated | +4.6% |
+| Community / CTE deaths (stated) | 158 / 83 | 157 / 93 | |
+| Community deaths / new cases | 34.8% | 32.7% | ↓ |
+| Samples / positivity (stated) | 4,239 / 10.7% | 3,669 / 13.1% | samples ↓13% |
+| Alerts received | 28,665 | 28,967 (NK missing on 28 Nov, Ituri death alerts blank on 29 Nov) | |
+| Validated suspects | 3,384 | 3,149 | ↓ |
+| Contacts followed (mean daily %) | ~80.9% | ~79.1% (74.4–85.1%); NK 67.8–77.0% every day | ↓ 2 pts |
+| Recoveries added | +173 | +139 | |
+| Isolation census, end of week | 2,124 | 1,194 | series halved from 23 Nov |
+
+- **Within the week:** 69, 66, 68, **87**, 78, 64, 48, a mean of 68.6/day (week 47 was 64.9/day). Deaths were 35, 37, 39, 35, **47**, 31, 26.
+- **The week was shaped by** a mid-week NK surge (26–27 Nov: Beni 28 + 21, Mutwanga 13) and a drop on Sunday (48, the lowest since 20 Nov).
+- **The Sunday 29 Nov anchor is 12,366 cases / 6,082 deaths** (CFR 49.2%), still on the old series (no Ituri +314 and no NK reconciliation).
+- **Sixth broadly flat week, with a slight rise:** 472 → 458 → 442 → 454 → 480.
+- **Post-anchor:** no SitRep for 30 Nov or 1 Dec was online at 2026-12-02 00:11 UTC.
+
+## Provinces: week 48 vs week 47, cases / deaths (net cumulative change)
+- **Nord-Kivu:** **255 / 151** vs 227 / 139, **cases +12% and deaths +9%**. NK led for the second week, with 53% of cases.
+  - Daily counts were 34, 31, 36, **54**, 43, 26, 31.
+  - The NK death/case ratio is 59%, and NK lethality is 56.1%.
+- **Ituri:** **185 / 89** vs 199 / 90, −7%. Daily counts were 34, 26, 20, 27, 32, 30, 16.
+- **Haut-Uélé:** 30 / 10 vs 27 / 10. Daily counts were 1, 7, 9, 3, 3, 7, **0**.
+- **Tshopo:** **10 / 0** vs 1 / 0, with transmission resuming after a 6-day gap. Makiso-Kisangani had 2, 3, 3 on 24–26 Nov, and Kabondo 1 each on 28–29 Nov.
+- **Nord-Ubangi, Bas-Uélé (13), Sud-Kivu (3) and Sud-Ubangi (2):** 0. SU is at 55+ days without a case. Note the NU Radi-one positive on 28 Nov, which did not enter the table.
+- **Check:** 255 + 185 + 30 + 10 = 480 cases, and 151 + 89 + 10 + 0 = 250 deaths.
+
+## Health zones, 22 Nov → 29 Nov (cum differences; cases / deaths; week 47 cases in brackets)
+- **Nord-Kivu:**
+  - **Beni +113 / +73** [+105] (daily 10, 10, 17, 28, 21, 12, 15). Now 1,112 / 714.
+  - **Mabalako +27 / +9** [+7], ×4
+  - **Oicha +26 / +5** [+29]
+  - **Mutwanga +22 / +16** [+28], including 13 on 26 Nov and 5 CTE deaths on 28 Nov
+  - **Katwa +16 / +19** [+16]. The SE46 profile flags Katwa as the only HZ with Rt "en hausse".
+  - Musienene +14 / +10 [+7], Kalunguta +10 / +7 [+7], Kyondo +8 / +2 [+5], Butembo +7 / +8 [+7]
+  - Lubero +4 / +1 [+2], Masereka +4 / 0 [+9], Vuhovi +3 / +1 [+2], Biena +1 [+2]
+  - Kibirizi 0 [+1]
+- **Ituri:**
+  - **Bunia +53 / +28** [+59]
+  - **Mandima +43 / +15** [+50]
+  - **Rwampara +24 / +14** [+17]
+  - **Lita +17 / +4** [+8], doubled (6 on both 26 and 27 Nov)
+  - Nizi +11 / +11 [+18]
+  - Mambasa +10 / +6 [+17]
+  - **Mongbwalu +9 / +8** [+1], up (4 on 23 Nov and 4 on 28 Nov)
+  - Fataki +7 / 0 [+2]
+  - Ariwara +3 [0]
+  - Mangala +3 / +2 [+18], down sharply
+  - Aru +1 / +1, Bambu +1, Kambala +1, Nyankunde +1, Rimba +1
+- **Haut-Uélé:** Pawa +10 / +3 [+12], **Watsa +8 / +1** [+3] (now 20 / 3), Wamba +7 / +5 [+10], Boma Mangbetu +4 / +1 [0], Rungu +1 [0], Isiro 0 [+2].
+- **Tshopo:** **Makiso-Kisangani +8** [0] (now 49 / 17), Kabondo +2 [+1].
+- **Compared with week 47:**
+  - The Beni–Mutwanga–Oicha cluster is flat at 161 vs 162.
+  - **NK spread to Mabalako, Musienene and Kalunguta: 51 vs 21.**
+  - The Mandima–Mangala–Mambasa axis keeps easing: 56 vs 85.
+  - Bunia is still around 53/week.
+  - Lita and Mongbwalu are rising.
+  - Watsa and Kisangani have re-activated.
+
+## Response notes
+- **Strikes:**
+  - **No strike at the Butembo, Katwa or Musienene ETCs is mentioned in any INSP SitRep from 24 to 29 Nov.**
+  - **Strikes that are reported:**
+    - Tchomia (Ituri PCI, 24 Nov).
+    - **A motorcyclists' strike in Bas-Uélé destroyed the PoC PK12 Isiro (ZS Viadana) handwashing devices on 25 Nov, and the PoC itself on 26 Nov.**
+    - Sud-Ubangi providers' strike (24 Nov CREC).
+    - 29 Nov: delayed payment of field-worker bonuses in several provinces.
+- **Insecurity:**
+  - **Ituri:** labs at Nizi and Lita were suspended (24–25 Nov), and PoCs Avakubi (Nia-Nia) and Iga Barrière (Nizi) are non-functional all week. Nizi and Mangala appear among the insecurity contexts.
+  - **NK:** PoC Butuhe is still closed since a 26 Sep incident that killed a provider. EDS faced constraints at Oicha and Vuhovi (26 Nov), and body-bag refusals and failures at Musienene, Mutwanga and Kalunguta (27 Nov).
+  - **HU:** community resistance at Watsa (25 Nov) and Isiro EDS failures. On 29 Nov there were swab refusals and a response vehicle was stoned.
+  - **Tshopo:** the Bafwasende suspension is not mentioned this week.
+- **Harmonisation:** Ituri "A ventiler" stays at 493 and the +314 Ituri harmonisation has still not been adopted to 29 Nov. The NK death gap is still unaddressed.
+- **Capacity:**
+  - **NK:** 601–699 in beds, with confirmed patients rising from 148 to 185. Occupancy was 72.4% on 519 beds (24 Nov), then 67.6% on **a new 562-bed denominator** (27 Nov). Critical patients numbered 10–30, and 225–261 patients were outside a CTE.
+  - **Ituri:** 335–395 in beds (129–138 confirmed), 31–36% occupancy, 22–30 critical. The Ituri cumulative of recovered patients is 2,381 → 2,421.
+  - **HU:** 53–77 in beds (the 27 Nov figure of 132 is implausible), with 53 PPL infected cumulatively.
+  - **Tshopo:** 6 → 15 in beds (5–9 confirmed). There were 22 admissions on 28 Nov, but 0 confirmed in beds on 29 Nov.
+  - **NU:** Wapinda is at 107.7%. **BU:** 44–51 suspects isolated without nutrition support.
+- **Vaccination:**
+  - **NK:**
+    - Resupplied to 7,500 doses received (25 Nov). The cumulative went 6,019 → 6,459 → 6,653 → 6,794 → **6,800 on 29 Nov (only 6 that day), with 699 doses left**.
+    - 819 contacts vaccinated, about 98% of them in Beni.
+    - 1 serious AEFI in a BRAVO participant, who recovered.
+  - **Ituri:** Ervebo for PPL in Bunia and Mongbwalu, plus the trials Tumaini, Partners, EBO-PEP, Oracle and EBOPALU. No numbers are given.
+  - **HU:** 4,740 → 5,097 → 5,474 out of 6,100 doses (the 5,474 is frozen from 26 to 29 Nov).
+  - **Tshopo:** 15,228 → 15,617 → 15,751 → 15,964 (106.7%), then 15,617 on 29 Nov (a reverted figure). There was 1 serious AEFI at Makiso.
+- **Other:**
+  - **PoC positives in Ituri:** the 74th (Irumu Centre, Nyankunde) and the 75th (Mudzi Bala, Bunia), both intercepted on 24 Nov.
+  - **PoC alerts elsewhere:** a symptomatic Tanzanian traveller from Durba was intercepted at the HU PoC Makoro (24 Nov). The body of a 4-year-old from Ariwara was swabbed at an HU PoC (28 Nov).
+  - On 28 Nov Ituri launched free care in 14 HZ (UG PDSS).
+  - From 29 Nov the PoE section switches to period and cumulative indicators per province.
