@@ -1,0 +1,49 @@
+=== NUMBERS (median [lo90, lo50, hi50, hi90])
+cases  new        +1: 449 [343, 403, 502, 591]
+cases  new        +2: 446 [278, 368, 542, 718]
+cases  new        +3: 442 [216, 332, 594, 908]
+cases  new        +4: 438 [170, 299, 652, 1153]
+cases  cumulative +1: 13727 [13621, 13681, 13780, 13869]
+cases  cumulative +2: 14177 [13926, 14063, 14311, 14543]
+cases  cumulative +3: 14623 [14162, 14409, 14897, 15421]
+cases  cumulative +4: 15066 [14352, 14720, 15542, 16538]
+deaths new        +1: 255 [188, 225, 293, 549]
+deaths new        +2: 254 [163, 211, 310, 510]
+deaths new        +3: 253 [129, 192, 341, 544]
+deaths new        +4: 252 [102, 174, 372, 636]
+deaths cumulative +1: 6890 [6823, 6860, 6928, 7184]
+deaths cumulative +2: 7158 [7012, 7089, 7257, 7516]
+deaths cumulative +3: 7441 [7168, 7308, 7614, 7906]
+deaths cumulative +4: 7718 [7294, 7513, 7974, 8436]
+=== TURNING POINTS
+cases 1 {'continued_trend': 0.46, 'any_substantial_change': 0.54, 'plateau': 0.0, 'peak_decline': 0.22, 'reacceleration': 0.32}
+cases 2 {'continued_trend': 0.27, 'any_substantial_change': 0.73, 'plateau': 0.0, 'peak_decline': 0.34, 'reacceleration': 0.39}
+cases 3 {'continued_trend': 0.18, 'any_substantial_change': 0.82, 'plateau': 0.0, 'peak_decline': 0.4, 'reacceleration': 0.42}
+cases 4 {'continued_trend': 0.14, 'any_substantial_change': 0.86, 'plateau': 0.0, 'peak_decline': 0.43, 'reacceleration': 0.43}
+deaths 1 {'continued_trend': 0.39, 'any_substantial_change': 0.61, 'plateau': 0.0, 'peak_decline': 0.27, 'reacceleration': 0.34}
+deaths 2 {'continued_trend': 0.28, 'any_substantial_change': 0.72, 'plateau': 0.0, 'peak_decline': 0.34, 'reacceleration': 0.38}
+deaths 3 {'continued_trend': 0.19, 'any_substantial_change': 0.81, 'plateau': 0.0, 'peak_decline': 0.4, 'reacceleration': 0.41}
+deaths 4 {'continued_trend': 0.14, 'any_substantial_change': 0.86, 'plateau': 0.0, 'peak_decline': 0.43, 'reacceleration': 0.43}
+=== SPILLOVER (+1..+4)
+Uganda                     imp [0.04  0.076 0.111 0.145] loc [0.005 0.023 0.039 0.054]
+South Sudan                imp [0.009 0.019 0.029 0.037] loc [0.001 0.006 0.01  0.014]
+Central African Republic   imp [0.012 0.025 0.038 0.051] loc [0.002 0.007 0.013 0.018]
+Rwanda                     imp [0.012 0.025 0.036 0.05 ] loc [0.001 0.005 0.009 0.012]
+Republic of the Congo      imp [0.007 0.015 0.022 0.029] loc [0.001 0.004 0.007 0.01 ]
+Burundi                    imp [0.007 0.014 0.023 0.03 ] loc [0.001 0.004 0.006 0.009]
+Tanzania                   imp [0.004 0.008 0.012 0.017] loc [0.    0.001 0.003 0.004]
+Zambia                     imp [0.002 0.004 0.006 0.008] loc [0.    0.001 0.001 0.002]
+Angola                     imp [0.002 0.004 0.006 0.008] loc [0.    0.001 0.001 0.002]
+ANY_NEIGHBOUR              imp [0.091 0.173 0.242 0.306] loc [0.011 0.051 0.085 0.117]
+=== UNDERREPORTING
+cases logit mu -0.524 sd 0.392 median 0.372 lo90 0.238 hi90 0.531
+deaths logit mu 0.622 sd 0.462 median 0.651 lo90 0.465 hi90 0.799
+=== LATE REPORTING (medians) and implied share of true cohort reported by +k
+cases u0 0.838 late [0.452, 0.24, 0.083, 0.029] still [0.385, 0.145, 0.061, 0.031] implied rr*(1-still) [0.228, 0.318, 0.349, 0.36]
+   max scenario identity error 4.0245584642661925e-16
+deaths u0 0.495 late [0.391, 0.064, 0.018, 0.008] still [0.104, 0.037, 0.019, 0.011] implied rr*(1-still) [0.583, 0.626, 0.639, 0.644]
+   max scenario identity error 3.157196726277789e-16
++1: median deaths/cases new 0.568; median cumulative CFR 0.5019
++2: median deaths/cases new 0.570; median cumulative CFR 0.5044
++3: median deaths/cases new 0.572; median cumulative CFR 0.5070
++4: median deaths/cases new 0.575; median cumulative CFR 0.5095
