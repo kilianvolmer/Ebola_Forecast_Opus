@@ -1669,3 +1669,91 @@ Listing: `https://insp.cd/wp-json/wp/v2/media?search=SitRep&per_page=50&orderby=
   - **Ituri:** Ervebo with MSF (Bunia 4,892, Mongbwalu 683 on 3 Dec); new series cum 6,017 (10 Dec) → 6,118 → 6,174 (Bunia 3,151, Rwampara 2,072, Mongbwalu 949).
   - **Tshopo:** 16,361 (1 Dec) → 15,617 (4 Dec, reverted) → 16,663 (9 Dec) → 16,809 (13 Dec, 112.4% of target).
 - **Other:** Ituri free care launched (30 Nov) and lab extension planned to Fataki, Bambu-mine, Mangala (1 Dec). BU: a positive patient escaped from Viadana (8 Dec), status unclear. **MSF announced the end of its activities in Yakoma and Wapinda (NU), with support until 31 Dec 2026** (13 Dec).
+
+## Update collected 2026-12-23: N-0214..N-0221
+Listing: `https://insp.cd/wp-json/wp/v2/media?search=SitRep&per_page=50&orderby=date` (also `search=MVE`, `Profil`, `SE4`, `SE5`, `profil`, `epidemiologique`, `SE49`, `SE50`, `semaine`, `hebdo`, `Repartition`, `letalite`, `Rt`, and an unfiltered `after=2026-12-14` listing), read 2026-12-23 00:05–00:10 UTC. PDFs parsed with `pdftotext -layout`; Tableau 1/2 parsed by script and differenced HZ by HZ from N-0213.
+
+| Report date | N° | URL | Uploaded (UTC) |
+|---|---|---|---|
+| 14 Dec | 214 | https://insp.cd/wp-content/uploads/2026/12/SitRep_N214_14-12-2026_VF.pdf | 2026-12-16 06:09 |
+| 15 Dec | 215 | https://insp.cd/wp-content/uploads/2026/12/SitRep_N215_15-12-2026_VF.pdf | 2026-12-17 08:06 |
+| 16 Dec | 216 | https://insp.cd/wp-content/uploads/2026/12/SitRep_N216_16-12-2026_VF.pdf | 2026-12-18 15:31 |
+| 17 Dec | 217 | https://insp.cd/wp-content/uploads/2026/12/SitRep_N217_17-12-2026.pdf (also `-1`, byte-identical, 30 s later) | 2026-12-18 15:35 |
+| 18 Dec | 218 | https://insp.cd/wp-content/uploads/2026/12/SitRep_N218_18-12-2026_VF.pdf | 2026-12-20 04:59 |
+| 19 Dec | 219 | https://insp.cd/wp-content/uploads/2026/12/SitRep_N219_19-12-2026_VF.pdf | 2026-12-21 13:07 |
+| 20 Dec | 220 | https://insp.cd/wp-content/uploads/2026/12/SitRep_N220_20-12-2026_VF.pdf | 2026-12-22 19:58 |
+| 21 Dec | 221 | https://insp.cd/wp-content/uploads/2026/12/SitRep_N221_21-12-2026_VF.pdf | 2026-12-22 20:06 |
+
+- **Complete run, no missing SitRep** 14–21 Dec. **N-0222 (22 Dec) not online** at 2026-12-23 00:10 UTC (`SitRep_N222_22-12-2026_VF.pdf`, `_corrige_VF.pdf`, unsuffixed: all 404). Upload lag 1.0–1.9 days after the end of the report day; N-0216+N-0217 and N-0220+N-0221 were uploaded in pairs.
+- **Weekly profiles:** none since SE47 (uploaded 7 Dec). `Repartition_hebdomadaire_des_cas_deces_letalite_SE48/49/50/51_2026.pdf` all 404; no other profile or Rt document in the media library. **No Rt by HZ available.**
+
+## Consistency (14–21 Dec)
+- **Full reconciliation:** Δcumulative = stated 24 h counts for cases and deaths on every day, nationally, by province and by HZ (script check from N-0213). Province rows sum to national; deaths = community + CTE every day; Tableau 1 = Tableau 2 = header. Recoveries 3,729 → 3,760 → 3,782 → 3,790 → 3,805 → 3,815 → 3,849 → 3,858 → 3,885 (always rising; +129 in week 51). **No back-fill, reclassification or negative revision.**
+- **No harmonisation step:** Ituri "A ventiler" stays 0 / 493 (respelled "À ventiler" from N-0217); no Ituri death step; NK deaths move only by stated counts (2,233 → 2,423). **The harmonisation bullet ("travail sur l'harmonisation et la conciliation… Ituri et Tshopo… réunion d'harmonisation") was last printed in N-0217 and is dropped from N-0218** without any visible data change — the step may still come, or may have been abandoned/deferred.
+- **Tshopo** table frozen at 121 / 38 since 9 Dec (lab text every day: 0 new confirmed). **Nord-Ubangi** 11 / 2, Bas-Uélé 13 / 4, Sud-Kivu 3 / 1, Sud-Ubangi 2 / 1 unchanged.
+- **Haut-Uélé deaths** move again: 252 → 253 (14 Dec, Wamba), 254 (15 Dec, Watsa), 255 (21 Dec, Watsa CTE on 0 cases). N-0217 PEC text still says "1 décès du jour" for HU with table 0. The ~4–5 HU CTE deaths flagged in week 50 are not visibly back-filled.
+- **No new HZ** (69/178, 249 AS). Sporadic re-appearances: Ariwara (19 Dec, 1 / 1; cum 12), Fataki (18 Dec), Nia-Nia (20 Dec), Komanda (17, 21 Dec), Kilo 3 on 14 Dec.
+- **Template/editorial:** N-0214 contact table switches to "contacts sous suivi / vus" by province (Ituri list 4,658 on 14 Dec, 4,027 on 17 Dec vs 8,500–11,500 other days — partial reporting, Bunia/Rwampara missing 18–19 and 21 Dec). N-0217 caption typo "RépaTableau 2.". N-0219 HU lab text garbled ("62 échantillons… 55 positifs, dont 50 initiaux") vs HU 0 new — ignore. N-0221 flags Mandima contact double counting. Isolation census identical 15 and 16 Dec (1,135). No national sample total (computed lab-line sums: 529, 499, 641, 606, 776, ~617, 517, 541).
+- **Context:** response-worker strike in NK (contacts NK 65.6–67.6% 15–17 Dec; Beni 32% on 17 Dec) **lifted evening 17 Dec**; PoC strike at Beni/Oicha/Mabalako (since 14 Dec, primes unpaid >3 months) continues to 21 Dec. 18–20 Dec MoH/WHO DG/Africa CDC delegation in Beni; **20 Dec official launch of the BDBV vaccine clinical trial (Tumaini) in Beni**; 5th Tumaini site at Rwampara (Ituri). 21 Dec anthrax response in Mutwanga (dead hippos/buffalo, Virunga). Armed attacks displacing contacts in Rungu/Boma Mangbetu (HU).
+
+## Daily series
+| Date | N° | Cum cases | Cum deaths | New cases | New deaths (comm/CTE) | Lab lines (computed) | Contacts seen/listed (%) | Alerts / validated | Isolated | Cum recovered |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 14 Dec | 214 | 13,346 | 6,678 | 68 | 43 (26/17) | 529 | 21,460/28,842 (74.4) | 4,724 / 473 | 1,104 | 3,760 |
+| 15 Dec | 215 | 13,392 | 6,710 | 46 | 32 (19/13) | 499 | 23,713/31,873 (74.4) | 5,793 / 556 | 1,135 | 3,782 |
+| 16 Dec | 216 | 13,445 | 6,741 | 53 | 31 (20/11) | 641 | 23,009/30,910 (74.4) | 4,531 / 492 | 1,135 | 3,790 |
+| 17 Dec | 217 | 13,493 | 6,767 | 48 | 26 (14/12) | 606 | 18,410/25,055 (73.5) | 5,533 / 459 | 1,143 | 3,805 |
+| 18 Dec | 218 | 13,566 | 6,800 | **73** | 33 (22/11) | 776 | 20,669/26,575 (77.8) | 5,361 / 542 | 1,036 | 3,815 |
+| 19 Dec | 219 | 13,637 | 6,843 | 71 | **43** (28/15) | ~617 | 20,494/25,986 (78.9) | 5,172 / 447 | 909 | 3,849 |
+| **20 Dec** | 220 | **13,709** | **6,879** | 72 | 36 (26/10) | 517 | 21,343/27,561 (77.4) | 4,553 / 291 | 946 | 3,858 |
+| 21 Dec | 221 | 13,759 | 6,917 | 50 | 38 (24/14) | 541 | 24,137/30,712 (78.6) | 5,649 / 493 | 890 | 3,885 |
+
+## Weekly aggregate: epi week 51 (Mon 14–Sun 20 Dec) vs week 50
+| | Wk 50 | Wk 51 |
+|---|---|---|
+| New confirmed cases (net Δcum) | 438 (incl. +1 NU back-fill) | **431** (13,278 → 13,709) = stated |
+| New confirmed deaths (net) | 251 | **244** (6,635 → 6,879) = stated |
+| Community / CTE deaths | 150 / 100 | **155 / 89** |
+| Community deaths / new cases | 34.3% | 36.0% |
+| Alerts / validated suspects | 33,826 / 3,462 | 35,667 / 3,260 |
+| Contacts followed (daily %) | ~81.5% | 73.5–78.9% (mean ~76%; list definition changed 14 Dec) |
+| Recoveries added | +117 | +129 |
+| Isolation census, end of week | 1,102 | 946 |
+
+- **Daily cases:** 68, 46, 53, 48, 73, 71, 72 (mean 61.6/day); first half 215 (14–17 Dec, strike period), second half 216 in 3 days (18–20 Dec, after strike lifted — likely partly catch-up of detection). Deaths: 43, 32, 31, 26, 33, 43, 36.
+- **Sunday anchor 20 Dec = 13,709 / 6,879** (CFR 50.2%), old series (no Ituri +314, no NK reconciliation).
+- **Trajectory (weekly cases):** 458 → 442 → 454 → 480 → 474 → 438 → **431**; deaths 250 → 302 → 251 → **244**.
+- **Partial week 52:** 21 Dec 50 cases / 38 deaths (NK 35 / 26, Ituri 15 / 11, HU 0 / 1).
+
+## Provinces: week 51 cases / deaths (net cumulative change)
+- **Nord-Kivu: 284 / 164** (wk 50 272 / 160). Daily 38, 30, 36, 33, **53**, 46, 48 (53 = highest NK day since 26 Nov). NK = 66% of national cases; NK lethality 57.1%.
+- **Ituri: 141 / 78** (wk 50 153 / 90). Daily 27, 15, 17, 15, 19, 25, 23. Lowest Ituri week since at least week 47 (wk 48 185, wk 49 187, wk 50 153).
+- **Haut-Uélé: 6 / 2** (wk 50 11 / 0): Watsa 4 (1), Pawa 1, Wamba 1 (1).
+- **Tshopo 0 / 0** (wk 50 1 / 0). Nord-Ubangi, Bas-Uélé, Sud-Kivu, Sud-Ubangi 0.
+- **Check:** 284 + 141 + 6 = 431; 164 + 78 + 2 = 244.
+
+## Health zones, week 51 (cases / deaths; wk 50 in brackets; cum 20 Dec)
+| HZ | Wk 51 | Cum 20 Dec |
+|---|---|---|
+| **Beni** (NK) | **108 / 71** [128 / 74] | 1,481 / 964 |
+| **Mutwanga** (NK) | **49 / 29** [20 / 17] | 270 / 123 |
+| **Oicha** (NK) | 32 / 20 [21 / 11] | 269 / 123 |
+| **Kalunguta** (NK) | **25 / 3** [9 / 6] | 179 / 83 |
+| Katwa (NK) | 21 / 18 [35 / 26] | 800 / 527 |
+| Musienene (NK) | 12 / 8 [14 / 4] | 233 / 118 |
+| Butembo (NK) | 12 / 7 [8 / 7] | 394 / 245 |
+| Mabalako (NK) | 12 / 5 [12 / 6] | 203 / 76 |
+| Vuhovi / Kyondo / Masereka / Lubero (NK) | 5 / 1, 4 / 1, 4 / 0, 0 / 1 | |
+| **Bunia** (Ituri) | **35 / 14** [28 / 15] | 2,310 / 859 |
+| Mandima (Ituri) | 25 / 10 [27 / 17] | 817 / 404 |
+| Rwampara (Ituri) | 20 / 12 [26 / 23] | 1,354 / 535 |
+| Mambasa (Ituri) | **16 / 12** | 233 / 140 |
+| Mangala (Ituri) | 15 / 12 [7 / 6] | 513 / 207 |
+| Nizi (Ituri) | 13 / 10 | 955 / 367 |
+| Mongbwalu / Lita / Kilo / Lolwa (Ituri) | 4 / 3, 4 / 2, 3 / 2, 2 / 0 | |
+| Ariwara / Nia-Nia / Komanda / Fataki (Ituri) | 1 / 1, 1 / 0, 1 / 0, 1 / 0 | |
+| Watsa / Pawa / Wamba (HU) | 4 / 1, 1 / 0, 1 / 1 | |
+
+- Beni down for a second week (133 → 128 → 108) but Mutwanga (+145%), Oicha and Kalunguta rose: the Beni–Mutwanga–Oicha–Kalunguta cluster = 214 cases (75% of NK). Katwa fell back (35 → 21).
+- Ituri: Bunia up slightly, Rwampara/Mandima down; Mambasa and Mangala active.
+- 21 Dec (week 52 day 1): Beni 17, Oicha 9, Bunia 5, Kalunguta 3; Butembo +3 CTE deaths on 0 cases.
