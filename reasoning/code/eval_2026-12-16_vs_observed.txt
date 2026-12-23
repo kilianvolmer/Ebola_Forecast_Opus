@@ -1,0 +1,4 @@
+cases  new        +1 2026-12-20: obs 431 median 449 [90% 343-591] position 0.40
+cases  cumulative +1 2026-12-20: obs 13709 median 13727 [90% 13621-13869] position 0.40
+deaths new        +1 2026-12-20: obs 244 median 255 [90% 188-549] position 0.41
+deaths cumulative +1 2026-12-20: obs 6879 median 6890 [90% 6823-7184] position 0.41
