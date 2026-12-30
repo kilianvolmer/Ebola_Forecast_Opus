@@ -1,0 +1,4 @@
+cases  new        +1 2026-12-27: obs 432 median 419 [90% 325-550] position 0.57
+cases  cumulative +1 2026-12-27: obs 14141 median 14128 [90% 14034-14259] position 0.57
+deaths new        +1 2026-12-27: obs 260 median 247 [90% 190-492] position 0.62
+deaths cumulative +1 2026-12-27: obs 7139 median 7126 [90% 7069-7371] position 0.62

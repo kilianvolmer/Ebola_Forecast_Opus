@@ -1,0 +1,5 @@
+numbers cases: implied anchor 14141
+numbers deaths: implied anchor 7139
+late cases: median identity residual +0.003
+late deaths: median identity residual +0.005
+ALL CHECKS PASSED
