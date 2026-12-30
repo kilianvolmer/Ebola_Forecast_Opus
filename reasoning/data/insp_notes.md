@@ -1757,3 +1757,118 @@ Listing: `https://insp.cd/wp-json/wp/v2/media?search=SitRep&per_page=50&orderby=
 - Beni down for a second week (133 → 128 → 108) but Mutwanga (+145%), Oicha and Kalunguta rose: the Beni–Mutwanga–Oicha–Kalunguta cluster = 214 cases (75% of NK). Katwa fell back (35 → 21).
 - Ituri: Bunia up slightly, Rwampara/Mandima down; Mambasa and Mangala active.
 - 21 Dec (week 52 day 1): Beni 17, Oicha 9, Bunia 5, Kalunguta 3; Butembo +3 CTE deaths on 0 cases.
+
+## Update collected 2026-12-30: N-0222..N-0227
+Listing: `https://insp.cd/wp-json/wp/v2/media?search=SitRep&per_page=20&orderby=date` (also `search=N225`, `N228`, `profil`, `SE50/51/52`, `Repartition`, `hebdo`, `letalite`, `semaine`, `MVE`, `Rt`, `epidemiologique`, and an unfiltered `after=2026-12-22` listing), read 2026-12-30 00:06–00:11 UTC. PDFs parsed with `pdftotext -layout`; Tableau 2 parsed by script and differenced HZ by HZ from N-0221 (and N-0220 for the week).
+
+| Report date | N° | URL | Uploaded (UTC) |
+|---|---|---|---|
+| 22 Dec | 222 | https://insp.cd/wp-content/uploads/2026/12/SitRep_N222_22-12-2026_VF.pdf | 2026-12-24 08:47 |
+| 23 Dec | 223 | https://insp.cd/wp-content/uploads/2026/12/SitRep_N223_23-12-2026_VF.pdf | 2026-12-24 19:55 |
+| 24 Dec | 224 | https://insp.cd/wp-content/uploads/2026/12/SitRep_N224_24-12-2026_VF.pdf | 2026-12-26 08:10 |
+| 25 Dec | 225 | https://insp.cd/wp-content/uploads/2026/12/SitRep_N225_25-12-2026_VF-2.pdf (`_VF` and `_VF-1` return 404) | 2026-12-27 07:57 |
+| 26 Dec | 226 | https://insp.cd/wp-content/uploads/2026/12/SitRep_N226_26-12-2026_VF.pdf (also `-1`, byte-identical, 2026-12-29 00:10) | 2026-12-28 07:15 |
+| 27 Dec | 227 | https://insp.cd/wp-content/uploads/2026/12/SitRep_N227_27-12-2026_VF.pdf | 2026-12-29 00:14 |
+
+- **Complete run 22–27 Dec, no missing SitRep despite Christmas.** Upload lag 1.4–2.0 days after the end of the report day (N-0224 posted 26 Dec, N-0225 27 Dec). **N-0228 (28 Dec) and N-0229 (29 Dec) not online** at 2026-12-30 00:11 UTC (`SitRep_N228_28-12-2026_VF.pdf`, unsuffixed, `_VF-1`; `SitRep_N229_29-12-2026_VF.pdf`: all 404; newest media item is the SE50 profile at 2026-12-29 00:29).
+- **Weekly profiles:** **SE48, SE49 and SE50 were uploaded together on 2026-12-29 00:21–00:29** (`Repartition_hebdomadaire_des_cas_deces_letalite_SE48/49/50_2026.pdf`; CNC meetings of 9, 16 and 23 Dec). SE51 and SE52 return 404. The SE50 Ebola block uses N-0219 (13,637 / 6,843). Its 7-day block (13–19 Dec): 426 cases (−5.8%), 245 deaths, Ituri 133, NK 287, HU 6. It shows 0 new HZ and 27 HZ silent for ≥21 days, 8 of them with active neighbours (Gombari, Adja, Gety, Boga, Tchomia, Nyankunde, Damas, Aru). Community deaths over 21 days (30 Nov–20 Dec): Oicha 26, Katwa 24, Beni 16 (line list incomplete). Lab: 3,957 samples in 7 days, positivity 14.6%, "plateau". **No Rt page by HZ in SE48–SE50.**
+
+## Consistency (22–27 Dec)
+- **Mostly reconciled:** province rows sum to the national figure, HZ rows sum to the province, and deaths = community + CTE every day. Δcumulative = stated 24 h counts on 22, 23 and 25 Dec.
+- **24 Dec: deaths Δ +47 vs stated 43.** Ituri Δ 18 vs stated 14 (Nizi +3 vs 2, Bunia +2 vs 1, Rwampara +2 vs 1, Komanda +1 vs 0). These are 4 unstated Ituri deaths; cases reconcile.
+- **26 Dec: Kayna/Alimbongo back-fill.** Faits saillants: "Les données des zones de santé de Kayna et d'Alimbongo ont été harmonisées". Kayna 3 / 2 → **20 / 7**, Alimbongo 6 / 4 → **22 / 13** (+33 cases, +14 deaths with no 24 h counts). Bunia also rose +3 vs stated 2. National Δ **+81 / +48 vs stated 47 / 34**; NK Δ 70 / 43 vs 37 / 29.
+  - Both are southern Lubero-territory HZ that had been dormant at 3 and 6 cases. This is a historic reconciliation, not new transmission: Kayna and Alimbongo show no 24 h cases on 26 or 27 Dec.
+- **27 Dec: deaths Δ +25 vs stated 26.** Alimbongo deaths fell 13 → 12 (silent correction); the "harmonisées" line is repeated.
+- **Week 52 net vs stated:** cases 432 net vs 398 stated (+33 back-fill, +1 Bunia); deaths 260 net vs 243 stated (+14 back-fill, +4 Ituri, −1 Alimbongo).
+- **Ituri "À ventiler" 0 / 493 unchanged; no Ituri harmonisation.** Recoveries 3,885 → 3,908 → 3,921 → 3,937 → 3,945 → 3,955 → 3,963 (+105 in week 52, vs +129 in week 51).
+- **Gaps (Christmas and reporting):**
+  - 25 Dec: no NK contact data (national 84.5% excludes NK), no NK vaccination activity, alerts only 4,150.
+  - 26 Dec: no HU contact data, alerts from 6 provinces (Bas-Uélé missing), isolation census "hors Nord-Kivu" = 229.
+  - 27 Dec: Ituri contacts lack Bunia, Mandima, Mambasa and Nia-Nia (list 4,251).
+- **Tshopo reactivated:** 3 community deaths confirmed at Kabondo (AS Gloria) on 22 Dec, the first Tshopo cases since 9 Dec, with no contacts listed at first. Makiso-Kisangani had 1 case (AS Saint Pierre, a known contact, case no. 128) on 24 Dec. Tshopo stands at 125 / 41.
+- **Haut-Uélé:** Isiro 2 (1 death) and Watsa 1 on 23 Dec. On 27 Dec a Watsa case (AS Moku, community death) was **imported from Beni**. HU stands at 619 / 257.
+- **No new HZ** (69/178, 249 AS). Nord-Ubangi passed 42 days since its last case turned negative (day 43 on 24 Dec). Sud-Ubangi is at 96 days and Bas-Uélé at 79 days without a case (27 Dec).
+- **Vaccination stocks:**
+  - **NK:** 11,990 (22 Dec) → 12,694 → 12,937 → (no activity 25 Dec) → 13,771 → **14,369 on 27 Dec with only 130 of 14,500 doses left**.
+  - **HU:** vaccination **stopped for budget overrun** from 25 Dec (10,077 vaccinated, 0 doses).
+  - **Ituri:** PPL Ervebo vaccination (MSF) closed on 24 Dec at 6,360.
+  - **Tshopo:** 17,505.
+- **Lab, computed sums of the provincial lab lines** (no national total printed): 539, 573, 629, 505 (Tshopo n/a), 477, 448. NK positivity on new samples was 16%, 13%, 19%, 13%, 17% and 21%; on death samples 28–36%.
+
+## Daily series
+| Date | N° | Cum cases | Cum deaths | New cases | New deaths (comm/CTE) | Δcum (cases/deaths) | Lab lines (computed) | Contacts seen/listed (%) | Alerts / validated | Isolated | Cum recovered |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 20 Dec | 220 | 13,709 | 6,879 | 72 | 36 (26/10) | 72/36 | 517 | 21,343/27,561 (77.4) | 4,553 / 291 | 946 | 3,858 |
+| 21 Dec | 221 | 13,759 | 6,917 | 50 | 38 (24/14) | 50/38 | 541 | 24,137/30,712 (78.6) | 5,649 / 493 | 890 | 3,885 |
+| 22 Dec | 222 | 13,828 | 6,955 | 69 | 38 (26/12) | 69/38 | 539 | 21,385/26,443 (80.9) | 5,665 / 462 | 929 | 3,908 |
+| 23 Dec | 223 | 13,875 | 6,974 | 47 | 19 (12/7) | 47/19 | 573 | 24,486/31,038 (78.9) | 5,949 / 517 | 909 | 3,921 |
+| 24 Dec | 224 | 13,946 | 7,021 | **71** | 43 (28/15) | 71/**47** | 629 | 20,980/26,150 (80.2) | 5,362 / 585 | 874 | 3,937 |
+| 25 Dec | 225 | 14,001 | 7,066 | 55 | **45** (25/20) | 55/45 | 505 | 6,502/7,698 (84.5, excl. NK) | 4,150 / 291 | 846 | 3,945 |
+| 26 Dec | 226 | 14,082 | 7,114 | 47 | 34 (14/20) | **81/48** | 477 | 19,280/24,106 (80.0, excl. HU) | 5,006 / 466 | 229 (excl. NK) | 3,955 |
+| **27 Dec** | 227 | **14,141** | **7,139** | 59 | 26 (17/9) | 59/**25** | 448 | 16,400/23,018 (71.2) | 3,953 / 361 | 900 | 3,963 |
+
+## Weekly aggregate: epi week 52 (Mon 21–Sun 27 Dec) vs week 51
+| | Wk 51 | Wk 52 |
+|---|---|---|
+| New confirmed cases (net Δcum) | 431 | **432** (13,709 → 14,141), incl. +33 Kayna/Alimbongo back-fill and +1 Bunia |
+| New confirmed cases (sum of stated 24 h) | 431 | **398** |
+| New confirmed deaths (net) | 244 | **260** (6,879 → 7,139), incl. +14 back-fill, +4 Ituri unstated, −1 Alimbongo |
+| New confirmed deaths (stated) | 244 | **243** |
+| Community / CTE deaths (stated) | 155 / 89 | **146 / 97** |
+| Community deaths / new cases (stated) | 36.0% | 36.7% |
+| Alerts / validated suspects | 35,667 / 3,260 | 35,734 / 3,175 |
+| Contacts followed (daily %) | 73.5–78.9% | 71.2–84.5% (25 Dec excludes NK, 26 Dec excludes HU) |
+| Recoveries added | +129 | +105 |
+| Isolation census, end of week | 946 | 900 |
+
+- **Daily stated cases:** 50, 69, 47, 71, 55, 47, 59 (mean 56.9/day). Deaths: 38, 38, 19, 43, 45, 34, 26. CTE deaths were high 25–26 Dec (20 each), driven by Mutwanga (+6 CTE deaths on 0 cases on both days).
+- **Sunday anchor 27 Dec = 14,141 / 7,139** (CFR 50.5%). It includes the Kayna/Alimbongo back-fill (+33 / +13 net) but no Ituri +314 and no "À ventiler" redistribution. **The 14,000-case mark was crossed on 25 Dec (14,001).**
+- **Trajectory (weekly stated cases):** 442 → 454 → 480 → 474 → 438 → 431 → **398**, the lowest stated week in the series recorded here (since week 45). On the net-cumulative basis, week 52 is flat (432). Deaths 251 → 244 → **243** stated (260 net).
+
+## Provinces: week 52 cases / deaths (net cumulative change)
+- **Nord-Kivu: 317 / 191 net = 284 / 178 stated + 33 / 13 Kayna–Alimbongo** (wk 51 284 / 164).
+  - Daily stated: 35, 47, 28, 50, 41, 37, 46.
+  - On a like-for-like basis NK is flat (284 vs 284); deaths are up (178 vs 164).
+  - NK lethality 57.3%.
+- **Ituri: 107 / 63 net (106 / 59 stated)** (wk 51 141 / 78). Daily 15, 19, 16, 20, 14, 10, 12. **Lowest Ituri week since at least week 47** (wk 49 187 → 153 → 141 → 107, −24%).
+- **Haut-Uélé: 4 / 3** (wk 51 6 / 2): Isiro 2 (1), Watsa 2 (2, incl. the case imported from Beni), plus 1 Watsa CTE death on 21 Dec.
+- **Tshopo: 4 / 3** (wk 51 0 / 0): Kabondo 3 (3 community), Makiso-Kisangani 1.
+- **Nord-Ubangi, Bas-Uélé, Sud-Kivu, Sud-Ubangi:** 0.
+- **Check:** 317 + 107 + 4 + 4 = 432; 191 + 63 + 3 + 3 = 260.
+
+## Health zones, week 52 (net cases / deaths; wk 51 in brackets; cum 27 Dec)
+| HZ | Wk 52 | Cum 27 Dec |
+|---|---|---|
+| **Beni** (NK) | **128 / 88** [108 / 71] | 1,609 / 1,052 |
+| **Oicha** (NK) | **44 / 10** [32 / 20] | 313 / 133 |
+| **Mutwanga** (NK) | 33 / 22 [49 / 29] (incl. 12 CTE deaths on 0 cases 25–26 Dec) | 303 / 145 |
+| Kalunguta (NK) | 24 / 12 [25 / 3] | 203 / 95 |
+| Katwa (NK) | 23 / 12 [21 / 18] | 823 / 539 |
+| **Kayna** (NK) | **17 / 5 back-fill** [0] | 20 / 7 |
+| **Alimbongo** (NK) | **16 / 8 back-fill** (+9, then −1) [0] | 22 / 12 |
+| Butembo (NK) | 9 / 10 [12 / 7] | 403 / 255 |
+| Mabalako (NK) | 6 / 3 [12 / 5] | 209 / 79 |
+| Musienene (NK) | 5 / 7 [12 / 8] | 238 / 125 |
+| Vuhovi / Kyondo / Masereka / Lubero (NK) | 5 / 6, 4 / 7, 2 / 1, 1 / 0 [5 / 1, 4 / 1, 4 / 0, 0 / 1] | 89 / 35, 87 / 39, 85 / 26, 59 / 26 |
+| **Bunia** (Ituri) | 32 / 13 [35 / 14] | 2,342 / 872 |
+| Mandima (Ituri) | 19 / 9 [25 / 10] (7 on 27 Dec) | 836 / 413 |
+| Nizi (Ituri) | 15 / 11 [13 / 10] | 970 / 378 |
+| Mambasa (Ituri) | 14 / 11 [16 / 12] | 247 / 151 |
+| Lita (Ituri) | 11 / 5 [4 / 2] | 405 / 200 |
+| Rwampara (Ituri) | 7 / 7 [20 / 12] | 1,361 / 542 |
+| Lolwa (Ituri) | 5 / 1 [2 / 0] | 56 / 13 |
+| Mangala / Mongbwalu / Komanda / Nia-Nia (Ituri) | 2 / 1, 1 / 2, 1 / 2, 0 / 1 [15 / 12, 4 / 3, 1 / 0, 1 / 0] | |
+| Isiro / Watsa (HU) | 2 / 1, 2 / 2 [0, 4 / 1] | 133 / 63, 38 / 10 |
+| Kabondo / Makiso-Kisangani (Tshopo) | 3 / 3, 1 / 0 | 36 / 9, 51 / 20 |
+
+- **Beni rebounded** (133 → 128 → 108 → **128**). It was 26–28 cases/day on 24–25 Dec, with 98 EDS carried over to the next day (80 at Beni) on 22 Dec.
+- **Beni–Mutwanga–Oicha–Kalunguta cluster:** 229 cases (wk 51 214), 81% of NK's stated cases. Mutwanga contact follow-up collapsed (47% → 30% on 27 Dec).
+- **Ituri easing everywhere except Lita/Lolwa/Nizi.** Rwampara and Mangala fell sharply; Bunia was flat.
+- **Spread signals:**
+  - Tshopo reactivation (Kabondo community deaths).
+  - A Watsa case imported from Beni.
+  - Kayna/Alimbongo back-fill: 33 previously unreported historic cases in southern Lubero.
+- **Deaths on 0 cases:** Mutwanga 6 + 6 CTE (25–26 Dec), Kyondo, Musienene, Mabalako, Nia-Nia, Nizi, Rwampara.
+
+## Days after 27 Dec
+- None online. N-0228 (28 Dec) and N-0229 (29 Dec) returned 404 and were absent from the media library at 2026-12-30 00:11 UTC.
